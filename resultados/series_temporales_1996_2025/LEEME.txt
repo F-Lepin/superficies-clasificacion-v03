@@ -5,6 +5,3 @@ Las regiones van de norte a sur.
 Los otros archivos desagregan cada grupo en las clases que aparecen en el ráster.
 Reclasificación aplicada: 29 -> 92, 94 -> 83, 99 -> 82.
 Eje vertical en hectáreas. Mha = millones de hectáreas.
-Región de Aysén del Gral.Ibañez del Campo: hmm no tiene e15, así que cubre menos territorio que el otro método.
-Región de Magallanes y Antártica Chilena: hmm no tiene e15, así que cubre menos territorio que el otro método.
-Chile: hmm no tiene e15, así que cubre menos territorio que el otro método.

@@ -6813,6 +6813,495 @@ hmm,e14,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,493688.48214
 hmm,e14,2026,67,1.2 Bosque achaparrado,2,1. Bosque,6198.225892
 hmm,e14,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,22180.913519
 hmm,e14,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,333921.082012
+hmm,e15,1996,0,nodata,,,55017740.223955
+hmm,e15,1996,3,1.1 Bosque,2,1. Bosque,66472.598218
+hmm,e15,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,767049.573883
+hmm,e15,1996,15,3.1 Pastura,2,3. Agropecuario,0.060875
+hmm,e15,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,220.412911
+hmm,e15,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,1996,24,4.4. Infraestructura,2,4. No Vegetado,6261.932519
+hmm,e15,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,592251.933639
+hmm,e15,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1215047.745003
+hmm,e15,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8071954.114526
+hmm,e15,1996,67,1.2 Bosque achaparrado,2,1. Bosque,151294.400647
+hmm,e15,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,50.302508
+hmm,e15,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,4526485.371443
+hmm,e15,1997,0,nodata,,,55017740.223955
+hmm,e15,1997,3,1.1 Bosque,2,1. Bosque,4302427.857207
+hmm,e15,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,771024.025617
+hmm,e15,1997,15,3.1 Pastura,2,3. Agropecuario,0.060875
+hmm,e15,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,224.967529
+hmm,e15,1997,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.183253
+hmm,e15,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,1997,24,4.4. Infraestructura,2,4. No Vegetado,6261.932519
+hmm,e15,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,593280.699945
+hmm,e15,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1216007.217039
+hmm,e15,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3830456.212692
+hmm,e15,1997,67,1.2 Bosque achaparrado,2,1. Bosque,150886.836482
+hmm,e15,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,54.599203
+hmm,e15,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,4526463.853807
+hmm,e15,1998,0,nodata,,,55017740.223955
+hmm,e15,1998,3,1.1 Bosque,2,1. Bosque,4325655.894830
+hmm,e15,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,770471.277358
+hmm,e15,1998,15,3.1 Pastura,2,3. Agropecuario,0.060875
+hmm,e15,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,232.466198
+hmm,e15,1998,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.183253
+hmm,e15,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,1998,24,4.4. Infraestructura,2,4. No Vegetado,6388.200801
+hmm,e15,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,587957.993269
+hmm,e15,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,598042.425522
+hmm,e15,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,1954621.673234
+hmm,e15,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1215590.181715
+hmm,e15,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3797754.764364
+hmm,e15,1998,67,1.2 Bosque achaparrado,2,1. Bosque,150883.270499
+hmm,e15,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,55.004527
+hmm,e15,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,1989435.049726
+hmm,e15,1999,0,nodata,,,55017740.223955
+hmm,e15,1999,3,1.1 Bosque,2,1. Bosque,4379931.056742
+hmm,e15,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,770660.441761
+hmm,e15,1999,15,3.1 Pastura,2,3. Agropecuario,0.060875
+hmm,e15,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,236.959010
+hmm,e15,1999,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.305422
+hmm,e15,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,1999,24,4.4. Infraestructura,2,4. No Vegetado,6502.064198
+hmm,e15,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,587894.307187
+hmm,e15,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,599268.681947
+hmm,e15,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,1953526.482830
+hmm,e15,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1215600.031600
+hmm,e15,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3744518.604981
+hmm,e15,1999,67,1.2 Bosque achaparrado,2,1. Bosque,150882.176954
+hmm,e15,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,55.116714
+hmm,e15,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,1988012.155949
+hmm,e15,2000,0,nodata,,,55017740.223955
+hmm,e15,2000,3,1.1 Bosque,2,1. Bosque,4478696.435711
+hmm,e15,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,770470.664318
+hmm,e15,2000,15,3.1 Pastura,2,3. Agropecuario,0.060875
+hmm,e15,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2336.465773
+hmm,e15,2000,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.305422
+hmm,e15,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2000,24,4.4. Infraestructura,2,4. No Vegetado,6579.367249
+hmm,e15,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,586025.728569
+hmm,e15,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,599258.106020
+hmm,e15,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,1990101.107404
+hmm,e15,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1214857.886569
+hmm,e15,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3643096.829160
+hmm,e15,2000,67,1.2 Bosque achaparrado,2,1. Bosque,150877.492328
+hmm,e15,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,194.915159
+hmm,e15,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,1954593.081611
+hmm,e15,2001,0,nodata,,,55017740.223955
+hmm,e15,2001,3,1.1 Bosque,2,1. Bosque,4525311.163870
+hmm,e15,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,771077.738658
+hmm,e15,2001,15,3.1 Pastura,2,3. Agropecuario,0.060875
+hmm,e15,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2667.765347
+hmm,e15,2001,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.489464
+hmm,e15,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2001,24,4.4. Infraestructura,2,4. No Vegetado,6648.619604
+hmm,e15,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,589346.030658
+hmm,e15,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,601356.820074
+hmm,e15,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,2008428.909145
+hmm,e15,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1212389.863349
+hmm,e15,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3598595.354731
+hmm,e15,2001,67,1.2 Bosque achaparrado,2,1. Bosque,151210.773003
+hmm,e15,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,212.837073
+hmm,e15,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,1929842.020321
+hmm,e15,2002,0,nodata,,,55017740.223955
+hmm,e15,2002,3,1.1 Bosque,2,1. Bosque,4550464.343652
+hmm,e15,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,771657.522388
+hmm,e15,2002,15,3.1 Pastura,2,3. Agropecuario,4.589417
+hmm,e15,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2467.176382
+hmm,e15,2002,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.733803
+hmm,e15,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2002,24,4.4. Infraestructura,2,4. No Vegetado,6714.754559
+hmm,e15,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,592178.489638
+hmm,e15,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,601257.406277
+hmm,e15,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,2012506.606396
+hmm,e15,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1212545.102930
+hmm,e15,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3573818.078819
+hmm,e15,2002,67,1.2 Bosque achaparrado,2,1. Bosque,151259.269612
+hmm,e15,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,438.196962
+hmm,e15,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,1921776.175337
+hmm,e15,2003,0,nodata,,,55017740.223955
+hmm,e15,2003,3,1.1 Bosque,2,1. Bosque,4576343.872177
+hmm,e15,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,773514.972620
+hmm,e15,2003,15,3.1 Pastura,2,3. Agropecuario,373.839974
+hmm,e15,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,692.067812
+hmm,e15,2003,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.733803
+hmm,e15,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2003,24,4.4. Infraestructura,2,4. No Vegetado,6744.811301
+hmm,e15,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,602848.305127
+hmm,e15,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,628250.360858
+hmm,e15,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,1966810.348566
+hmm,e15,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1211453.175784
+hmm,e15,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3546595.144408
+hmm,e15,2003,67,1.2 Bosque achaparrado,2,1. Bosque,151235.098962
+hmm,e15,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,1040.848571
+hmm,e15,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,1931184.866209
+hmm,e15,2004,0,nodata,,,55017740.223955
+hmm,e15,2004,3,1.1 Bosque,2,1. Bosque,4588119.409986
+hmm,e15,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,774598.804595
+hmm,e15,2004,15,3.1 Pastura,2,3. Agropecuario,4.134464
+hmm,e15,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,664.011539
+hmm,e15,2004,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.733803
+hmm,e15,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2004,24,4.4. Infraestructura,2,4. No Vegetado,6779.328401
+hmm,e15,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,605404.106701
+hmm,e15,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,621904.896105
+hmm,e15,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,1959595.456627
+hmm,e15,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1211715.763248
+hmm,e15,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3538703.502426
+hmm,e15,2004,67,1.2 Bosque achaparrado,2,1. Bosque,151237.176348
+hmm,e15,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,1362.362543
+hmm,e15,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,1936998.759386
+hmm,e15,2005,0,nodata,,,55017740.223955
+hmm,e15,2005,3,1.1 Bosque,2,1. Bosque,4601802.004677
+hmm,e15,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,775471.821934
+hmm,e15,2005,15,3.1 Pastura,2,3. Agropecuario,2.315558
+hmm,e15,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1003.904268
+hmm,e15,2005,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.857553
+hmm,e15,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2005,24,4.4. Infraestructura,2,4. No Vegetado,6830.476620
+hmm,e15,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,607154.853789
+hmm,e15,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,625921.618028
+hmm,e15,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,1948077.409337
+hmm,e15,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1211291.325958
+hmm,e15,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3525500.974397
+hmm,e15,2005,67,1.2 Bosque achaparrado,2,1. Bosque,151218.416758
+hmm,e15,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,1245.571091
+hmm,e15,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,1941566.896206
+hmm,e15,2006,0,nodata,,,55017740.223955
+hmm,e15,2006,3,1.1 Bosque,2,1. Bosque,4608130.641432
+hmm,e15,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,776494.662525
+hmm,e15,2006,15,3.1 Pastura,2,3. Agropecuario,29.994826
+hmm,e15,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,800.365987
+hmm,e15,2006,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.857553
+hmm,e15,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2006,24,4.4. Infraestructura,2,4. No Vegetado,6869.577025
+hmm,e15,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,611466.866967
+hmm,e15,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,617259.759085
+hmm,e15,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,1927585.105949
+hmm,e15,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1211214.741932
+hmm,e15,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3521077.678986
+hmm,e15,2006,67,1.2 Bosque achaparrado,2,1. Bosque,151099.398977
+hmm,e15,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,1225.609714
+hmm,e15,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,1963833.185213
+hmm,e15,2007,0,nodata,,,55017740.223955
+hmm,e15,2007,3,1.1 Bosque,2,1. Bosque,4610513.101459
+hmm,e15,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,777247.930063
+hmm,e15,2007,15,3.1 Pastura,2,3. Agropecuario,2.627385
+hmm,e15,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2997.613802
+hmm,e15,2007,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.795678
+hmm,e15,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.366864
+hmm,e15,2007,24,4.4. Infraestructura,2,4. No Vegetado,6936.023567
+hmm,e15,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,611054.166651
+hmm,e15,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,619011.829925
+hmm,e15,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,1928404.026015
+hmm,e15,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1211362.117586
+hmm,e15,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3517364.487877
+hmm,e15,2007,67,1.2 Bosque achaparrado,2,1. Bosque,150874.871027
+hmm,e15,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,1062.142724
+hmm,e15,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,1960256.712416
+hmm,e15,2008,0,nodata,,,55017740.223955
+hmm,e15,2008,3,1.1 Bosque,2,1. Bosque,4613453.940894
+hmm,e15,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,780926.653111
+hmm,e15,2008,15,3.1 Pastura,2,3. Agropecuario,8.327048
+hmm,e15,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,3022.449282
+hmm,e15,2008,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.795678
+hmm,e15,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.676443
+hmm,e15,2008,24,4.4. Infraestructura,2,4. No Vegetado,6986.378713
+hmm,e15,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,611209.317636
+hmm,e15,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,620302.598803
+hmm,e15,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,1923252.124805
+hmm,e15,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1212345.978769
+hmm,e15,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3512308.410056
+hmm,e15,2008,67,1.2 Bosque achaparrado,2,1. Bosque,150541.143668
+hmm,e15,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,552.753974
+hmm,e15,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,1962177.264154
+hmm,e15,2009,0,nodata,,,55017740.223955
+hmm,e15,2009,3,1.1 Bosque,2,1. Bosque,4609492.499477
+hmm,e15,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,783517.126059
+hmm,e15,2009,15,3.1 Pastura,2,3. Agropecuario,4.624479
+hmm,e15,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,4078.237011
+hmm,e15,2009,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.795678
+hmm,e15,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.676443
+hmm,e15,2009,24,4.4. Infraestructura,2,4. No Vegetado,7024.800636
+hmm,e15,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,610113.756854
+hmm,e15,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,619218.253278
+hmm,e15,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,1916440.533716
+hmm,e15,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1214253.814169
+hmm,e15,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3514558.590514
+hmm,e15,2009,67,1.2 Bosque achaparrado,2,1. Bosque,149066.472989
+hmm,e15,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,459.526380
+hmm,e15,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,1968859.105352
+hmm,e15,2010,0,nodata,,,55017740.223955
+hmm,e15,2010,3,1.1 Bosque,2,1. Bosque,4607858.938487
+hmm,e15,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,786637.336645
+hmm,e15,2010,15,3.1 Pastura,2,3. Agropecuario,3.871344
+hmm,e15,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,5459.661157
+hmm,e15,2010,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.795678
+hmm,e15,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,0.737485
+hmm,e15,2010,24,4.4. Infraestructura,2,4. No Vegetado,7062.440679
+hmm,e15,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,608859.201647
+hmm,e15,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,616458.209704
+hmm,e15,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,1911634.801366
+hmm,e15,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1214227.407502
+hmm,e15,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3515683.553115
+hmm,e15,2010,67,1.2 Bosque achaparrado,2,1. Bosque,148177.271914
+hmm,e15,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,455.260589
+hmm,e15,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,1974569.325723
+hmm,e15,2011,0,nodata,,,55017740.223955
+hmm,e15,2011,3,1.1 Bosque,2,1. Bosque,4597881.295638
+hmm,e15,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,792771.657064
+hmm,e15,2011,15,3.1 Pastura,2,3. Agropecuario,7.635112
+hmm,e15,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,6839.944612
+hmm,e15,2011,21,3.3 Mosaico agropecuario,2,3. Agropecuario,0.795678
+hmm,e15,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,2.028069
+hmm,e15,2011,24,4.4. Infraestructura,2,4. No Vegetado,7084.861291
+hmm,e15,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,607506.528046
+hmm,e15,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,615356.331259
+hmm,e15,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,1908187.717003
+hmm,e15,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1213954.682962
+hmm,e15,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3521064.643509
+hmm,e15,2011,67,1.2 Bosque achaparrado,2,1. Bosque,146957.571287
+hmm,e15,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,577.024354
+hmm,e15,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,1978896.097152
+hmm,e15,2012,0,nodata,,,55017740.223955
+hmm,e15,2012,3,1.1 Bosque,2,1. Bosque,4582967.906157
+hmm,e15,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,804867.657207
+hmm,e15,2012,15,3.1 Pastura,2,3. Agropecuario,8.142526
+hmm,e15,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,7449.706706
+hmm,e15,2012,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.162216
+hmm,e15,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,2.206707
+hmm,e15,2012,24,4.4. Infraestructura,2,4. No Vegetado,7125.962657
+hmm,e15,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,609646.349641
+hmm,e15,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,606908.283465
+hmm,e15,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,1899871.982889
+hmm,e15,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1214312.401568
+hmm,e15,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3529315.962779
+hmm,e15,2012,67,1.2 Bosque achaparrado,2,1. Bosque,142413.868062
+hmm,e15,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,1231.879843
+hmm,e15,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,1990965.340614
+hmm,e15,2013,0,nodata,,,55017740.223955
+hmm,e15,2013,3,1.1 Bosque,2,1. Bosque,4401041.092721
+hmm,e15,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,878258.620052
+hmm,e15,2013,15,3.1 Pastura,2,3. Agropecuario,18.687197
+hmm,e15,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,11491.423006
+hmm,e15,2013,21,3.3 Mosaico agropecuario,2,3. Agropecuario,10.970146
+hmm,e15,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,3.011466
+hmm,e15,2013,24,4.4. Infraestructura,2,4. No Vegetado,7172.774070
+hmm,e15,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,613065.006551
+hmm,e15,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,606184.547802
+hmm,e15,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,1889605.409385
+hmm,e15,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1169912.529151
+hmm,e15,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3653454.275083
+hmm,e15,2013,67,1.2 Bosque achaparrado,2,1. Bosque,133833.849109
+hmm,e15,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,34993.988806
+hmm,e15,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,1998042.628491
+hmm,e15,2014,0,nodata,,,55017740.223955
+hmm,e15,2014,3,1.1 Bosque,2,1. Bosque,4348862.776177
+hmm,e15,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,891811.894104
+hmm,e15,2014,15,3.1 Pastura,2,3. Agropecuario,12.316571
+hmm,e15,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,21599.431835
+hmm,e15,2014,21,3.3 Mosaico agropecuario,2,3. Agropecuario,14.961612
+hmm,e15,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40.554282
+hmm,e15,2014,24,4.4. Infraestructura,2,4. No Vegetado,7227.642886
+hmm,e15,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,614123.522978
+hmm,e15,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,608686.677290
+hmm,e15,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,1876229.604098
+hmm,e15,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1162846.541689
+hmm,e15,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3667164.543084
+hmm,e15,2014,67,1.2 Bosque achaparrado,2,1. Bosque,132195.544698
+hmm,e15,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,59598.805443
+hmm,e15,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,2006673.996288
+hmm,e15,2015,0,nodata,,,55017740.223955
+hmm,e15,2015,3,1.1 Bosque,2,1. Bosque,4322990.665744
+hmm,e15,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,902009.240825
+hmm,e15,2015,15,3.1 Pastura,2,3. Agropecuario,10.732595
+hmm,e15,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,27007.771710
+hmm,e15,2015,21,3.3 Mosaico agropecuario,2,3. Agropecuario,25.465569
+hmm,e15,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.499932
+hmm,e15,2015,24,4.4. Infraestructura,2,4. No Vegetado,7308.174871
+hmm,e15,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,615893.064832
+hmm,e15,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,601940.336898
+hmm,e15,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,1866781.237872
+hmm,e15,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1160114.390284
+hmm,e15,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3661361.003502
+hmm,e15,2015,67,1.2 Bosque achaparrado,2,1. Bosque,131417.331322
+hmm,e15,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,80075.244373
+hmm,e15,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,2020107.652707
+hmm,e15,2016,0,nodata,,,55017740.223955
+hmm,e15,2016,3,1.1 Bosque,2,1. Bosque,4303941.149066
+hmm,e15,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,908135.840719
+hmm,e15,2016,15,3.1 Pastura,2,3. Agropecuario,12.217299
+hmm,e15,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,36946.882609
+hmm,e15,2016,21,3.3 Mosaico agropecuario,2,3. Agropecuario,47.689202
+hmm,e15,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.622471
+hmm,e15,2016,24,4.4. Infraestructura,2,4. No Vegetado,7399.490193
+hmm,e15,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,617679.190061
+hmm,e15,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,608819.911422
+hmm,e15,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,1848638.831224
+hmm,e15,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1155309.919003
+hmm,e15,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3666088.441484
+hmm,e15,2016,67,1.2 Bosque achaparrado,2,1. Bosque,130730.754339
+hmm,e15,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,83425.134738
+hmm,e15,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,2029866.739203
+hmm,e15,2017,0,nodata,,,55017740.223955
+hmm,e15,2017,3,1.1 Bosque,2,1. Bosque,4291673.170375
+hmm,e15,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,912723.479995
+hmm,e15,2017,15,3.1 Pastura,2,3. Agropecuario,26.055407
+hmm,e15,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,36104.345490
+hmm,e15,2017,21,3.3 Mosaico agropecuario,2,3. Agropecuario,20.900947
+hmm,e15,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.683666
+hmm,e15,2017,24,4.4. Infraestructura,2,4. No Vegetado,7445.834918
+hmm,e15,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,621667.254977
+hmm,e15,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,604570.723889
+hmm,e15,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,1814165.624356
+hmm,e15,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1154460.112508
+hmm,e15,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3672324.749185
+hmm,e15,2017,67,1.2 Bosque achaparrado,2,1. Bosque,130073.713012
+hmm,e15,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,88062.112819
+hmm,e15,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,2063724.051492
+hmm,e15,2018,0,nodata,,,55017740.223955
+hmm,e15,2018,3,1.1 Bosque,2,1. Bosque,4281994.565150
+hmm,e15,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,916470.905386
+hmm,e15,2018,15,3.1 Pastura,2,3. Agropecuario,27.629674
+hmm,e15,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,36681.234314
+hmm,e15,2018,21,3.3 Mosaico agropecuario,2,3. Agropecuario,22.380920
+hmm,e15,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.683666
+hmm,e15,2018,24,4.4. Infraestructura,2,4. No Vegetado,7517.984905
+hmm,e15,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,623419.027555
+hmm,e15,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,595729.433290
+hmm,e15,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,1800024.133090
+hmm,e15,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1154013.720305
+hmm,e15,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3675443.550954
+hmm,e15,2018,67,1.2 Bosque achaparrado,2,1. Bosque,129640.950405
+hmm,e15,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,92943.420168
+hmm,e15,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,2083113.193251
+hmm,e15,2019,0,nodata,,,55017740.223955
+hmm,e15,2019,3,1.1 Bosque,2,1. Bosque,4276240.727536
+hmm,e15,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,917354.499597
+hmm,e15,2019,15,3.1 Pastura,2,3. Agropecuario,22.650040
+hmm,e15,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,53748.393157
+hmm,e15,2019,21,3.3 Mosaico agropecuario,2,3. Agropecuario,9.489871
+hmm,e15,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.683666
+hmm,e15,2019,24,4.4. Infraestructura,2,4. No Vegetado,7597.183377
+hmm,e15,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,623156.631780
+hmm,e15,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,592108.582864
+hmm,e15,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,1812659.774211
+hmm,e15,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1140897.626726
+hmm,e15,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3674157.319537
+hmm,e15,2019,67,1.2 Bosque achaparrado,2,1. Bosque,129434.330509
+hmm,e15,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,96267.814031
+hmm,e15,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,2073387.106135
+hmm,e15,2020,0,nodata,,,55017740.223955
+hmm,e15,2020,3,1.1 Bosque,2,1. Bosque,4276438.762566
+hmm,e15,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,919467.166938
+hmm,e15,2020,15,3.1 Pastura,2,3. Agropecuario,39.189894
+hmm,e15,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,56990.958579
+hmm,e15,2020,21,3.3 Mosaico agropecuario,2,3. Agropecuario,9.777513
+hmm,e15,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.683666
+hmm,e15,2020,24,4.4. Infraestructura,2,4. No Vegetado,7703.272708
+hmm,e15,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,625074.647137
+hmm,e15,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,588064.148886
+hmm,e15,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,1799807.326918
+hmm,e15,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1139382.313534
+hmm,e15,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3671407.177913
+hmm,e15,2020,67,1.2 Bosque achaparrado,2,1. Bosque,129358.849856
+hmm,e15,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,95372.804415
+hmm,e15,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,2087925.732511
+hmm,e15,2021,0,nodata,,,55017740.223955
+hmm,e15,2021,3,1.1 Bosque,2,1. Bosque,4275842.376529
+hmm,e15,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,921096.563703
+hmm,e15,2021,15,3.1 Pastura,2,3. Agropecuario,39.253645
+hmm,e15,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,58692.034936
+hmm,e15,2021,21,3.3 Mosaico agropecuario,2,3. Agropecuario,14.908215
+hmm,e15,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.683666
+hmm,e15,2021,24,4.4. Infraestructura,2,4. No Vegetado,7803.145318
+hmm,e15,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,627662.968127
+hmm,e15,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,593071.414200
+hmm,e15,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,1774131.150670
+hmm,e15,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1141513.701809
+hmm,e15,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3667798.266061
+hmm,e15,2021,67,1.2 Bosque achaparrado,2,1. Bosque,129192.836947
+hmm,e15,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,94399.358041
+hmm,e15,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,2105784.151169
+hmm,e15,2022,0,nodata,,,55017740.223955
+hmm,e15,2022,3,1.1 Bosque,2,1. Bosque,4277203.946565
+hmm,e15,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,923631.221204
+hmm,e15,2022,15,3.1 Pastura,2,3. Agropecuario,53.734670
+hmm,e15,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,58092.570174
+hmm,e15,2022,21,3.3 Mosaico agropecuario,2,3. Agropecuario,8.902232
+hmm,e15,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.744698
+hmm,e15,2022,24,4.4. Infraestructura,2,4. No Vegetado,7882.453701
+hmm,e15,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,628592.691446
+hmm,e15,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,586330.182688
+hmm,e15,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,1757704.271163
+hmm,e15,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1143482.529211
+hmm,e15,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3661104.690601
+hmm,e15,2022,67,1.2 Bosque achaparrado,2,1. Bosque,128973.234138
+hmm,e15,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,96134.159222
+hmm,e15,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,2127847.481324
+hmm,e15,2023,0,nodata,,,55017740.223955
+hmm,e15,2023,3,1.1 Bosque,2,1. Bosque,4273498.101732
+hmm,e15,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,926094.815011
+hmm,e15,2023,15,3.1 Pastura,2,3. Agropecuario,110.752504
+hmm,e15,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,55065.858721
+hmm,e15,2023,21,3.3 Mosaico agropecuario,2,3. Agropecuario,4.501514
+hmm,e15,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.744698
+hmm,e15,2023,24,4.4. Infraestructura,2,4. No Vegetado,7941.486161
+hmm,e15,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,628614.562627
+hmm,e15,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,585911.179578
+hmm,e15,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,1753109.978831
+hmm,e15,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1145033.510619
+hmm,e15,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3661621.566440
+hmm,e15,2023,67,1.2 Bosque achaparrado,2,1. Bosque,128815.977635
+hmm,e15,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,98364.046055
+hmm,e15,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,2132855.730910
+hmm,e15,2024,0,nodata,,,55017740.223955
+hmm,e15,2024,3,1.1 Bosque,2,1. Bosque,4276191.129080
+hmm,e15,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,929248.853017
+hmm,e15,2024,15,3.1 Pastura,2,3. Agropecuario,67.318081
+hmm,e15,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,49899.556370
+hmm,e15,2024,21,3.3 Mosaico agropecuario,2,3. Agropecuario,4.661568
+hmm,e15,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.744698
+hmm,e15,2024,24,4.4. Infraestructura,2,4. No Vegetado,8028.437321
+hmm,e15,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,627920.866956
+hmm,e15,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,588461.267928
+hmm,e15,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,1750662.990423
+hmm,e15,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1146014.919551
+hmm,e15,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3664962.349284
+hmm,e15,2024,67,1.2 Bosque achaparrado,2,1. Bosque,128752.616652
+hmm,e15,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,93801.750154
+hmm,e15,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,2133025.351953
+hmm,e15,2025,0,nodata,,,55017740.223955
+hmm,e15,2025,3,1.1 Bosque,2,1. Bosque,4272926.984881
+hmm,e15,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,934633.568885
+hmm,e15,2025,15,3.1 Pastura,2,3. Agropecuario,38.124873
+hmm,e15,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,41449.152683
+hmm,e15,2025,21,3.3 Mosaico agropecuario,2,3. Agropecuario,8.963960
+hmm,e15,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.744698
+hmm,e15,2025,24,4.4. Infraestructura,2,4. No Vegetado,8028.437321
+hmm,e15,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,626614.463568
+hmm,e15,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,588261.120218
+hmm,e15,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,1732651.345132
+hmm,e15,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1147801.037977
+hmm,e15,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3670086.864506
+hmm,e15,2025,67,1.2 Bosque achaparrado,2,1. Bosque,128751.362268
+hmm,e15,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,94066.517279
+hmm,e15,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,2151724.124791
+hmm,e15,2026,0,nodata,,,55030842.249775
+hmm,e15,2026,3,1.1 Bosque,2,1. Bosque,4275172.651380
+hmm,e15,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,934729.224907
+hmm,e15,2026,15,3.1 Pastura,2,3. Agropecuario,38.453149
+hmm,e15,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,41455.129960
+hmm,e15,2026,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.163010
+hmm,e15,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,46.744698
+hmm,e15,2026,24,4.4. Infraestructura,2,4. No Vegetado,8028.437321
+hmm,e15,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,632823.930177
+hmm,e15,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1147913.731279
+hmm,e15,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3682613.204156
+hmm,e15,2026,67,1.2 Bosque achaparrado,2,1. Bosque,128751.872148
+hmm,e15,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,94077.488024
+hmm,e15,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,4438334.757006
 reglas,e01,1996,0,nodata,,,22262788.012841
 reglas,e01,1996,3,1.1 Bosque,2,1. Bosque,10549.801038
 reglas,e01,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,194055.732044

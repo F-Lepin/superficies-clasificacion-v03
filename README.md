@@ -13,7 +13,7 @@ Los resultados de la corrida de noviembre de 2026 ya están en [`resultados/`](r
 
 | Dato | Origen |
 |---|---|
-| Rásteres de clasificación, 29 GeoTIFF (5,8 GB) | Carpetas de Drive: [reglas](https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6) (e01–e15) y [HMM](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf) (e01–e14). No se guardan en el repositorio; la etapa `descargar` los baja. |
+| Rásteres de clasificación, 30 GeoTIFF (6,9 GB) | Carpetas de Drive: [reglas](https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6) y [HMM](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf), ambas con las ecorregiones e01–e15. No se guardan en el repositorio; la etapa `descargar` los baja. |
 | Lista de archivos de Drive | [`datos/drive_manifest.json`](datos/drive_manifest.json) |
 | Leyenda de clases | [`datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx`](datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx) |
 | Regiones administrativas | [`datos/regiones/Regional.shp`](datos/regiones/) (16 regiones y la Zona sin demarcar) |
@@ -86,7 +86,7 @@ sbatch slurm/superficies.sbatch                        # todas las etapas
 ETAPA=calcular METODO=hmm sbatch slurm/superficies.sbatch
 ```
 
-El script pide 4 CPU, 32 GB y 2 horas. La corrida completa de los 29 rásteres toma unos 10 minutos en 4 CPU. El log queda en `~/logs/superficies_v03_<job>.out`.
+El script pide 4 CPU, 32 GB y 2 horas. La corrida completa de los 30 rásteres toma unos 10 minutos en 4 CPU. El log queda en `~/logs/superficies_v03_<job>.out`.
 
 ### Rásteres en otra carpeta
 
@@ -113,7 +113,6 @@ En `resultados/series_temporales_1996_2025/` hay una carpeta por vista (`ecoregi
 
 ## Advertencias
 
-- **HMM no tiene ecorregión 15.** Aysén, Magallanes y el total nacional de HMM cubren menos territorio que los de reglas. El visor y el `LEEME.txt` de las figuras lo avisan donde aplica.
 - **Bandas `y2026`:** están en todos los rásteres y entran en las tablas, no en las figuras.
 - **Límites regionales:** cada píxel de borde va entero a una región. En la Región Metropolitana el peor caso es cerca de 0,09 % de su superficie.
 - **Exactitud temática:** las hectáreas reflejan el mapa tal como está clasificado. Para una superficie ajustada por error, con intervalos de confianza, hace falta una evaluación de exactitud con puntos de referencia (Olofsson et al., 2014).
