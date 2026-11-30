@@ -29,6 +29,7 @@ def leer_parciales(config: Config) -> pd.DataFrame:
         if metodo not in config.metodos:
             continue
         tabla = pd.read_csv(ruta)
+        tabla["pixel_id"] = tabla["pixel_id"].replace(config.metodos[metodo].reclasificacion)
         tabla.insert(0, "ecoregion", eco)
         tabla.insert(0, "metodo", metodo)
         partes.append(tabla)

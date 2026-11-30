@@ -133,6 +133,8 @@ def ejecutar(
     forzar: bool = False,
     procesos: int | None = None,
 ) -> None:
+    if not config.metodos_tipo("ecorregion", metodos):
+        return
     rasters = listar(config, metodos, ecos)
     if not rasters:
         raise SystemExit(f"No hay rásteres en {config.rasters}. Corre primero la etapa descargar.")

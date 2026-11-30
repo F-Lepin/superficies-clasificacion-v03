@@ -17,6 +17,17 @@ drive = "https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v
 carpeta = "hmm_version_03"
 drive = "https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf"
 
+# Colección 2: un ráster nacional por año (classification_AAAA.tif, 1999–2024). Se cuenta
+# dentro de la huella de las ecorregiones de reglas y hmm, sobre la misma grilla.
+[metodos.col2]
+carpeta = "coleccion_02"
+drive = "https://drive.google.com/drive/folders/1QJHVL_7k9dA_HO00RRij-ZP-8WFtrCvL"
+tipo = "anual"
+etiqueta = "Col. 2"
+figuras = false
+# Códigos propios de la colección 2; se aplica antes de [reclasificacion].
+reclasificacion = { 59 = 3, 60 = 3 }
+
 [regiones]
 campo_codigo = "codregion"
 campo_nombre = "Region"

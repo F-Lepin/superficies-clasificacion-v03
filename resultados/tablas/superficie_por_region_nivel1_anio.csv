@@ -1,4 +1,2242 @@
 metodo,codregion,region,anio,grupo_nivel1,hectareas
+col2,15,Región de Arica y Parinacota,1999,1. Bosque,523.350475
+col2,15,Región de Arica y Parinacota,1999,2. Vegetación herbácea y arbustiva,761016.315460
+col2,15,Región de Arica y Parinacota,1999,3. Agropecuario,8526.073731
+col2,15,Región de Arica y Parinacota,1999,4. No Vegetado,906644.026651
+col2,15,Región de Arica y Parinacota,1999,5. Cuerpo de agua,10807.651492
+col2,15,Región de Arica y Parinacota,2000,1. Bosque,396.700250
+col2,15,Región de Arica y Parinacota,2000,2. Vegetación herbácea y arbustiva,764638.595729
+col2,15,Región de Arica y Parinacota,2000,3. Agropecuario,8387.980927
+col2,15,Región de Arica y Parinacota,2000,4. No Vegetado,903273.355708
+col2,15,Región de Arica y Parinacota,2000,5. Cuerpo de agua,10820.785191
+col2,15,Región de Arica y Parinacota,2001,1. Bosque,459.737586
+col2,15,Región de Arica y Parinacota,2001,2. Vegetación herbácea y arbustiva,766309.361928
+col2,15,Región de Arica y Parinacota,2001,3. Agropecuario,8469.620499
+col2,15,Región de Arica y Parinacota,2001,4. No Vegetado,901466.475362
+col2,15,Región de Arica y Parinacota,2001,5. Cuerpo de agua,10812.222432
+col2,15,Región de Arica y Parinacota,2002,1. Bosque,468.754276
+col2,15,Región de Arica y Parinacota,2002,2. Vegetación herbácea y arbustiva,764740.325628
+col2,15,Región de Arica y Parinacota,2002,3. Agropecuario,8370.470686
+col2,15,Región de Arica y Parinacota,2002,4. No Vegetado,903759.084981
+col2,15,Región de Arica y Parinacota,2002,5. Cuerpo de agua,10178.782237
+col2,15,Región de Arica y Parinacota,2003,1. Bosque,454.824065
+col2,15,Región de Arica y Parinacota,2003,2. Vegetación herbácea y arbustiva,761240.628068
+col2,15,Región de Arica y Parinacota,2003,3. Agropecuario,8390.283137
+col2,15,Región de Arica y Parinacota,2003,4. No Vegetado,907629.448107
+col2,15,Región de Arica y Parinacota,2003,5. Cuerpo de agua,9802.234428
+col2,15,Región de Arica y Parinacota,2004,1. Bosque,469.842703
+col2,15,Región de Arica y Parinacota,2004,2. Vegetación herbácea y arbustiva,753382.330788
+col2,15,Región de Arica y Parinacota,2004,3. Agropecuario,8442.124409
+col2,15,Región de Arica y Parinacota,2004,4. No Vegetado,915518.966088
+col2,15,Región de Arica y Parinacota,2004,5. Cuerpo de agua,9704.153821
+col2,15,Región de Arica y Parinacota,2005,1. Bosque,385.187488
+col2,15,Región de Arica y Parinacota,2005,2. Vegetación herbácea y arbustiva,748316.323687
+col2,15,Región de Arica y Parinacota,2005,3. Agropecuario,8459.682324
+col2,15,Región de Arica y Parinacota,2005,4. No Vegetado,920746.551195
+col2,15,Región de Arica y Parinacota,2005,5. Cuerpo de agua,9609.673110
+col2,15,Región de Arica y Parinacota,2006,1. Bosque,391.628808
+col2,15,Región de Arica y Parinacota,2006,2. Vegetación herbácea y arbustiva,747091.876827
+col2,15,Región de Arica y Parinacota,2006,3. Agropecuario,8509.633380
+col2,15,Región de Arica y Parinacota,2006,4. No Vegetado,921967.415958
+col2,15,Región de Arica y Parinacota,2006,5. Cuerpo de agua,9556.862832
+col2,15,Región de Arica y Parinacota,2007,1. Bosque,405.492392
+col2,15,Región de Arica y Parinacota,2007,2. Vegetación herbácea y arbustiva,743029.978937
+col2,15,Región de Arica y Parinacota,2007,3. Agropecuario,8477.411855
+col2,15,Región de Arica y Parinacota,2007,4. No Vegetado,927178.797074
+col2,15,Región de Arica y Parinacota,2007,5. Cuerpo de agua,8425.737550
+col2,15,Región de Arica y Parinacota,2008,1. Bosque,436.980623
+col2,15,Región de Arica y Parinacota,2008,2. Vegetación herbácea y arbustiva,749560.051308
+col2,15,Región de Arica y Parinacota,2008,3. Agropecuario,8617.834264
+col2,15,Región de Arica y Parinacota,2008,4. No Vegetado,920776.537822
+col2,15,Región de Arica y Parinacota,2008,5. Cuerpo de agua,8126.013788
+col2,15,Región de Arica y Parinacota,2009,1. Bosque,429.202040
+col2,15,Región de Arica y Parinacota,2009,2. Vegetación herbácea y arbustiva,765631.764666
+col2,15,Región de Arica y Parinacota,2009,3. Agropecuario,8691.693626
+col2,15,Región de Arica y Parinacota,2009,4. No Vegetado,905039.551853
+col2,15,Región de Arica y Parinacota,2009,5. Cuerpo de agua,7725.205623
+col2,15,Región de Arica y Parinacota,2010,1. Bosque,415.524752
+col2,15,Región de Arica y Parinacota,2010,2. Vegetación herbácea y arbustiva,767866.401150
+col2,15,Región de Arica y Parinacota,2010,3. Agropecuario,8700.603576
+col2,15,Región de Arica y Parinacota,2010,4. No Vegetado,902851.744665
+col2,15,Región de Arica y Parinacota,2010,5. Cuerpo de agua,7683.143662
+col2,15,Región de Arica y Parinacota,2011,1. Bosque,349.480243
+col2,15,Región de Arica y Parinacota,2011,2. Vegetación herbácea y arbustiva,785604.965653
+col2,15,Región de Arica y Parinacota,2011,3. Agropecuario,8810.577308
+col2,15,Región de Arica y Parinacota,2011,4. No Vegetado,884456.552063
+col2,15,Región de Arica y Parinacota,2011,5. Cuerpo de agua,8295.842539
+col2,15,Región de Arica y Parinacota,2012,1. Bosque,232.233845
+col2,15,Región de Arica y Parinacota,2012,2. Vegetación herbácea y arbustiva,785501.735861
+col2,15,Región de Arica y Parinacota,2012,3. Agropecuario,8887.393893
+col2,15,Región de Arica y Parinacota,2012,4. No Vegetado,883831.618594
+col2,15,Región de Arica y Parinacota,2012,5. Cuerpo de agua,9064.435616
+col2,15,Región de Arica y Parinacota,2013,1. Bosque,274.339125
+col2,15,Región de Arica y Parinacota,2013,2. Vegetación herbácea y arbustiva,783735.534925
+col2,15,Región de Arica y Parinacota,2013,3. Agropecuario,9096.290211
+col2,15,Región de Arica y Parinacota,2013,4. No Vegetado,886182.056030
+col2,15,Región de Arica y Parinacota,2013,5. Cuerpo de agua,8229.197517
+col2,15,Región de Arica y Parinacota,2014,1. Bosque,287.596022
+col2,15,Región de Arica y Parinacota,2014,2. Vegetación herbácea y arbustiva,776336.150189
+col2,15,Región de Arica y Parinacota,2014,3. Agropecuario,9258.801950
+col2,15,Región de Arica y Parinacota,2014,4. No Vegetado,893765.940922
+col2,15,Región de Arica y Parinacota,2014,5. Cuerpo de agua,7868.928725
+col2,15,Región de Arica y Parinacota,2015,1. Bosque,270.526556
+col2,15,Región de Arica y Parinacota,2015,2. Vegetación herbácea y arbustiva,776218.988707
+col2,15,Región de Arica y Parinacota,2015,3. Agropecuario,9410.354455
+col2,15,Región de Arica y Parinacota,2015,4. No Vegetado,893709.309484
+col2,15,Región de Arica y Parinacota,2015,5. Cuerpo de agua,7908.238604
+col2,15,Región de Arica y Parinacota,2016,1. Bosque,234.454759
+col2,15,Región de Arica y Parinacota,2016,2. Vegetación herbácea y arbustiva,773681.455099
+col2,15,Región de Arica y Parinacota,2016,3. Agropecuario,9386.877007
+col2,15,Región de Arica y Parinacota,2016,4. No Vegetado,896166.010434
+col2,15,Región de Arica y Parinacota,2016,5. Cuerpo de agua,8048.620505
+col2,15,Región de Arica y Parinacota,2017,1. Bosque,172.862889
+col2,15,Región de Arica y Parinacota,2017,2. Vegetación herbácea y arbustiva,768249.319729
+col2,15,Región de Arica y Parinacota,2017,3. Agropecuario,9542.230276
+col2,15,Región de Arica y Parinacota,2017,4. No Vegetado,901250.221686
+col2,15,Región de Arica y Parinacota,2017,5. Cuerpo de agua,8302.783225
+col2,15,Región de Arica y Parinacota,2018,1. Bosque,137.281488
+col2,15,Región de Arica y Parinacota,2018,2. Vegetación herbácea y arbustiva,768727.985623
+col2,15,Región de Arica y Parinacota,2018,3. Agropecuario,9739.954422
+col2,15,Región de Arica y Parinacota,2018,4. No Vegetado,899623.974001
+col2,15,Región de Arica y Parinacota,2018,5. Cuerpo de agua,9288.222273
+col2,15,Región de Arica y Parinacota,2019,1. Bosque,129.983312
+col2,15,Región de Arica y Parinacota,2019,2. Vegetación herbácea y arbustiva,778718.346765
+col2,15,Región de Arica y Parinacota,2019,3. Agropecuario,9968.495206
+col2,15,Región de Arica y Parinacota,2019,4. No Vegetado,889323.666257
+col2,15,Región de Arica y Parinacota,2019,5. Cuerpo de agua,9376.926267
+col2,15,Región de Arica y Parinacota,2020,1. Bosque,105.373671
+col2,15,Región de Arica y Parinacota,2020,2. Vegetación herbácea y arbustiva,786600.056759
+col2,15,Región de Arica y Parinacota,2020,3. Agropecuario,10197.271806
+col2,15,Región de Arica y Parinacota,2020,4. No Vegetado,880570.974226
+col2,15,Región de Arica y Parinacota,2020,5. Cuerpo de agua,10043.741346
+col2,15,Región de Arica y Parinacota,2021,1. Bosque,140.944053
+col2,15,Región de Arica y Parinacota,2021,2. Vegetación herbácea y arbustiva,782942.667678
+col2,15,Región de Arica y Parinacota,2021,3. Agropecuario,10394.185614
+col2,15,Región de Arica y Parinacota,2021,4. No Vegetado,883648.037647
+col2,15,Región de Arica y Parinacota,2021,5. Cuerpo de agua,10391.582816
+col2,15,Región de Arica y Parinacota,2022,1. Bosque,149.523717
+col2,15,Región de Arica y Parinacota,2022,2. Vegetación herbácea y arbustiva,785339.114039
+col2,15,Región de Arica y Parinacota,2022,3. Agropecuario,10618.410221
+col2,15,Región de Arica y Parinacota,2022,4. No Vegetado,881590.270181
+col2,15,Región de Arica y Parinacota,2022,5. Cuerpo de agua,9820.099651
+col2,15,Región de Arica y Parinacota,2023,1. Bosque,151.725535
+col2,15,Región de Arica y Parinacota,2023,2. Vegetación herbácea y arbustiva,800616.279775
+col2,15,Región de Arica y Parinacota,2023,3. Agropecuario,10864.068132
+col2,15,Región de Arica y Parinacota,2023,4. No Vegetado,866333.724255
+col2,15,Región de Arica y Parinacota,2023,5. Cuerpo de agua,9551.620108
+col2,15,Región de Arica y Parinacota,2024,1. Bosque,171.845137
+col2,15,Región de Arica y Parinacota,2024,2. Vegetación herbácea y arbustiva,809040.787596
+col2,15,Región de Arica y Parinacota,2024,3. Agropecuario,11147.933347
+col2,15,Región de Arica y Parinacota,2024,4. No Vegetado,856695.887952
+col2,15,Región de Arica y Parinacota,2024,5. Cuerpo de agua,10460.963775
+col2,1,Región de Tarapacá,1999,1. Bosque,19554.357772
+col2,1,Región de Tarapacá,1999,2. Vegetación herbácea y arbustiva,1035183.717411
+col2,1,Región de Tarapacá,1999,3. Agropecuario,1510.114434
+col2,1,Región de Tarapacá,1999,4. No Vegetado,3169689.157341
+col2,1,Región de Tarapacá,1999,5. Cuerpo de agua,5193.980304
+col2,1,Región de Tarapacá,2000,1. Bosque,19421.411608
+col2,1,Región de Tarapacá,2000,2. Vegetación herbácea y arbustiva,1038666.904030
+col2,1,Región de Tarapacá,2000,3. Agropecuario,1528.932065
+col2,1,Región de Tarapacá,2000,4. No Vegetado,3166293.402684
+col2,1,Región de Tarapacá,2000,5. Cuerpo de agua,5220.676876
+col2,1,Región de Tarapacá,2001,1. Bosque,19488.624915
+col2,1,Región de Tarapacá,2001,2. Vegetación herbácea y arbustiva,1036746.477916
+col2,1,Región de Tarapacá,2001,3. Agropecuario,1525.354390
+col2,1,Región de Tarapacá,2001,4. No Vegetado,3167562.930442
+col2,1,Región de Tarapacá,2001,5. Cuerpo de agua,5807.939600
+col2,1,Región de Tarapacá,2002,1. Bosque,19047.510858
+col2,1,Región de Tarapacá,2002,2. Vegetación herbácea y arbustiva,1027026.604745
+col2,1,Región de Tarapacá,2002,3. Agropecuario,1545.287458
+col2,1,Región de Tarapacá,2002,4. No Vegetado,3178229.390890
+col2,1,Región de Tarapacá,2002,5. Cuerpo de agua,5282.533313
+col2,1,Región de Tarapacá,2003,1. Bosque,17822.840449
+col2,1,Región de Tarapacá,2003,2. Vegetación herbácea y arbustiva,1007301.224693
+col2,1,Región de Tarapacá,2003,3. Agropecuario,1524.712428
+col2,1,Región de Tarapacá,2003,4. No Vegetado,3200046.021087
+col2,1,Región de Tarapacá,2003,5. Cuerpo de agua,4436.528606
+col2,1,Región de Tarapacá,2004,1. Bosque,17887.087869
+col2,1,Región de Tarapacá,2004,2. Vegetación herbácea y arbustiva,1012682.058417
+col2,1,Región de Tarapacá,2004,3. Agropecuario,1537.787788
+col2,1,Región de Tarapacá,2004,4. No Vegetado,3194524.258348
+col2,1,Región de Tarapacá,2004,5. Cuerpo de agua,4500.134843
+col2,1,Región de Tarapacá,2005,1. Bosque,17891.252404
+col2,1,Región de Tarapacá,2005,2. Vegetación herbácea y arbustiva,1021543.190008
+col2,1,Región de Tarapacá,2005,3. Agropecuario,1519.483916
+col2,1,Región de Tarapacá,2005,4. No Vegetado,3185584.100593
+col2,1,Región de Tarapacá,2005,5. Cuerpo de agua,4593.300342
+col2,1,Región de Tarapacá,2006,1. Bosque,17990.649228
+col2,1,Región de Tarapacá,2006,2. Vegetación herbácea y arbustiva,1029840.837725
+col2,1,Región de Tarapacá,2006,3. Agropecuario,1530.451806
+col2,1,Región de Tarapacá,2006,4. No Vegetado,3177042.153054
+col2,1,Región de Tarapacá,2006,5. Cuerpo de agua,4727.235450
+col2,1,Región de Tarapacá,2007,1. Bosque,17889.638222
+col2,1,Región de Tarapacá,2007,2. Vegetación herbácea y arbustiva,1032445.511615
+col2,1,Región de Tarapacá,2007,3. Agropecuario,1441.856640
+col2,1,Región de Tarapacá,2007,4. No Vegetado,3174786.483689
+col2,1,Región de Tarapacá,2007,5. Cuerpo de agua,4567.837096
+col2,1,Región de Tarapacá,2008,1. Bosque,18864.937781
+col2,1,Región de Tarapacá,2008,2. Vegetación herbácea y arbustiva,1034646.748236
+col2,1,Región de Tarapacá,2008,3. Agropecuario,1421.014468
+col2,1,Región de Tarapacá,2008,4. No Vegetado,3171535.131363
+col2,1,Región de Tarapacá,2008,5. Cuerpo de agua,4663.495416
+col2,1,Región de Tarapacá,2009,1. Bosque,19571.646712
+col2,1,Región de Tarapacá,2009,2. Vegetación herbácea y arbustiva,1035071.727259
+col2,1,Región de Tarapacá,2009,3. Agropecuario,1437.587027
+col2,1,Región de Tarapacá,2009,4. No Vegetado,3170410.868317
+col2,1,Región de Tarapacá,2009,5. Cuerpo de agua,4639.497949
+col2,1,Región de Tarapacá,2010,1. Bosque,19703.374398
+col2,1,Región de Tarapacá,2010,2. Vegetación herbácea y arbustiva,1040110.002894
+col2,1,Región de Tarapacá,2010,3. Agropecuario,1451.691290
+col2,1,Región de Tarapacá,2010,4. No Vegetado,3165112.400434
+col2,1,Región de Tarapacá,2010,5. Cuerpo de agua,4753.858246
+col2,1,Región de Tarapacá,2011,1. Bosque,20212.239607
+col2,1,Región de Tarapacá,2011,2. Vegetación herbácea y arbustiva,1044160.210158
+col2,1,Región de Tarapacá,2011,3. Agropecuario,1482.614021
+col2,1,Región de Tarapacá,2011,4. No Vegetado,3159881.302614
+col2,1,Región de Tarapacá,2011,5. Cuerpo de agua,5394.960863
+col2,1,Región de Tarapacá,2012,1. Bosque,19963.717290
+col2,1,Región de Tarapacá,2012,2. Vegetación herbácea y arbustiva,1041146.611755
+col2,1,Región de Tarapacá,2012,3. Agropecuario,1478.663887
+col2,1,Región de Tarapacá,2012,4. No Vegetado,3162972.054545
+col2,1,Región de Tarapacá,2012,5. Cuerpo de agua,5570.279784
+col2,1,Región de Tarapacá,2013,1. Bosque,19345.265340
+col2,1,Región de Tarapacá,2013,2. Vegetación herbácea y arbustiva,1028937.288664
+col2,1,Región de Tarapacá,2013,3. Agropecuario,1515.564977
+col2,1,Región de Tarapacá,2013,4. No Vegetado,3175884.283188
+col2,1,Región de Tarapacá,2013,5. Cuerpo de agua,5448.925094
+col2,1,Región de Tarapacá,2014,1. Bosque,19371.993343
+col2,1,Región de Tarapacá,2014,2. Vegetación herbácea y arbustiva,1017440.439454
+col2,1,Región de Tarapacá,2014,3. Agropecuario,1525.589153
+col2,1,Región de Tarapacá,2014,4. No Vegetado,3187324.971218
+col2,1,Región de Tarapacá,2014,5. Cuerpo de agua,5468.334092
+col2,1,Región de Tarapacá,2015,1. Bosque,19579.293024
+col2,1,Región de Tarapacá,2015,2. Vegetación herbácea y arbustiva,1014752.687690
+col2,1,Región de Tarapacá,2015,3. Agropecuario,1529.112899
+col2,1,Región de Tarapacá,2015,4. No Vegetado,3189577.128808
+col2,1,Región de Tarapacá,2015,5. Cuerpo de agua,5693.104841
+col2,1,Región de Tarapacá,2016,1. Bosque,19234.986702
+col2,1,Región de Tarapacá,2016,2. Vegetación herbácea y arbustiva,1012593.474803
+col2,1,Región de Tarapacá,2016,3. Agropecuario,1535.749088
+col2,1,Región de Tarapacá,2016,4. No Vegetado,3191995.815971
+col2,1,Región de Tarapacá,2016,5. Cuerpo de agua,5771.300699
+col2,1,Región de Tarapacá,2017,1. Bosque,19915.158531
+col2,1,Región de Tarapacá,2017,2. Vegetación herbácea y arbustiva,1047608.442690
+col2,1,Región de Tarapacá,2017,3. Agropecuario,1635.905772
+col2,1,Región de Tarapacá,2017,4. No Vegetado,3155655.845621
+col2,1,Región de Tarapacá,2017,5. Cuerpo de agua,6315.974648
+col2,1,Región de Tarapacá,2018,1. Bosque,19905.357155
+col2,1,Región de Tarapacá,2018,2. Vegetación herbácea y arbustiva,1044228.940484
+col2,1,Región de Tarapacá,2018,3. Agropecuario,1718.631344
+col2,1,Región de Tarapacá,2018,4. No Vegetado,3158812.323526
+col2,1,Región de Tarapacá,2018,5. Cuerpo de agua,6466.074754
+col2,1,Región de Tarapacá,2019,1. Bosque,19814.175611
+col2,1,Región de Tarapacá,2019,2. Vegetación herbácea y arbustiva,1043636.908220
+col2,1,Región de Tarapacá,2019,3. Agropecuario,1799.039090
+col2,1,Región de Tarapacá,2019,4. No Vegetado,3158971.891473
+col2,1,Región de Tarapacá,2019,5. Cuerpo de agua,6909.312868
+col2,1,Región de Tarapacá,2020,1. Bosque,19873.136192
+col2,1,Región de Tarapacá,2020,2. Vegetación herbácea y arbustiva,1051815.758833
+col2,1,Región de Tarapacá,2020,3. Agropecuario,1832.196595
+col2,1,Región de Tarapacá,2020,4. No Vegetado,3150967.101652
+col2,1,Región de Tarapacá,2020,5. Cuerpo de agua,6643.133990
+col2,1,Región de Tarapacá,2021,1. Bosque,19342.271156
+col2,1,Región de Tarapacá,2021,2. Vegetación herbácea y arbustiva,1024376.365451
+col2,1,Región de Tarapacá,2021,3. Agropecuario,1780.655520
+col2,1,Región de Tarapacá,2021,4. No Vegetado,3179380.184542
+col2,1,Región de Tarapacá,2021,5. Cuerpo de agua,6251.850593
+col2,1,Región de Tarapacá,2022,1. Bosque,18941.643015
+col2,1,Región de Tarapacá,2022,2. Vegetación herbácea y arbustiva,1023385.541743
+col2,1,Región de Tarapacá,2022,3. Agropecuario,1840.417881
+col2,1,Región de Tarapacá,2022,4. No Vegetado,3180946.070887
+col2,1,Región de Tarapacá,2022,5. Cuerpo de agua,6017.653735
+col2,1,Región de Tarapacá,2023,1. Bosque,18253.967355
+col2,1,Región de Tarapacá,2023,2. Vegetación herbácea y arbustiva,1024738.030104
+col2,1,Región de Tarapacá,2023,3. Agropecuario,1897.675321
+col2,1,Región de Tarapacá,2023,4. No Vegetado,3180984.424439
+col2,1,Región de Tarapacá,2023,5. Cuerpo de agua,5257.230044
+col2,1,Región de Tarapacá,2024,1. Bosque,18032.545503
+col2,1,Región de Tarapacá,2024,2. Vegetación herbácea y arbustiva,1038850.140635
+col2,1,Región de Tarapacá,2024,3. Agropecuario,2147.628373
+col2,1,Región de Tarapacá,2024,4. No Vegetado,3166995.386293
+col2,1,Región de Tarapacá,2024,5. Cuerpo de agua,5105.626456
+col2,2,Región de Antofagasta,1999,1. Bosque,1724.159292
+col2,2,Región de Antofagasta,1999,2. Vegetación herbácea y arbustiva,954839.164422
+col2,2,Región de Antofagasta,1999,3. Agropecuario,4564.422041
+col2,2,Región de Antofagasta,1999,4. No Vegetado,11623621.523067
+col2,2,Región de Antofagasta,1999,5. Cuerpo de agua,27011.851011
+col2,2,Región de Antofagasta,2000,1. Bosque,1619.427754
+col2,2,Región de Antofagasta,2000,2. Vegetación herbácea y arbustiva,1021933.645673
+col2,2,Región de Antofagasta,2000,3. Agropecuario,4357.208822
+col2,2,Región de Antofagasta,2000,4. No Vegetado,11556724.599432
+col2,2,Región de Antofagasta,2000,5. Cuerpo de agua,27126.238155
+col2,2,Región de Antofagasta,2001,1. Bosque,1506.422788
+col2,2,Región de Antofagasta,2001,2. Vegetación herbácea y arbustiva,1039008.170837
+col2,2,Región de Antofagasta,2001,3. Agropecuario,4257.140066
+col2,2,Región de Antofagasta,2001,4. No Vegetado,11539674.365152
+col2,2,Región de Antofagasta,2001,5. Cuerpo de agua,27315.020991
+col2,2,Región de Antofagasta,2002,1. Bosque,1533.774039
+col2,2,Región de Antofagasta,2002,2. Vegetación herbácea y arbustiva,1084424.174436
+col2,2,Región de Antofagasta,2002,3. Agropecuario,4188.999509
+col2,2,Región de Antofagasta,2002,4. No Vegetado,11493198.078316
+col2,2,Región de Antofagasta,2002,5. Cuerpo de agua,28416.093533
+col2,2,Región de Antofagasta,2003,1. Bosque,1492.019911
+col2,2,Región de Antofagasta,2003,2. Vegetación herbácea y arbustiva,1122071.882558
+col2,2,Región de Antofagasta,2003,3. Agropecuario,4116.043890
+col2,2,Región de Antofagasta,2003,4. No Vegetado,11456237.793061
+col2,2,Región de Antofagasta,2003,5. Cuerpo de agua,27843.380413
+col2,2,Región de Antofagasta,2004,1. Bosque,1528.652632
+col2,2,Región de Antofagasta,2004,2. Vegetación herbácea y arbustiva,1148438.197995
+col2,2,Región de Antofagasta,2004,3. Agropecuario,4079.203681
+col2,2,Región de Antofagasta,2004,4. No Vegetado,11429821.597684
+col2,2,Región de Antofagasta,2004,5. Cuerpo de agua,27893.467843
+col2,2,Región de Antofagasta,2005,1. Bosque,1510.824556
+col2,2,Región de Antofagasta,2005,2. Vegetación herbácea y arbustiva,1162872.751436
+col2,2,Región de Antofagasta,2005,3. Agropecuario,4039.845094
+col2,2,Región de Antofagasta,2005,4. No Vegetado,11414044.676039
+col2,2,Región de Antofagasta,2005,5. Cuerpo de agua,29293.022706
+col2,2,Región de Antofagasta,2006,1. Bosque,1736.085800
+col2,2,Región de Antofagasta,2006,2. Vegetación herbácea y arbustiva,1216753.599076
+col2,2,Región de Antofagasta,2006,3. Agropecuario,3994.541480
+col2,2,Región de Antofagasta,2006,4. No Vegetado,11359032.779389
+col2,2,Región de Antofagasta,2006,5. Cuerpo de agua,30244.114086
+col2,2,Región de Antofagasta,2007,1. Bosque,1891.308210
+col2,2,Región de Antofagasta,2007,2. Vegetación herbácea y arbustiva,1208096.686122
+col2,2,Región de Antofagasta,2007,3. Agropecuario,3962.849681
+col2,2,Región de Antofagasta,2007,4. No Vegetado,11368459.688594
+col2,2,Región de Antofagasta,2007,5. Cuerpo de agua,29350.587226
+col2,2,Región de Antofagasta,2008,1. Bosque,1946.075881
+col2,2,Región de Antofagasta,2008,2. Vegetación herbácea y arbustiva,1147539.436990
+col2,2,Región de Antofagasta,2008,3. Agropecuario,3897.063020
+col2,2,Región de Antofagasta,2008,4. No Vegetado,11429330.141542
+col2,2,Región de Antofagasta,2008,5. Cuerpo de agua,29048.402397
+col2,2,Región de Antofagasta,2009,1. Bosque,1964.565076
+col2,2,Región de Antofagasta,2009,2. Vegetación herbácea y arbustiva,1128141.843442
+col2,2,Región de Antofagasta,2009,3. Agropecuario,3874.155508
+col2,2,Región de Antofagasta,2009,4. No Vegetado,11449347.968259
+col2,2,Región de Antofagasta,2009,5. Cuerpo de agua,28432.587546
+col2,2,Región de Antofagasta,2010,1. Bosque,2031.470660
+col2,2,Región de Antofagasta,2010,2. Vegetación herbácea y arbustiva,1122441.532023
+col2,2,Región de Antofagasta,2010,3. Agropecuario,3875.492827
+col2,2,Región de Antofagasta,2010,4. No Vegetado,11453137.584126
+col2,2,Región de Antofagasta,2010,5. Cuerpo de agua,30275.040195
+col2,2,Región de Antofagasta,2011,1. Bosque,2060.488423
+col2,2,Región de Antofagasta,2011,2. Vegetación herbácea y arbustiva,1111909.230715
+col2,2,Región de Antofagasta,2011,3. Agropecuario,3844.181087
+col2,2,Región de Antofagasta,2011,4. No Vegetado,11458183.614168
+col2,2,Región de Antofagasta,2011,5. Cuerpo de agua,35763.605439
+col2,2,Región de Antofagasta,2012,1. Bosque,1830.235483
+col2,2,Región de Antofagasta,2012,2. Vegetación herbácea y arbustiva,1197331.670618
+col2,2,Región de Antofagasta,2012,3. Agropecuario,3768.864490
+col2,2,Región de Antofagasta,2012,4. No Vegetado,11369676.783626
+col2,2,Región de Antofagasta,2012,5. Cuerpo de agua,39153.565615
+col2,2,Región de Antofagasta,2013,1. Bosque,1935.296541
+col2,2,Región de Antofagasta,2013,2. Vegetación herbácea y arbustiva,1255756.618836
+col2,2,Región de Antofagasta,2013,3. Agropecuario,3766.753778
+col2,2,Región de Antofagasta,2013,4. No Vegetado,11308333.321550
+col2,2,Región de Antofagasta,2013,5. Cuerpo de agua,41969.129128
+col2,2,Región de Antofagasta,2014,1. Bosque,1970.733288
+col2,2,Región de Antofagasta,2014,2. Vegetación herbácea y arbustiva,1346864.013187
+col2,2,Región de Antofagasta,2014,3. Agropecuario,3773.375737
+col2,2,Región de Antofagasta,2014,4. No Vegetado,11216752.251119
+col2,2,Región de Antofagasta,2014,5. Cuerpo de agua,42400.746500
+col2,2,Región de Antofagasta,2015,1. Bosque,1943.905769
+col2,2,Región de Antofagasta,2015,2. Vegetación herbácea y arbustiva,1402118.480689
+col2,2,Región de Antofagasta,2015,3. Agropecuario,3713.843593
+col2,2,Región de Antofagasta,2015,4. No Vegetado,11158586.954200
+col2,2,Región de Antofagasta,2015,5. Cuerpo de agua,45397.935579
+col2,2,Región de Antofagasta,2016,1. Bosque,1871.774736
+col2,2,Región de Antofagasta,2016,2. Vegetación herbácea y arbustiva,1402292.404362
+col2,2,Región de Antofagasta,2016,3. Agropecuario,3687.570405
+col2,2,Región de Antofagasta,2016,4. No Vegetado,11160967.027776
+col2,2,Región de Antofagasta,2016,5. Cuerpo de agua,42942.342557
+col2,2,Región de Antofagasta,2017,1. Bosque,1699.937680
+col2,2,Región de Antofagasta,2017,2. Vegetación herbácea y arbustiva,1383161.166268
+col2,2,Región de Antofagasta,2017,3. Agropecuario,3593.338308
+col2,2,Región de Antofagasta,2017,4. No Vegetado,11178822.156671
+col2,2,Región de Antofagasta,2017,5. Cuerpo de agua,44484.520906
+col2,2,Región de Antofagasta,2018,1. Bosque,1600.181120
+col2,2,Región de Antofagasta,2018,2. Vegetación herbácea y arbustiva,1370265.672319
+col2,2,Región de Antofagasta,2018,3. Agropecuario,3568.251399
+col2,2,Región de Antofagasta,2018,4. No Vegetado,11193431.205008
+col2,2,Región de Antofagasta,2018,5. Cuerpo de agua,42895.809985
+col2,2,Región de Antofagasta,2019,1. Bosque,1480.166216
+col2,2,Región de Antofagasta,2019,2. Vegetación herbácea y arbustiva,1315458.916649
+col2,2,Región de Antofagasta,2019,3. Agropecuario,3561.129301
+col2,2,Región de Antofagasta,2019,4. No Vegetado,11246374.356623
+col2,2,Región de Antofagasta,2019,5. Cuerpo de agua,44886.551047
+col2,2,Región de Antofagasta,2020,1. Bosque,1293.080418
+col2,2,Región de Antofagasta,2020,2. Vegetación herbácea y arbustiva,1280551.104438
+col2,2,Región de Antofagasta,2020,3. Agropecuario,3502.311690
+col2,2,Región de Antofagasta,2020,4. No Vegetado,11282437.588160
+col2,2,Región de Antofagasta,2020,5. Cuerpo de agua,43977.035129
+col2,2,Región de Antofagasta,2021,1. Bosque,1348.531805
+col2,2,Región de Antofagasta,2021,2. Vegetación herbácea y arbustiva,1285999.309265
+col2,2,Región de Antofagasta,2021,3. Agropecuario,3530.845619
+col2,2,Región de Antofagasta,2021,4. No Vegetado,11283189.337968
+col2,2,Región de Antofagasta,2021,5. Cuerpo de agua,37693.095179
+col2,2,Región de Antofagasta,2022,1. Bosque,1421.006796
+col2,2,Región de Antofagasta,2022,2. Vegetación herbácea y arbustiva,1276777.681585
+col2,2,Región de Antofagasta,2022,3. Agropecuario,3573.613832
+col2,2,Región de Antofagasta,2022,4. No Vegetado,11295522.568973
+col2,2,Región de Antofagasta,2022,5. Cuerpo de agua,34466.248647
+col2,2,Región de Antofagasta,2023,1. Bosque,1413.836161
+col2,2,Región de Antofagasta,2023,2. Vegetación herbácea y arbustiva,1298881.837879
+col2,2,Región de Antofagasta,2023,3. Agropecuario,3615.338083
+col2,2,Región de Antofagasta,2023,4. No Vegetado,11274767.018285
+col2,2,Región de Antofagasta,2023,5. Cuerpo de agua,33083.089429
+col2,2,Región de Antofagasta,2024,1. Bosque,1460.665410
+col2,2,Región de Antofagasta,2024,2. Vegetación herbácea y arbustiva,1273343.123220
+col2,2,Región de Antofagasta,2024,3. Agropecuario,3680.938293
+col2,2,Región de Antofagasta,2024,4. No Vegetado,11301443.732214
+col2,2,Región de Antofagasta,2024,5. Cuerpo de agua,31832.660698
+col2,3,Región de Atacama,1999,1. Bosque,124.203178
+col2,3,Región de Atacama,1999,2. Vegetación herbácea y arbustiva,1422645.666337
+col2,3,Región de Atacama,1999,3. Agropecuario,15986.371338
+col2,3,Región de Atacama,1999,4. No Vegetado,6033163.151441
+col2,3,Región de Atacama,1999,5. Cuerpo de agua,96273.563564
+col2,3,Región de Atacama,2000,1. Bosque,60.887691
+col2,3,Región de Atacama,2000,2. Vegetación herbácea y arbustiva,1388341.715249
+col2,3,Región de Atacama,2000,3. Agropecuario,15501.935079
+col2,3,Región de Atacama,2000,4. No Vegetado,6061274.641906
+col2,3,Región de Atacama,2000,5. Cuerpo de agua,103013.775929
+col2,3,Región de Atacama,2001,1. Bosque,55.047646
+col2,3,Región de Atacama,2001,2. Vegetación herbácea y arbustiva,1362033.161362
+col2,3,Región de Atacama,2001,3. Agropecuario,15230.885258
+col2,3,Región de Atacama,2001,4. No Vegetado,6091767.610723
+col2,3,Región de Atacama,2001,5. Cuerpo de agua,99106.250871
+col2,3,Región de Atacama,2002,1. Bosque,47.325126
+col2,3,Región de Atacama,2002,2. Vegetación herbácea y arbustiva,1369549.312562
+col2,3,Región de Atacama,2002,3. Agropecuario,15349.362149
+col2,3,Región de Atacama,2002,4. No Vegetado,6082814.704139
+col2,3,Región de Atacama,2002,5. Cuerpo de agua,100432.251880
+col2,3,Región de Atacama,2003,1. Bosque,45.345651
+col2,3,Región de Atacama,2003,2. Vegetación herbácea y arbustiva,1361071.122942
+col2,3,Región de Atacama,2003,3. Agropecuario,15334.318910
+col2,3,Región de Atacama,2003,4. No Vegetado,6098434.296524
+col2,3,Región de Atacama,2003,5. Cuerpo de agua,93307.871835
+col2,3,Región de Atacama,2004,1. Bosque,41.634778
+col2,3,Región de Atacama,2004,2. Vegetación herbácea y arbustiva,1333681.733145
+col2,3,Región de Atacama,2004,3. Agropecuario,15855.015918
+col2,3,Región de Atacama,2004,4. No Vegetado,6125178.778105
+col2,3,Región de Atacama,2004,5. Cuerpo de agua,93435.793912
+col2,3,Región de Atacama,2005,1. Bosque,33.499597
+col2,3,Región de Atacama,2005,2. Vegetación herbácea y arbustiva,1259807.271851
+col2,3,Región de Atacama,2005,3. Agropecuario,15948.668860
+col2,3,Región de Atacama,2005,4. No Vegetado,6188331.236230
+col2,3,Región de Atacama,2005,5. Cuerpo de agua,104072.279320
+col2,3,Región de Atacama,2006,1. Bosque,25.640407
+col2,3,Región de Atacama,2006,2. Vegetación herbácea y arbustiva,1282914.228795
+col2,3,Región de Atacama,2006,3. Agropecuario,16003.989388
+col2,3,Región de Atacama,2006,4. No Vegetado,6172164.952055
+col2,3,Región de Atacama,2006,5. Cuerpo de agua,97084.145216
+col2,3,Región de Atacama,2007,1. Bosque,22.802638
+col2,3,Región de Atacama,2007,2. Vegetación herbácea y arbustiva,1277483.970499
+col2,3,Región de Atacama,2007,3. Agropecuario,16118.104000
+col2,3,Región de Atacama,2007,4. No Vegetado,6177324.784142
+col2,3,Región de Atacama,2007,5. Cuerpo de agua,97243.294580
+col2,3,Región de Atacama,2008,1. Bosque,25.008971
+col2,3,Región de Atacama,2008,2. Vegetación herbácea y arbustiva,1260472.368479
+col2,3,Región de Atacama,2008,3. Agropecuario,16011.648846
+col2,3,Región de Atacama,2008,4. No Vegetado,6206416.333768
+col2,3,Región de Atacama,2008,5. Cuerpo de agua,85267.595791
+col2,3,Región de Atacama,2009,1. Bosque,27.595513
+col2,3,Región de Atacama,2009,2. Vegetación herbácea y arbustiva,1250906.313228
+col2,3,Región de Atacama,2009,3. Agropecuario,16518.344434
+col2,3,Región de Atacama,2009,4. No Vegetado,6217713.826165
+col2,3,Región de Atacama,2009,5. Cuerpo de agua,83026.876523
+col2,3,Región de Atacama,2010,1. Bosque,85.443962
+col2,3,Región de Atacama,2010,2. Vegetación herbácea y arbustiva,1220099.829695
+col2,3,Región de Atacama,2010,3. Agropecuario,17015.967817
+col2,3,Región de Atacama,2010,4. No Vegetado,6241953.363892
+col2,3,Región de Atacama,2010,5. Cuerpo de agua,89038.350493
+col2,3,Región de Atacama,2011,1. Bosque,104.147228
+col2,3,Región de Atacama,2011,2. Vegetación herbácea y arbustiva,1215968.944059
+col2,3,Región de Atacama,2011,3. Agropecuario,17534.466442
+col2,3,Región de Atacama,2011,4. No Vegetado,6236212.303856
+col2,3,Región de Atacama,2011,5. Cuerpo de agua,98373.094273
+col2,3,Región de Atacama,2012,1. Bosque,112.496596
+col2,3,Región de Atacama,2012,2. Vegetación herbácea y arbustiva,1239971.474514
+col2,3,Región de Atacama,2012,3. Agropecuario,17354.102729
+col2,3,Región de Atacama,2012,4. No Vegetado,6210388.379101
+col2,3,Región de Atacama,2012,5. Cuerpo de agua,100366.502919
+col2,3,Región de Atacama,2013,1. Bosque,99.945305
+col2,3,Región de Atacama,2013,2. Vegetación herbácea y arbustiva,1261114.132150
+col2,3,Región de Atacama,2013,3. Agropecuario,17178.830376
+col2,3,Región de Atacama,2013,4. No Vegetado,6147307.864132
+col2,3,Región de Atacama,2013,5. Cuerpo de agua,142492.183892
+col2,3,Región de Atacama,2014,1. Bosque,103.718575
+col2,3,Región de Atacama,2014,2. Vegetación herbácea y arbustiva,1276389.157527
+col2,3,Región de Atacama,2014,3. Agropecuario,17377.039603
+col2,3,Región de Atacama,2014,4. No Vegetado,6132366.481868
+col2,3,Región de Atacama,2014,5. Cuerpo de agua,141956.558283
+col2,3,Región de Atacama,2015,1. Bosque,94.734512
+col2,3,Región de Atacama,2015,2. Vegetación herbácea y arbustiva,1319090.216063
+col2,3,Región de Atacama,2015,3. Agropecuario,17583.604676
+col2,3,Región de Atacama,2015,4. No Vegetado,6082791.880954
+col2,3,Región de Atacama,2015,5. Cuerpo de agua,148632.519656
+col2,3,Región de Atacama,2016,1. Bosque,89.929117
+col2,3,Región de Atacama,2016,2. Vegetación herbácea y arbustiva,1317816.448571
+col2,3,Región de Atacama,2016,3. Agropecuario,17343.037723
+col2,3,Región de Atacama,2016,4. No Vegetado,6111187.389315
+col2,3,Región de Atacama,2016,5. Cuerpo de agua,121756.151131
+col2,3,Región de Atacama,2017,1. Bosque,159.549288
+col2,3,Región de Atacama,2017,2. Vegetación herbácea y arbustiva,1331436.599207
+col2,3,Región de Atacama,2017,3. Agropecuario,17655.126895
+col2,3,Región de Atacama,2017,4. No Vegetado,6116830.861698
+col2,3,Región de Atacama,2017,5. Cuerpo de agua,102110.818772
+col2,3,Región de Atacama,2018,1. Bosque,217.616567
+col2,3,Región de Atacama,2018,2. Vegetación herbácea y arbustiva,1345719.408909
+col2,3,Región de Atacama,2018,3. Agropecuario,18116.124287
+col2,3,Región de Atacama,2018,4. No Vegetado,6107906.862196
+col2,3,Región de Atacama,2018,5. Cuerpo de agua,96232.943898
+col2,3,Región de Atacama,2019,1. Bosque,245.123557
+col2,3,Región de Atacama,2019,2. Vegetación herbácea y arbustiva,1315802.446342
+col2,3,Región de Atacama,2019,3. Agropecuario,18895.462852
+col2,3,Región de Atacama,2019,4. No Vegetado,6139890.704692
+col2,3,Región de Atacama,2019,5. Cuerpo de agua,93359.218413
+col2,3,Región de Atacama,2020,1. Bosque,268.657929
+col2,3,Región de Atacama,2020,2. Vegetación herbácea y arbustiva,1299161.844832
+col2,3,Región de Atacama,2020,3. Agropecuario,19500.719579
+col2,3,Región de Atacama,2020,4. No Vegetado,6156423.338375
+col2,3,Región de Atacama,2020,5. Cuerpo de agua,92838.395147
+col2,3,Región de Atacama,2021,1. Bosque,258.232542
+col2,3,Región de Atacama,2021,2. Vegetación herbácea y arbustiva,1312646.051831
+col2,3,Región de Atacama,2021,3. Agropecuario,19861.124131
+col2,3,Región de Atacama,2021,4. No Vegetado,6141838.429639
+col2,3,Región de Atacama,2021,5. Cuerpo de agua,93589.117718
+col2,3,Región de Atacama,2022,1. Bosque,200.542734
+col2,3,Región de Atacama,2022,2. Vegetación herbácea y arbustiva,1317095.439267
+col2,3,Región de Atacama,2022,3. Agropecuario,20244.124188
+col2,3,Región de Atacama,2022,4. No Vegetado,6148525.437182
+col2,3,Región de Atacama,2022,5. Cuerpo de agua,82127.412484
+col2,3,Región de Atacama,2023,1. Bosque,163.893232
+col2,3,Región de Atacama,2023,2. Vegetación herbácea y arbustiva,1332935.851611
+col2,3,Región de Atacama,2023,3. Agropecuario,20459.145119
+col2,3,Región de Atacama,2023,4. No Vegetado,6132313.905645
+col2,3,Región de Atacama,2023,5. Cuerpo de agua,82320.160251
+col2,3,Región de Atacama,2024,1. Bosque,128.513267
+col2,3,Región de Atacama,2024,2. Vegetación herbácea y arbustiva,1310498.065353
+col2,3,Región de Atacama,2024,3. Agropecuario,20695.526374
+col2,3,Región de Atacama,2024,4. No Vegetado,6175152.366242
+col2,3,Región de Atacama,2024,5. Cuerpo de agua,61718.484622
+col2,4,Región de Coquimbo,1999,1. Bosque,18728.175443
+col2,4,Región de Coquimbo,1999,2. Vegetación herbácea y arbustiva,2813865.702171
+col2,4,Región de Coquimbo,1999,3. Agropecuario,68425.486887
+col2,4,Región de Coquimbo,1999,4. No Vegetado,1127402.883808
+col2,4,Región de Coquimbo,1999,5. Cuerpo de agua,28071.505420
+col2,4,Región de Coquimbo,2000,1. Bosque,18120.022675
+col2,4,Región de Coquimbo,2000,2. Vegetación herbácea y arbustiva,2857582.848333
+col2,4,Región de Coquimbo,2000,3. Agropecuario,68755.585446
+col2,4,Región de Coquimbo,2000,4. No Vegetado,1082020.795761
+col2,4,Región de Coquimbo,2000,5. Cuerpo de agua,30014.501512
+col2,4,Región de Coquimbo,2001,1. Bosque,18694.871420
+col2,4,Región de Coquimbo,2001,2. Vegetación herbácea y arbustiva,2872839.616586
+col2,4,Región de Coquimbo,2001,3. Agropecuario,69001.617949
+col2,4,Región de Coquimbo,2001,4. No Vegetado,1058750.303106
+col2,4,Región de Coquimbo,2001,5. Cuerpo de agua,37207.420978
+col2,4,Región de Coquimbo,2002,1. Bosque,18918.032722
+col2,4,Región de Coquimbo,2002,2. Vegetación herbácea y arbustiva,2893285.012386
+col2,4,Región de Coquimbo,2002,3. Agropecuario,70667.026055
+col2,4,Región de Coquimbo,2002,4. No Vegetado,1034292.152701
+col2,4,Región de Coquimbo,2002,5. Cuerpo de agua,39331.606173
+col2,4,Región de Coquimbo,2003,1. Bosque,18716.278686
+col2,4,Región de Coquimbo,2003,2. Vegetación herbácea y arbustiva,2907493.901951
+col2,4,Región de Coquimbo,2003,3. Agropecuario,69664.705402
+col2,4,Región de Coquimbo,2003,4. No Vegetado,1023902.664526
+col2,4,Región de Coquimbo,2003,5. Cuerpo de agua,36716.279468
+col2,4,Región de Coquimbo,2004,1. Bosque,18484.899068
+col2,4,Región de Coquimbo,2004,2. Vegetación herbácea y arbustiva,2898611.409918
+col2,4,Región de Coquimbo,2004,3. Agropecuario,68359.494011
+col2,4,Región de Coquimbo,2004,4. No Vegetado,1034465.476420
+col2,4,Región de Coquimbo,2004,5. Cuerpo de agua,36572.550619
+col2,4,Región de Coquimbo,2005,1. Bosque,18193.636768
+col2,4,Región de Coquimbo,2005,2. Vegetación herbácea y arbustiva,2889875.561422
+col2,4,Región de Coquimbo,2005,3. Agropecuario,65909.057327
+col2,4,Región de Coquimbo,2005,4. No Vegetado,1044059.045226
+col2,4,Región de Coquimbo,2005,5. Cuerpo de agua,38456.529293
+col2,4,Región de Coquimbo,2006,1. Bosque,17818.860795
+col2,4,Región de Coquimbo,2006,2. Vegetación herbácea y arbustiva,2846108.627015
+col2,4,Región de Coquimbo,2006,3. Agropecuario,67593.010235
+col2,4,Región de Coquimbo,2006,4. No Vegetado,1093285.732575
+col2,4,Región de Coquimbo,2006,5. Cuerpo de agua,31687.599415
+col2,4,Región de Coquimbo,2007,1. Bosque,18586.363429
+col2,4,Región de Coquimbo,2007,2. Vegetación herbácea y arbustiva,2838790.721360
+col2,4,Región de Coquimbo,2007,3. Agropecuario,69965.317654
+col2,4,Región de Coquimbo,2007,4. No Vegetado,1103069.413521
+col2,4,Región de Coquimbo,2007,5. Cuerpo de agua,26081.937763
+col2,4,Región de Coquimbo,2008,1. Bosque,19068.638628
+col2,4,Región de Coquimbo,2008,2. Vegetación herbácea y arbustiva,2832029.760931
+col2,4,Región de Coquimbo,2008,3. Agropecuario,73788.431285
+col2,4,Región de Coquimbo,2008,4. No Vegetado,1107184.379880
+col2,4,Región de Coquimbo,2008,5. Cuerpo de agua,24422.543003
+col2,4,Región de Coquimbo,2009,1. Bosque,19130.831267
+col2,4,Región de Coquimbo,2009,2. Vegetación herbácea y arbustiva,2832717.785851
+col2,4,Región de Coquimbo,2009,3. Agropecuario,77087.953356
+col2,4,Región de Coquimbo,2009,4. No Vegetado,1104134.933392
+col2,4,Región de Coquimbo,2009,5. Cuerpo de agua,23422.249859
+col2,4,Región de Coquimbo,2010,1. Bosque,19066.169085
+col2,4,Región de Coquimbo,2010,2. Vegetación herbácea y arbustiva,2814937.840417
+col2,4,Región de Coquimbo,2010,3. Agropecuario,80498.951131
+col2,4,Región de Coquimbo,2010,4. No Vegetado,1117455.978338
+col2,4,Región de Coquimbo,2010,5. Cuerpo de agua,24534.814755
+col2,4,Región de Coquimbo,2011,1. Bosque,16088.090607
+col2,4,Región de Coquimbo,2011,2. Vegetación herbácea y arbustiva,2799617.308176
+col2,4,Región de Coquimbo,2011,3. Agropecuario,82658.727576
+col2,4,Región de Coquimbo,2011,4. No Vegetado,1126490.907426
+col2,4,Región de Coquimbo,2011,5. Cuerpo de agua,31638.719940
+col2,4,Región de Coquimbo,2012,1. Bosque,15405.517292
+col2,4,Región de Coquimbo,2012,2. Vegetación herbácea y arbustiva,2788003.251527
+col2,4,Región de Coquimbo,2012,3. Agropecuario,80345.573117
+col2,4,Región de Coquimbo,2012,4. No Vegetado,1137828.136952
+col2,4,Región de Coquimbo,2012,5. Cuerpo de agua,34911.274839
+col2,4,Región de Coquimbo,2013,1. Bosque,14588.780354
+col2,4,Región de Coquimbo,2013,2. Vegetación herbácea y arbustiva,2779463.776084
+col2,4,Región de Coquimbo,2013,3. Agropecuario,77744.371264
+col2,4,Región de Coquimbo,2013,4. No Vegetado,1142776.076916
+col2,4,Región de Coquimbo,2013,5. Cuerpo de agua,41920.749110
+col2,4,Región de Coquimbo,2014,1. Bosque,14044.953392
+col2,4,Región de Coquimbo,2014,2. Vegetación herbácea y arbustiva,2779783.969139
+col2,4,Región de Coquimbo,2014,3. Agropecuario,73599.225337
+col2,4,Región de Coquimbo,2014,4. No Vegetado,1149476.499807
+col2,4,Región de Coquimbo,2014,5. Cuerpo de agua,39589.106051
+col2,4,Región de Coquimbo,2015,1. Bosque,14473.583959
+col2,4,Región de Coquimbo,2015,2. Vegetación herbácea y arbustiva,2793282.500191
+col2,4,Región de Coquimbo,2015,3. Agropecuario,73427.558894
+col2,4,Región de Coquimbo,2015,4. No Vegetado,1134798.992824
+col2,4,Región de Coquimbo,2015,5. Cuerpo de agua,40511.117859
+col2,4,Región de Coquimbo,2016,1. Bosque,14625.789399
+col2,4,Región de Coquimbo,2016,2. Vegetación herbácea y arbustiva,2809232.576911
+col2,4,Región de Coquimbo,2016,3. Agropecuario,72544.908840
+col2,4,Región de Coquimbo,2016,4. No Vegetado,1116675.184638
+col2,4,Región de Coquimbo,2016,5. Cuerpo de agua,43415.293941
+col2,4,Región de Coquimbo,2017,1. Bosque,16111.156810
+col2,4,Región de Coquimbo,2017,2. Vegetación herbácea y arbustiva,2820812.313710
+col2,4,Región de Coquimbo,2017,3. Agropecuario,76773.084763
+col2,4,Región de Coquimbo,2017,4. No Vegetado,1109213.349311
+col2,4,Región de Coquimbo,2017,5. Cuerpo de agua,33583.849135
+col2,4,Región de Coquimbo,2018,1. Bosque,16497.429828
+col2,4,Región de Coquimbo,2018,2. Vegetación herbácea y arbustiva,2856645.732459
+col2,4,Región de Coquimbo,2018,3. Agropecuario,78023.255994
+col2,4,Región de Coquimbo,2018,4. No Vegetado,1073827.818487
+col2,4,Región de Coquimbo,2018,5. Cuerpo de agua,31499.593268
+col2,4,Región de Coquimbo,2019,1. Bosque,16669.170724
+col2,4,Región de Coquimbo,2019,2. Vegetación herbácea y arbustiva,2845398.512876
+col2,4,Región de Coquimbo,2019,3. Agropecuario,81966.965175
+col2,4,Región de Coquimbo,2019,4. No Vegetado,1086260.736449
+col2,4,Región de Coquimbo,2019,5. Cuerpo de agua,26198.444810
+col2,4,Región de Coquimbo,2020,1. Bosque,16411.045676
+col2,4,Región de Coquimbo,2020,2. Vegetación herbácea y arbustiva,2840856.404794
+col2,4,Región de Coquimbo,2020,3. Agropecuario,84553.636072
+col2,4,Región de Coquimbo,2020,4. No Vegetado,1090003.053116
+col2,4,Región de Coquimbo,2020,5. Cuerpo de agua,24669.690379
+col2,4,Región de Coquimbo,2021,1. Bosque,16548.727295
+col2,4,Región de Coquimbo,2021,2. Vegetación herbácea y arbustiva,2826693.754232
+col2,4,Región de Coquimbo,2021,3. Agropecuario,85812.409884
+col2,4,Región de Coquimbo,2021,4. No Vegetado,1108404.806717
+col2,4,Región de Coquimbo,2021,5. Cuerpo de agua,19034.131909
+col2,4,Región de Coquimbo,2022,1. Bosque,16139.766489
+col2,4,Región de Coquimbo,2022,2. Vegetación herbácea y arbustiva,2824241.301587
+col2,4,Región de Coquimbo,2022,3. Agropecuario,90118.648254
+col2,4,Región de Coquimbo,2022,4. No Vegetado,1107400.240478
+col2,4,Región de Coquimbo,2022,5. Cuerpo de agua,18593.873230
+col2,4,Región de Coquimbo,2023,1. Bosque,15798.024993
+col2,4,Región de Coquimbo,2023,2. Vegetación herbácea y arbustiva,2832421.959685
+col2,4,Región de Coquimbo,2023,3. Agropecuario,92291.025484
+col2,4,Región de Coquimbo,2023,4. No Vegetado,1098941.918881
+col2,4,Región de Coquimbo,2023,5. Cuerpo de agua,17040.900994
+col2,4,Región de Coquimbo,2024,1. Bosque,15979.859139
+col2,4,Región de Coquimbo,2024,2. Vegetación herbácea y arbustiva,2853798.976037
+col2,4,Región de Coquimbo,2024,3. Agropecuario,96318.837957
+col2,4,Región de Coquimbo,2024,4. No Vegetado,1074013.995519
+col2,4,Región de Coquimbo,2024,5. Cuerpo de agua,16382.161384
+col2,5,Región de Valparaíso,1999,1. Bosque,109187.355723
+col2,5,Región de Valparaíso,1999,2. Vegetación herbácea y arbustiva,972169.815346
+col2,5,Región de Valparaíso,1999,3. Agropecuario,214603.506844
+col2,5,Región de Valparaíso,1999,4. No Vegetado,266839.819175
+col2,5,Región de Valparaíso,1999,5. Cuerpo de agua,33228.711042
+col2,5,Región de Valparaíso,2000,1. Bosque,123639.506997
+col2,5,Región de Valparaíso,2000,2. Vegetación herbácea y arbustiva,963964.591275
+col2,5,Región de Valparaíso,2000,3. Agropecuario,209454.905384
+col2,5,Región de Valparaíso,2000,4. No Vegetado,269292.286828
+col2,5,Región de Valparaíso,2000,5. Cuerpo de agua,29677.917647
+col2,5,Región de Valparaíso,2001,1. Bosque,125515.664560
+col2,5,Región de Valparaíso,2001,2. Vegetación herbácea y arbustiva,961367.322932
+col2,5,Región de Valparaíso,2001,3. Agropecuario,211549.707989
+col2,5,Región de Valparaíso,2001,4. No Vegetado,259914.823235
+col2,5,Región de Valparaíso,2001,5. Cuerpo de agua,37681.689418
+col2,5,Región de Valparaíso,2002,1. Bosque,129370.813950
+col2,5,Región de Valparaíso,2002,2. Vegetación herbácea y arbustiva,955543.774392
+col2,5,Región de Valparaíso,2002,3. Agropecuario,213242.287958
+col2,5,Región de Valparaíso,2002,4. No Vegetado,254017.844606
+col2,5,Región de Valparaíso,2002,5. Cuerpo de agua,43854.487225
+col2,5,Región de Valparaíso,2003,1. Bosque,126386.338370
+col2,5,Región de Valparaíso,2003,2. Vegetación herbácea y arbustiva,958086.926247
+col2,5,Región de Valparaíso,2003,3. Agropecuario,218502.439404
+col2,5,Región de Valparaíso,2003,4. No Vegetado,260228.688205
+col2,5,Región de Valparaíso,2003,5. Cuerpo de agua,32824.815909
+col2,5,Región de Valparaíso,2004,1. Bosque,136767.797635
+col2,5,Región de Valparaíso,2004,2. Vegetación herbácea y arbustiva,952461.410081
+col2,5,Región de Valparaíso,2004,3. Agropecuario,217216.665993
+col2,5,Región de Valparaíso,2004,4. No Vegetado,258365.880334
+col2,5,Región de Valparaíso,2004,5. Cuerpo de agua,31215.949136
+col2,5,Región de Valparaíso,2004,6. No observado,1.504955
+col2,5,Región de Valparaíso,2005,1. Bosque,138250.666798
+col2,5,Región de Valparaíso,2005,2. Vegetación herbácea y arbustiva,943367.475003
+col2,5,Región de Valparaíso,2005,3. Agropecuario,220285.734487
+col2,5,Región de Valparaíso,2005,4. No Vegetado,244836.762754
+col2,5,Región de Valparaíso,2005,5. Cuerpo de agua,49288.569091
+col2,5,Región de Valparaíso,2006,1. Bosque,142752.990271
+col2,5,Región de Valparaíso,2006,2. Vegetación herbácea y arbustiva,943764.853510
+col2,5,Región de Valparaíso,2006,3. Agropecuario,217060.828662
+col2,5,Región de Valparaíso,2006,4. No Vegetado,255971.299580
+col2,5,Región de Valparaíso,2006,5. Cuerpo de agua,36479.236108
+col2,5,Región de Valparaíso,2007,1. Bosque,149816.298457
+col2,5,Región de Valparaíso,2007,2. Vegetación herbácea y arbustiva,941758.885289
+col2,5,Región de Valparaíso,2007,3. Agropecuario,210147.832818
+col2,5,Región de Valparaíso,2007,4. No Vegetado,259890.092243
+col2,5,Región de Valparaíso,2007,5. Cuerpo de agua,34416.099330
+col2,5,Región de Valparaíso,2008,1. Bosque,149848.745825
+col2,5,Región de Valparaíso,2008,2. Vegetación herbácea y arbustiva,940313.156787
+col2,5,Región de Valparaíso,2008,3. Agropecuario,208741.328016
+col2,5,Región de Valparaíso,2008,4. No Vegetado,258594.768498
+col2,5,Región de Valparaíso,2008,5. Cuerpo de agua,38531.209007
+col2,5,Región de Valparaíso,2009,1. Bosque,150864.146866
+col2,5,Región de Valparaíso,2009,2. Vegetación herbácea y arbustiva,942775.166426
+col2,5,Región de Valparaíso,2009,3. Agropecuario,204326.591842
+col2,5,Región de Valparaíso,2009,4. No Vegetado,264229.063695
+col2,5,Región de Valparaíso,2009,5. Cuerpo de agua,33834.239301
+col2,5,Región de Valparaíso,2010,1. Bosque,150362.213569
+col2,5,Región de Valparaíso,2010,2. Vegetación herbácea y arbustiva,946725.120991
+col2,5,Región de Valparaíso,2010,3. Agropecuario,201569.625370
+col2,5,Región de Valparaíso,2010,4. No Vegetado,270743.777606
+col2,5,Región de Valparaíso,2010,5. Cuerpo de agua,26626.890394
+col2,5,Región de Valparaíso,2010,6. No observado,1.580203
+col2,5,Región de Valparaíso,2011,1. Bosque,140851.359325
+col2,5,Región de Valparaíso,2011,2. Vegetación herbácea y arbustiva,952364.360718
+col2,5,Región de Valparaíso,2011,3. Agropecuario,205206.848166
+col2,5,Región de Valparaíso,2011,4. No Vegetado,275788.725657
+col2,5,Región de Valparaíso,2011,5. Cuerpo de agua,21817.914272
+col2,5,Región de Valparaíso,2012,1. Bosque,137934.831265
+col2,5,Región de Valparaíso,2012,2. Vegetación herbácea y arbustiva,947743.808397
+col2,5,Región de Valparaíso,2012,3. Agropecuario,212924.334982
+col2,5,Región de Valparaíso,2012,4. No Vegetado,271036.675155
+col2,5,Región de Valparaíso,2012,5. Cuerpo de agua,26389.558333
+col2,5,Región de Valparaíso,2013,1. Bosque,133626.514514
+col2,5,Región de Valparaíso,2013,2. Vegetación herbácea y arbustiva,939671.088877
+col2,5,Región de Valparaíso,2013,3. Agropecuario,217034.290521
+col2,5,Región de Valparaíso,2013,4. No Vegetado,257809.302954
+col2,5,Región de Valparaíso,2013,5. Cuerpo de agua,47888.011267
+col2,5,Región de Valparaíso,2014,1. Bosque,131349.117860
+col2,5,Región de Valparaíso,2014,2. Vegetación herbácea y arbustiva,943727.526161
+col2,5,Región de Valparaíso,2014,3. Agropecuario,220408.216965
+col2,5,Región de Valparaíso,2014,4. No Vegetado,275653.177587
+col2,5,Región de Valparaíso,2014,5. Cuerpo de agua,24891.169557
+col2,5,Región de Valparaíso,2015,1. Bosque,131132.293515
+col2,5,Región de Valparaíso,2015,2. Vegetación herbácea y arbustiva,939420.336109
+col2,5,Región de Valparaíso,2015,3. Agropecuario,222184.843454
+col2,5,Región de Valparaíso,2015,4. No Vegetado,281685.874509
+col2,5,Región de Valparaíso,2015,5. Cuerpo de agua,21605.936080
+col2,5,Región de Valparaíso,2016,1. Bosque,131433.224065
+col2,5,Región de Valparaíso,2016,2. Vegetación herbácea y arbustiva,937563.777483
+col2,5,Región de Valparaíso,2016,3. Agropecuario,224069.088749
+col2,5,Región de Valparaíso,2016,4. No Vegetado,263666.748860
+col2,5,Región de Valparaíso,2016,5. Cuerpo de agua,39296.368976
+col2,5,Región de Valparaíso,2017,1. Bosque,131214.150021
+col2,5,Región de Valparaíso,2017,2. Vegetación herbácea y arbustiva,938504.382151
+col2,5,Región de Valparaíso,2017,3. Agropecuario,223973.961492
+col2,5,Región de Valparaíso,2017,4. No Vegetado,283660.920350
+col2,5,Región de Valparaíso,2017,5. Cuerpo de agua,18675.794121
+col2,5,Región de Valparaíso,2018,1. Bosque,132188.428559
+col2,5,Región de Valparaíso,2018,2. Vegetación herbácea y arbustiva,954052.530692
+col2,5,Región de Valparaíso,2018,3. Agropecuario,209775.097277
+col2,5,Región de Valparaíso,2018,4. No Vegetado,271731.424121
+col2,5,Región de Valparaíso,2018,5. Cuerpo de agua,28281.802937
+col2,5,Región de Valparaíso,2019,1. Bosque,126796.034879
+col2,5,Región de Valparaíso,2019,2. Vegetación herbácea y arbustiva,967349.447324
+col2,5,Región de Valparaíso,2019,3. Agropecuario,202120.054490
+col2,5,Región de Valparaíso,2019,4. No Vegetado,280756.190485
+col2,5,Región de Valparaíso,2019,5. Cuerpo de agua,19007.556408
+col2,5,Región de Valparaíso,2020,1. Bosque,118535.952541
+col2,5,Región de Valparaíso,2020,2. Vegetación herbácea y arbustiva,976793.521191
+col2,5,Región de Valparaíso,2020,3. Agropecuario,201462.307544
+col2,5,Región de Valparaíso,2020,4. No Vegetado,274979.388013
+col2,5,Región de Valparaíso,2020,5. Cuerpo de agua,24258.114296
+col2,5,Región de Valparaíso,2021,1. Bosque,118375.178099
+col2,5,Región de Valparaíso,2021,2. Vegetación herbácea y arbustiva,982529.077875
+col2,5,Región de Valparaíso,2021,3. Agropecuario,195707.882646
+col2,5,Región de Valparaíso,2021,4. No Vegetado,271350.187646
+col2,5,Región de Valparaíso,2021,5. Cuerpo de agua,28066.957317
+col2,5,Región de Valparaíso,2022,1. Bosque,114767.206305
+col2,5,Región de Valparaíso,2022,2. Vegetación herbácea y arbustiva,984990.855113
+col2,5,Región de Valparaíso,2022,3. Agropecuario,196554.183672
+col2,5,Región de Valparaíso,2022,4. No Vegetado,272323.308975
+col2,5,Región de Valparaíso,2022,5. Cuerpo de agua,27393.729520
+col2,5,Región de Valparaíso,2023,1. Bosque,116058.282205
+col2,5,Región de Valparaíso,2023,2. Vegetación herbácea y arbustiva,987586.960548
+col2,5,Región de Valparaíso,2023,3. Agropecuario,196850.465463
+col2,5,Región de Valparaíso,2023,4. No Vegetado,269186.522789
+col2,5,Región de Valparaíso,2023,5. Cuerpo de agua,26347.052578
+col2,5,Región de Valparaíso,2024,1. Bosque,117214.327948
+col2,5,Región de Valparaíso,2024,2. Vegetación herbácea y arbustiva,996205.380147
+col2,5,Región de Valparaíso,2024,3. Agropecuario,185913.537718
+col2,5,Región de Valparaíso,2024,4. No Vegetado,267040.261560
+col2,5,Región de Valparaíso,2024,5. Cuerpo de agua,29655.776213
+col2,13,Región Metropolitana de Santiago,1999,1. Bosque,105314.150590
+col2,13,Región Metropolitana de Santiago,1999,2. Vegetación herbácea y arbustiva,634292.999614
+col2,13,Región Metropolitana de Santiago,1999,3. Agropecuario,230956.416026
+col2,13,Región Metropolitana de Santiago,1999,4. No Vegetado,485717.492085
+col2,13,Región Metropolitana de Santiago,1999,5. Cuerpo de agua,83023.307271
+col2,13,Región Metropolitana de Santiago,2000,1. Bosque,108818.105111
+col2,13,Región Metropolitana de Santiago,2000,2. Vegetación herbácea y arbustiva,628349.680643
+col2,13,Región Metropolitana de Santiago,2000,3. Agropecuario,235491.195390
+col2,13,Región Metropolitana de Santiago,2000,4. No Vegetado,485171.574491
+col2,13,Región Metropolitana de Santiago,2000,5. Cuerpo de agua,81473.809949
+col2,13,Región Metropolitana de Santiago,2001,1. Bosque,115154.307589
+col2,13,Región Metropolitana de Santiago,2001,2. Vegetación herbácea y arbustiva,624549.885577
+col2,13,Región Metropolitana de Santiago,2001,3. Agropecuario,238175.879112
+col2,13,Región Metropolitana de Santiago,2001,4. No Vegetado,465357.749059
+col2,13,Región Metropolitana de Santiago,2001,5. Cuerpo de agua,96066.544246
+col2,13,Región Metropolitana de Santiago,2002,1. Bosque,117927.656627
+col2,13,Región Metropolitana de Santiago,2002,2. Vegetación herbácea y arbustiva,621149.176364
+col2,13,Región Metropolitana de Santiago,2002,3. Agropecuario,240419.869393
+col2,13,Región Metropolitana de Santiago,2002,4. No Vegetado,456010.701411
+col2,13,Región Metropolitana de Santiago,2002,5. Cuerpo de agua,103796.961793
+col2,13,Región Metropolitana de Santiago,2003,1. Bosque,117105.090333
+col2,13,Región Metropolitana de Santiago,2003,2. Vegetación herbácea y arbustiva,618931.838059
+col2,13,Región Metropolitana de Santiago,2003,3. Agropecuario,239014.652134
+col2,13,Región Metropolitana de Santiago,2003,4. No Vegetado,470826.687805
+col2,13,Región Metropolitana de Santiago,2003,5. Cuerpo de agua,93426.097255
+col2,13,Región Metropolitana de Santiago,2004,1. Bosque,120192.864811
+col2,13,Región Metropolitana de Santiago,2004,2. Vegetación herbácea y arbustiva,619627.668875
+col2,13,Región Metropolitana de Santiago,2004,3. Agropecuario,236335.800563
+col2,13,Región Metropolitana de Santiago,2004,4. No Vegetado,464641.245851
+col2,13,Región Metropolitana de Santiago,2004,5. Cuerpo de agua,98506.785486
+col2,13,Región Metropolitana de Santiago,2005,1. Bosque,120450.363843
+col2,13,Región Metropolitana de Santiago,2005,2. Vegetación herbácea y arbustiva,614241.902387
+col2,13,Región Metropolitana de Santiago,2005,3. Agropecuario,241061.002623
+col2,13,Región Metropolitana de Santiago,2005,4. No Vegetado,464492.175309
+col2,13,Región Metropolitana de Santiago,2005,5. Cuerpo de agua,99058.921423
+col2,13,Región Metropolitana de Santiago,2006,1. Bosque,125846.093915
+col2,13,Región Metropolitana de Santiago,2006,2. Vegetación herbácea y arbustiva,610673.718607
+col2,13,Región Metropolitana de Santiago,2006,3. Agropecuario,240123.748474
+col2,13,Región Metropolitana de Santiago,2006,4. No Vegetado,459495.599448
+col2,13,Región Metropolitana de Santiago,2006,5. Cuerpo de agua,103165.205144
+col2,13,Región Metropolitana de Santiago,2007,1. Bosque,126584.574119
+col2,13,Región Metropolitana de Santiago,2007,2. Vegetación herbácea y arbustiva,609063.507700
+col2,13,Región Metropolitana de Santiago,2007,3. Agropecuario,239765.008795
+col2,13,Región Metropolitana de Santiago,2007,4. No Vegetado,464474.595911
+col2,13,Región Metropolitana de Santiago,2007,5. Cuerpo de agua,99416.679062
+col2,13,Región Metropolitana de Santiago,2008,1. Bosque,125678.296158
+col2,13,Región Metropolitana de Santiago,2008,2. Vegetación herbácea y arbustiva,609640.682029
+col2,13,Región Metropolitana de Santiago,2008,3. Agropecuario,241857.526176
+col2,13,Región Metropolitana de Santiago,2008,4. No Vegetado,473805.017451
+col2,13,Región Metropolitana de Santiago,2008,5. Cuerpo de agua,88322.843771
+col2,13,Región Metropolitana de Santiago,2009,1. Bosque,125021.314783
+col2,13,Región Metropolitana de Santiago,2009,2. Vegetación herbácea y arbustiva,614159.300833
+col2,13,Región Metropolitana de Santiago,2009,3. Agropecuario,235833.330927
+col2,13,Región Metropolitana de Santiago,2009,4. No Vegetado,488178.580139
+col2,13,Región Metropolitana de Santiago,2009,5. Cuerpo de agua,76111.838902
+col2,13,Región Metropolitana de Santiago,2010,1. Bosque,122582.531210
+col2,13,Región Metropolitana de Santiago,2010,2. Vegetación herbácea y arbustiva,618823.456298
+col2,13,Región Metropolitana de Santiago,2010,3. Agropecuario,231603.196669
+col2,13,Región Metropolitana de Santiago,2010,4. No Vegetado,471164.579268
+col2,13,Región Metropolitana de Santiago,2010,5. Cuerpo de agua,95130.602141
+col2,13,Región Metropolitana de Santiago,2011,1. Bosque,118066.506599
+col2,13,Región Metropolitana de Santiago,2011,2. Vegetación herbácea y arbustiva,624859.051651
+col2,13,Región Metropolitana de Santiago,2011,3. Agropecuario,228506.867482
+col2,13,Región Metropolitana de Santiago,2011,4. No Vegetado,479805.636768
+col2,13,Región Metropolitana de Santiago,2011,5. Cuerpo de agua,88066.303086
+col2,13,Región Metropolitana de Santiago,2012,1. Bosque,114982.441254
+col2,13,Región Metropolitana de Santiago,2012,2. Vegetación herbácea y arbustiva,623478.262574
+col2,13,Región Metropolitana de Santiago,2012,3. Agropecuario,231094.312873
+col2,13,Región Metropolitana de Santiago,2012,4. No Vegetado,474272.320536
+col2,13,Región Metropolitana de Santiago,2012,5. Cuerpo de agua,95477.028350
+col2,13,Región Metropolitana de Santiago,2013,1. Bosque,116899.638211
+col2,13,Región Metropolitana de Santiago,2013,2. Vegetación herbácea y arbustiva,618456.681007
+col2,13,Región Metropolitana de Santiago,2013,3. Agropecuario,233286.084960
+col2,13,Región Metropolitana de Santiago,2013,4. No Vegetado,465549.487209
+col2,13,Región Metropolitana de Santiago,2013,5. Cuerpo de agua,105112.474202
+col2,13,Región Metropolitana de Santiago,2014,1. Bosque,114631.796159
+col2,13,Región Metropolitana de Santiago,2014,2. Vegetación herbácea y arbustiva,619573.881700
+col2,13,Región Metropolitana de Santiago,2014,3. Agropecuario,237474.044913
+col2,13,Región Metropolitana de Santiago,2014,4. No Vegetado,472966.643216
+col2,13,Región Metropolitana de Santiago,2014,5. Cuerpo de agua,94657.999599
+col2,13,Región Metropolitana de Santiago,2015,1. Bosque,114092.810334
+col2,13,Región Metropolitana de Santiago,2015,2. Vegetación herbácea y arbustiva,621287.552622
+col2,13,Región Metropolitana de Santiago,2015,3. Agropecuario,237885.933555
+col2,13,Región Metropolitana de Santiago,2015,4. No Vegetado,485882.328984
+col2,13,Región Metropolitana de Santiago,2015,5. Cuerpo de agua,80155.740091
+col2,13,Región Metropolitana de Santiago,2016,1. Bosque,115033.564123
+col2,13,Región Metropolitana de Santiago,2016,2. Vegetación herbácea y arbustiva,621305.970980
+col2,13,Región Metropolitana de Santiago,2016,3. Agropecuario,237741.216099
+col2,13,Región Metropolitana de Santiago,2016,4. No Vegetado,473136.987432
+col2,13,Región Metropolitana de Santiago,2016,5. Cuerpo de agua,92086.626950
+col2,13,Región Metropolitana de Santiago,2017,1. Bosque,109468.135295
+col2,13,Región Metropolitana de Santiago,2017,2. Vegetación herbácea y arbustiva,628100.808044
+col2,13,Región Metropolitana de Santiago,2017,3. Agropecuario,236485.375333
+col2,13,Región Metropolitana de Santiago,2017,4. No Vegetado,488384.555667
+col2,13,Región Metropolitana de Santiago,2017,5. Cuerpo de agua,76865.491248
+col2,13,Región Metropolitana de Santiago,2018,1. Bosque,114453.372291
+col2,13,Región Metropolitana de Santiago,2018,2. Vegetación herbácea y arbustiva,625105.747467
+col2,13,Región Metropolitana de Santiago,2018,3. Agropecuario,227709.085330
+col2,13,Región Metropolitana de Santiago,2018,4. No Vegetado,495687.679291
+col2,13,Región Metropolitana de Santiago,2018,5. Cuerpo de agua,76348.481209
+col2,13,Región Metropolitana de Santiago,2019,1. Bosque,109325.290495
+col2,13,Región Metropolitana de Santiago,2019,2. Vegetación herbácea y arbustiva,628948.237985
+col2,13,Región Metropolitana de Santiago,2019,3. Agropecuario,221455.011563
+col2,13,Región Metropolitana de Santiago,2019,4. No Vegetado,506306.128714
+col2,13,Región Metropolitana de Santiago,2019,5. Cuerpo de agua,73269.696831
+col2,13,Región Metropolitana de Santiago,2020,1. Bosque,98901.254294
+col2,13,Región Metropolitana de Santiago,2020,2. Vegetación herbácea y arbustiva,632845.913391
+col2,13,Región Metropolitana de Santiago,2020,3. Agropecuario,225020.883199
+col2,13,Región Metropolitana de Santiago,2020,4. No Vegetado,510915.259927
+col2,13,Región Metropolitana de Santiago,2020,5. Cuerpo de agua,71621.054777
+col2,13,Región Metropolitana de Santiago,2021,1. Bosque,101706.152436
+col2,13,Región Metropolitana de Santiago,2021,2. Vegetación herbácea y arbustiva,630809.866974
+col2,13,Región Metropolitana de Santiago,2021,3. Agropecuario,220792.831706
+col2,13,Región Metropolitana de Santiago,2021,4. No Vegetado,519933.222596
+col2,13,Región Metropolitana de Santiago,2021,5. Cuerpo de agua,66062.291875
+col2,13,Región Metropolitana de Santiago,2022,1. Bosque,99223.110378
+col2,13,Región Metropolitana de Santiago,2022,2. Vegetación herbácea y arbustiva,634829.500336
+col2,13,Región Metropolitana de Santiago,2022,3. Agropecuario,224117.405977
+col2,13,Región Metropolitana de Santiago,2022,4. No Vegetado,508634.351062
+col2,13,Región Metropolitana de Santiago,2022,5. Cuerpo de agua,72499.997834
+col2,13,Región Metropolitana de Santiago,2023,1. Bosque,98574.343091
+col2,13,Región Metropolitana de Santiago,2023,2. Vegetación herbácea y arbustiva,631717.611349
+col2,13,Región Metropolitana de Santiago,2023,3. Agropecuario,231492.617271
+col2,13,Región Metropolitana de Santiago,2023,4. No Vegetado,512192.712213
+col2,13,Región Metropolitana de Santiago,2023,5. Cuerpo de agua,65327.081662
+col2,13,Región Metropolitana de Santiago,2024,1. Bosque,101627.636843
+col2,13,Región Metropolitana de Santiago,2024,2. Vegetación herbácea y arbustiva,638250.762174
+col2,13,Región Metropolitana de Santiago,2024,3. Agropecuario,224805.111449
+col2,13,Región Metropolitana de Santiago,2024,4. No Vegetado,507933.738054
+col2,13,Región Metropolitana de Santiago,2024,5. Cuerpo de agua,66687.117067
+col2,6,Región del Libertador Bernardo O'Higgins,1999,1. Bosque,151537.531458
+col2,6,Región del Libertador Bernardo O'Higgins,1999,2. Vegetación herbácea y arbustiva,690545.174553
+col2,6,Región del Libertador Bernardo O'Higgins,1999,3. Agropecuario,395111.797268
+col2,6,Región del Libertador Bernardo O'Higgins,1999,4. No Vegetado,313519.792644
+col2,6,Región del Libertador Bernardo O'Higgins,1999,5. Cuerpo de agua,83866.829528
+col2,6,Región del Libertador Bernardo O'Higgins,2000,1. Bosque,164654.489607
+col2,6,Región del Libertador Bernardo O'Higgins,2000,2. Vegetación herbácea y arbustiva,677388.532322
+col2,6,Región del Libertador Bernardo O'Higgins,2000,3. Agropecuario,396291.086679
+col2,6,Región del Libertador Bernardo O'Higgins,2000,4. No Vegetado,310931.990723
+col2,6,Región del Libertador Bernardo O'Higgins,2000,5. Cuerpo de agua,85315.026121
+col2,6,Región del Libertador Bernardo O'Higgins,2001,1. Bosque,163507.350869
+col2,6,Región del Libertador Bernardo O'Higgins,2001,2. Vegetación herbácea y arbustiva,679104.873846
+col2,6,Región del Libertador Bernardo O'Higgins,2001,3. Agropecuario,396187.293602
+col2,6,Región del Libertador Bernardo O'Higgins,2001,4. No Vegetado,303246.969976
+col2,6,Región del Libertador Bernardo O'Higgins,2001,5. Cuerpo de agua,92534.637159
+col2,6,Región del Libertador Bernardo O'Higgins,2002,1. Bosque,169360.518942
+col2,6,Región del Libertador Bernardo O'Higgins,2002,2. Vegetación herbácea y arbustiva,674425.255806
+col2,6,Región del Libertador Bernardo O'Higgins,2002,3. Agropecuario,397008.637001
+col2,6,Región del Libertador Bernardo O'Higgins,2002,4. No Vegetado,299910.411171
+col2,6,Región del Libertador Bernardo O'Higgins,2002,5. Cuerpo de agua,93876.302529
+col2,6,Región del Libertador Bernardo O'Higgins,2003,1. Bosque,176763.404596
+col2,6,Región del Libertador Bernardo O'Higgins,2003,2. Vegetación herbácea y arbustiva,674417.537995
+col2,6,Región del Libertador Bernardo O'Higgins,2003,3. Agropecuario,390799.676669
+col2,6,Región del Libertador Bernardo O'Higgins,2003,4. No Vegetado,295568.656783
+col2,6,Región del Libertador Bernardo O'Higgins,2003,5. Cuerpo de agua,97031.849410
+col2,6,Región del Libertador Bernardo O'Higgins,2004,1. Bosque,189256.491982
+col2,6,Región del Libertador Bernardo O'Higgins,2004,2. Vegetación herbácea y arbustiva,670528.696405
+col2,6,Región del Libertador Bernardo O'Higgins,2004,3. Agropecuario,384972.695334
+col2,6,Región del Libertador Bernardo O'Higgins,2004,4. No Vegetado,291237.770910
+col2,6,Región del Libertador Bernardo O'Higgins,2004,5. Cuerpo de agua,98585.470823
+col2,6,Región del Libertador Bernardo O'Higgins,2005,1. Bosque,184534.295101
+col2,6,Región del Libertador Bernardo O'Higgins,2005,2. Vegetación herbácea y arbustiva,678440.272481
+col2,6,Región del Libertador Bernardo O'Higgins,2005,3. Agropecuario,382894.258075
+col2,6,Región del Libertador Bernardo O'Higgins,2005,4. No Vegetado,300634.454206
+col2,6,Región del Libertador Bernardo O'Higgins,2005,5. Cuerpo de agua,88077.845593
+col2,6,Región del Libertador Bernardo O'Higgins,2006,1. Bosque,187114.282883
+col2,6,Región del Libertador Bernardo O'Higgins,2006,2. Vegetación herbácea y arbustiva,675931.846889
+col2,6,Región del Libertador Bernardo O'Higgins,2006,3. Agropecuario,384117.630456
+col2,6,Región del Libertador Bernardo O'Higgins,2006,4. No Vegetado,289849.680238
+col2,6,Región del Libertador Bernardo O'Higgins,2006,5. Cuerpo de agua,97567.684983
+col2,6,Región del Libertador Bernardo O'Higgins,2007,1. Bosque,192553.944477
+col2,6,Región del Libertador Bernardo O'Higgins,2007,2. Vegetación herbácea y arbustiva,667379.777003
+col2,6,Región del Libertador Bernardo O'Higgins,2007,3. Agropecuario,385391.411373
+col2,6,Región del Libertador Bernardo O'Higgins,2007,4. No Vegetado,297500.604785
+col2,6,Región del Libertador Bernardo O'Higgins,2007,5. Cuerpo de agua,91755.387813
+col2,6,Región del Libertador Bernardo O'Higgins,2008,1. Bosque,187046.202511
+col2,6,Región del Libertador Bernardo O'Higgins,2008,2. Vegetación herbácea y arbustiva,670876.968205
+col2,6,Región del Libertador Bernardo O'Higgins,2008,3. Agropecuario,388704.929820
+col2,6,Región del Libertador Bernardo O'Higgins,2008,4. No Vegetado,299970.555240
+col2,6,Región del Libertador Bernardo O'Higgins,2008,5. Cuerpo de agua,87982.469676
+col2,6,Región del Libertador Bernardo O'Higgins,2009,1. Bosque,187351.948367
+col2,6,Región del Libertador Bernardo O'Higgins,2009,2. Vegetación herbácea y arbustiva,669679.320215
+col2,6,Región del Libertador Bernardo O'Higgins,2009,3. Agropecuario,387619.380396
+col2,6,Región del Libertador Bernardo O'Higgins,2009,4. No Vegetado,304682.087902
+col2,6,Región del Libertador Bernardo O'Higgins,2009,5. Cuerpo de agua,85248.388569
+col2,6,Región del Libertador Bernardo O'Higgins,2010,1. Bosque,189262.501702
+col2,6,Región del Libertador Bernardo O'Higgins,2010,2. Vegetación herbácea y arbustiva,662287.543230
+col2,6,Región del Libertador Bernardo O'Higgins,2010,3. Agropecuario,391379.419683
+col2,6,Región del Libertador Bernardo O'Higgins,2010,4. No Vegetado,293817.053023
+col2,6,Región del Libertador Bernardo O'Higgins,2010,5. Cuerpo de agua,97834.607814
+col2,6,Región del Libertador Bernardo O'Higgins,2011,1. Bosque,179810.791908
+col2,6,Región del Libertador Bernardo O'Higgins,2011,2. Vegetación herbácea y arbustiva,653165.290115
+col2,6,Región del Libertador Bernardo O'Higgins,2011,3. Agropecuario,410510.274326
+col2,6,Región del Libertador Bernardo O'Higgins,2011,4. No Vegetado,295077.035722
+col2,6,Región del Libertador Bernardo O'Higgins,2011,5. Cuerpo de agua,96017.733377
+col2,6,Región del Libertador Bernardo O'Higgins,2012,1. Bosque,167626.988240
+col2,6,Región del Libertador Bernardo O'Higgins,2012,2. Vegetación herbácea y arbustiva,651912.392443
+col2,6,Región del Libertador Bernardo O'Higgins,2012,3. Agropecuario,425374.079545
+col2,6,Región del Libertador Bernardo O'Higgins,2012,4. No Vegetado,290150.549846
+col2,6,Región del Libertador Bernardo O'Higgins,2012,5. Cuerpo de agua,99517.115375
+col2,6,Región del Libertador Bernardo O'Higgins,2013,1. Bosque,178023.495324
+col2,6,Región del Libertador Bernardo O'Higgins,2013,2. Vegetación herbácea y arbustiva,642604.209201
+col2,6,Región del Libertador Bernardo O'Higgins,2013,3. Agropecuario,428119.702469
+col2,6,Región del Libertador Bernardo O'Higgins,2013,4. No Vegetado,301154.220003
+col2,6,Región del Libertador Bernardo O'Higgins,2013,5. Cuerpo de agua,84679.498451
+col2,6,Región del Libertador Bernardo O'Higgins,2014,1. Bosque,180097.989147
+col2,6,Región del Libertador Bernardo O'Higgins,2014,2. Vegetación herbácea y arbustiva,633605.918253
+col2,6,Región del Libertador Bernardo O'Higgins,2014,3. Agropecuario,435712.258914
+col2,6,Región del Libertador Bernardo O'Higgins,2014,4. No Vegetado,292094.652212
+col2,6,Región del Libertador Bernardo O'Higgins,2014,5. Cuerpo de agua,93070.306917
+col2,6,Región del Libertador Bernardo O'Higgins,2015,1. Bosque,184337.168366
+col2,6,Región del Libertador Bernardo O'Higgins,2015,2. Vegetación herbácea y arbustiva,627739.877188
+col2,6,Región del Libertador Bernardo O'Higgins,2015,3. Agropecuario,442332.519375
+col2,6,Región del Libertador Bernardo O'Higgins,2015,4. No Vegetado,287295.601618
+col2,6,Región del Libertador Bernardo O'Higgins,2015,5. Cuerpo de agua,92875.958898
+col2,6,Región del Libertador Bernardo O'Higgins,2016,1. Bosque,186444.755223
+col2,6,Región del Libertador Bernardo O'Higgins,2016,2. Vegetación herbácea y arbustiva,629754.853269
+col2,6,Región del Libertador Bernardo O'Higgins,2016,3. Agropecuario,439395.536116
+col2,6,Región del Libertador Bernardo O'Higgins,2016,4. No Vegetado,289823.943481
+col2,6,Región del Libertador Bernardo O'Higgins,2016,5. Cuerpo de agua,89162.037361
+col2,6,Región del Libertador Bernardo O'Higgins,2017,1. Bosque,179775.311897
+col2,6,Región del Libertador Bernardo O'Higgins,2017,2. Vegetación herbácea y arbustiva,640374.568237
+col2,6,Región del Libertador Bernardo O'Higgins,2017,3. Agropecuario,436418.816520
+col2,6,Región del Libertador Bernardo O'Higgins,2017,4. No Vegetado,287716.077507
+col2,6,Región del Libertador Bernardo O'Higgins,2017,5. Cuerpo de agua,90296.351290
+col2,6,Región del Libertador Bernardo O'Higgins,2018,1. Bosque,195151.524288
+col2,6,Región del Libertador Bernardo O'Higgins,2018,2. Vegetación herbácea y arbustiva,631968.580596
+col2,6,Región del Libertador Bernardo O'Higgins,2018,3. Agropecuario,429462.582712
+col2,6,Región del Libertador Bernardo O'Higgins,2018,4. No Vegetado,291751.321115
+col2,6,Región del Libertador Bernardo O'Higgins,2018,5. Cuerpo de agua,86247.116740
+col2,6,Región del Libertador Bernardo O'Higgins,2019,1. Bosque,215162.788171
+col2,6,Región del Libertador Bernardo O'Higgins,2019,2. Vegetación herbácea y arbustiva,626570.481950
+col2,6,Región del Libertador Bernardo O'Higgins,2019,3. Agropecuario,414762.023116
+col2,6,Región del Libertador Bernardo O'Higgins,2019,4. No Vegetado,301201.713046
+col2,6,Región del Libertador Bernardo O'Higgins,2019,5. Cuerpo de agua,76884.119169
+col2,6,Región del Libertador Bernardo O'Higgins,2020,1. Bosque,205897.822111
+col2,6,Región del Libertador Bernardo O'Higgins,2020,2. Vegetación herbácea y arbustiva,637382.764407
+col2,6,Región del Libertador Bernardo O'Higgins,2020,3. Agropecuario,412106.623138
+col2,6,Región del Libertador Bernardo O'Higgins,2020,4. No Vegetado,297618.175939
+col2,6,Región del Libertador Bernardo O'Higgins,2020,5. Cuerpo de agua,81575.739853
+col2,6,Región del Libertador Bernardo O'Higgins,2021,1. Bosque,212018.758449
+col2,6,Región del Libertador Bernardo O'Higgins,2021,2. Vegetación herbácea y arbustiva,627187.380531
+col2,6,Región del Libertador Bernardo O'Higgins,2021,3. Agropecuario,414529.062819
+col2,6,Región del Libertador Bernardo O'Higgins,2021,4. No Vegetado,299607.179375
+col2,6,Región del Libertador Bernardo O'Higgins,2021,5. Cuerpo de agua,81238.744273
+col2,6,Región del Libertador Bernardo O'Higgins,2022,1. Bosque,206382.534619
+col2,6,Región del Libertador Bernardo O'Higgins,2022,2. Vegetación herbácea y arbustiva,630909.484211
+col2,6,Región del Libertador Bernardo O'Higgins,2022,3. Agropecuario,417783.364032
+col2,6,Región del Libertador Bernardo O'Higgins,2022,4. No Vegetado,301842.385054
+col2,6,Región del Libertador Bernardo O'Higgins,2022,5. Cuerpo de agua,77663.357537
+col2,6,Región del Libertador Bernardo O'Higgins,2023,1. Bosque,205992.288173
+col2,6,Región del Libertador Bernardo O'Higgins,2023,2. Vegetación herbácea y arbustiva,636326.564384
+col2,6,Región del Libertador Bernardo O'Higgins,2023,3. Agropecuario,413444.921111
+col2,6,Región del Libertador Bernardo O'Higgins,2023,4. No Vegetado,302505.349418
+col2,6,Región del Libertador Bernardo O'Higgins,2023,5. Cuerpo de agua,76312.002362
+col2,6,Región del Libertador Bernardo O'Higgins,2024,1. Bosque,220860.798804
+col2,6,Región del Libertador Bernardo O'Higgins,2024,2. Vegetación herbácea y arbustiva,631493.232325
+col2,6,Región del Libertador Bernardo O'Higgins,2024,3. Agropecuario,401678.605559
+col2,6,Región del Libertador Bernardo O'Higgins,2024,4. No Vegetado,301361.438186
+col2,6,Región del Libertador Bernardo O'Higgins,2024,5. Cuerpo de agua,79187.050577
+col2,7,Región del Maule,1999,1. Bosque,392724.387446
+col2,7,Región del Maule,1999,2. Vegetación herbácea y arbustiva,903550.020589
+col2,7,Región del Maule,1999,3. Agropecuario,1013662.672245
+col2,7,Región del Maule,1999,4. No Vegetado,588963.010008
+col2,7,Región del Maule,1999,5. Cuerpo de agua,131203.507828
+col2,7,Región del Maule,2000,1. Bosque,398731.832618
+col2,7,Región del Maule,2000,2. Vegetación herbácea y arbustiva,879708.844702
+col2,7,Región del Maule,2000,3. Agropecuario,1036066.978834
+col2,7,Región del Maule,2000,4. No Vegetado,588587.594701
+col2,7,Región del Maule,2000,5. Cuerpo de agua,127008.347264
+col2,7,Región del Maule,2001,1. Bosque,406946.537633
+col2,7,Región del Maule,2001,2. Vegetación herbácea y arbustiva,892418.850463
+col2,7,Región del Maule,2001,3. Agropecuario,1018769.583894
+col2,7,Región del Maule,2001,4. No Vegetado,575965.812311
+col2,7,Región del Maule,2001,5. Cuerpo de agua,136002.813816
+col2,7,Región del Maule,2002,1. Bosque,423451.542413
+col2,7,Región del Maule,2002,2. Vegetación herbácea y arbustiva,866068.177829
+col2,7,Región del Maule,2002,3. Agropecuario,1038292.674231
+col2,7,Región del Maule,2002,4. No Vegetado,569112.694549
+col2,7,Región del Maule,2002,5. Cuerpo de agua,133178.509097
+col2,7,Región del Maule,2003,1. Bosque,440269.470386
+col2,7,Región del Maule,2003,2. Vegetación herbácea y arbustiva,858018.399733
+col2,7,Región del Maule,2003,3. Agropecuario,1034395.348023
+col2,7,Región del Maule,2003,4. No Vegetado,554202.543297
+col2,7,Región del Maule,2003,5. Cuerpo de agua,143217.836680
+col2,7,Región del Maule,2004,1. Bosque,446728.413058
+col2,7,Región del Maule,2004,2. Vegetación herbácea y arbustiva,852415.195605
+col2,7,Región del Maule,2004,3. Agropecuario,1035073.331840
+col2,7,Región del Maule,2004,4. No Vegetado,549341.928673
+col2,7,Región del Maule,2004,5. Cuerpo de agua,146544.728940
+col2,7,Región del Maule,2005,1. Bosque,449570.199466
+col2,7,Región del Maule,2005,2. Vegetación herbácea y arbustiva,842059.475609
+col2,7,Región del Maule,2005,3. Agropecuario,1041277.508018
+col2,7,Región del Maule,2005,4. No Vegetado,582411.318304
+col2,7,Región del Maule,2005,5. Cuerpo de agua,114785.096718
+col2,7,Región del Maule,2006,1. Bosque,476163.422260
+col2,7,Región del Maule,2006,2. Vegetación herbácea y arbustiva,838288.782659
+col2,7,Región del Maule,2006,3. Agropecuario,1020368.762739
+col2,7,Región del Maule,2006,4. No Vegetado,545120.689542
+col2,7,Región del Maule,2006,5. Cuerpo de agua,150161.940917
+col2,7,Región del Maule,2007,1. Bosque,483620.260257
+col2,7,Región del Maule,2007,2. Vegetación herbácea y arbustiva,819548.288419
+col2,7,Región del Maule,2007,3. Agropecuario,1022358.559999
+col2,7,Región del Maule,2007,4. No Vegetado,577870.301474
+col2,7,Región del Maule,2007,5. Cuerpo de agua,126706.187967
+col2,7,Región del Maule,2008,1. Bosque,478729.527252
+col2,7,Región del Maule,2008,2. Vegetación herbácea y arbustiva,824107.253849
+col2,7,Región del Maule,2008,3. Agropecuario,1023491.019118
+col2,7,Región del Maule,2008,4. No Vegetado,576910.612746
+col2,7,Región del Maule,2008,5. Cuerpo de agua,126865.185152
+col2,7,Región del Maule,2009,1. Bosque,482099.275039
+col2,7,Región del Maule,2009,2. Vegetación herbácea y arbustiva,815801.536921
+col2,7,Región del Maule,2009,3. Agropecuario,1020704.074449
+col2,7,Región del Maule,2009,4. No Vegetado,591281.926148
+col2,7,Región del Maule,2009,5. Cuerpo de agua,120216.785563
+col2,7,Región del Maule,2010,1. Bosque,445555.907182
+col2,7,Región del Maule,2010,2. Vegetación herbácea y arbustiva,811798.339695
+col2,7,Región del Maule,2010,3. Agropecuario,1055414.305687
+col2,7,Región del Maule,2010,4. No Vegetado,597850.551767
+col2,7,Región del Maule,2010,5. Cuerpo de agua,119484.493785
+col2,7,Región del Maule,2011,1. Bosque,438436.198292
+col2,7,Región del Maule,2011,2. Vegetación herbácea y arbustiva,794158.681441
+col2,7,Región del Maule,2011,3. Agropecuario,1077638.176630
+col2,7,Región del Maule,2011,4. No Vegetado,536736.388852
+col2,7,Región del Maule,2011,5. Cuerpo de agua,183134.152902
+col2,7,Región del Maule,2012,1. Bosque,427222.754533
+col2,7,Región del Maule,2012,2. Vegetación herbácea y arbustiva,816596.547309
+col2,7,Región del Maule,2012,3. Agropecuario,1075799.284759
+col2,7,Región del Maule,2012,4. No Vegetado,540169.675725
+col2,7,Región del Maule,2012,5. Cuerpo de agua,170315.335793
+col2,7,Región del Maule,2013,1. Bosque,451020.702844
+col2,7,Región del Maule,2013,2. Vegetación herbácea y arbustiva,805429.649058
+col2,7,Región del Maule,2013,3. Agropecuario,1075689.445662
+col2,7,Región del Maule,2013,4. No Vegetado,554173.169544
+col2,7,Región del Maule,2013,5. Cuerpo de agua,143790.631008
+col2,7,Región del Maule,2014,1. Bosque,445676.392242
+col2,7,Región del Maule,2014,2. Vegetación herbácea y arbustiva,799290.153487
+col2,7,Región del Maule,2014,3. Agropecuario,1087176.828338
+col2,7,Región del Maule,2014,4. No Vegetado,513646.849828
+col2,7,Región del Maule,2014,5. Cuerpo de agua,184313.374222
+col2,7,Región del Maule,2015,1. Bosque,451928.308904
+col2,7,Región del Maule,2015,2. Vegetación herbácea y arbustiva,797406.113180
+col2,7,Región del Maule,2015,3. Agropecuario,1098127.797124
+col2,7,Región del Maule,2015,4. No Vegetado,531251.398113
+col2,7,Región del Maule,2015,5. Cuerpo de agua,151389.980793
+col2,7,Región del Maule,2016,1. Bosque,431169.721441
+col2,7,Región del Maule,2016,2. Vegetación herbácea y arbustiva,814986.107877
+col2,7,Región del Maule,2016,3. Agropecuario,1106024.095858
+col2,7,Región del Maule,2016,4. No Vegetado,541077.359679
+col2,7,Región del Maule,2016,5. Cuerpo de agua,136846.313261
+col2,7,Región del Maule,2017,1. Bosque,420679.036159
+col2,7,Región del Maule,2017,2. Vegetación herbácea y arbustiva,826048.348651
+col2,7,Región del Maule,2017,3. Agropecuario,1107889.601451
+col2,7,Región del Maule,2017,4. No Vegetado,505531.988293
+col2,7,Región del Maule,2017,5. Cuerpo de agua,169954.623562
+col2,7,Región del Maule,2018,1. Bosque,422904.718422
+col2,7,Región del Maule,2018,2. Vegetación herbácea y arbustiva,838256.794406
+col2,7,Región del Maule,2018,3. Agropecuario,1096285.213719
+col2,7,Región del Maule,2018,4. No Vegetado,470625.525956
+col2,7,Región del Maule,2018,5. Cuerpo de agua,202031.345612
+col2,7,Región del Maule,2019,1. Bosque,414764.733788
+col2,7,Región del Maule,2019,2. Vegetación herbácea y arbustiva,847511.330395
+col2,7,Región del Maule,2019,3. Agropecuario,1098472.201751
+col2,7,Región del Maule,2019,4. No Vegetado,513952.541922
+col2,7,Región del Maule,2019,5. Cuerpo de agua,155402.790262
+col2,7,Región del Maule,2020,1. Bosque,393762.400277
+col2,7,Región del Maule,2020,2. Vegetación herbácea y arbustiva,873386.401528
+col2,7,Región del Maule,2020,3. Agropecuario,1101320.979834
+col2,7,Región del Maule,2020,4. No Vegetado,512389.345841
+col2,7,Región del Maule,2020,5. Cuerpo de agua,149244.470640
+col2,7,Región del Maule,2021,1. Bosque,388777.855128
+col2,7,Región del Maule,2021,2. Vegetación herbácea y arbustiva,872872.995828
+col2,7,Región del Maule,2021,3. Agropecuario,1104541.846600
+col2,7,Región del Maule,2021,4. No Vegetado,517298.394373
+col2,7,Región del Maule,2021,5. Cuerpo de agua,146612.506188
+col2,7,Región del Maule,2022,1. Bosque,393067.562452
+col2,7,Región del Maule,2022,2. Vegetación herbácea y arbustiva,877733.173787
+col2,7,Región del Maule,2022,3. Agropecuario,1096090.235617
+col2,7,Región del Maule,2022,4. No Vegetado,523620.905920
+col2,7,Región del Maule,2022,5. Cuerpo de agua,139591.720343
+col2,7,Región del Maule,2023,1. Bosque,393810.810007
+col2,7,Región del Maule,2023,2. Vegetación herbácea y arbustiva,880899.493142
+col2,7,Región del Maule,2023,3. Agropecuario,1084975.277545
+col2,7,Región del Maule,2023,4. No Vegetado,526383.997310
+col2,7,Región del Maule,2023,5. Cuerpo de agua,144034.020112
+col2,7,Región del Maule,2024,1. Bosque,388604.019726
+col2,7,Región del Maule,2024,2. Vegetación herbácea y arbustiva,865276.200661
+col2,7,Región del Maule,2024,3. Agropecuario,1093063.834195
+col2,7,Región del Maule,2024,4. No Vegetado,549069.789909
+col2,7,Región del Maule,2024,5. Cuerpo de agua,134089.753625
+col2,16,Región de Ñuble,1999,1. Bosque,227959.065545
+col2,16,Región de Ñuble,1999,2. Vegetación herbácea y arbustiva,375799.835118
+col2,16,Región de Ñuble,1999,3. Agropecuario,608525.698112
+col2,16,Región de Ñuble,1999,4. No Vegetado,81428.783044
+col2,16,Región de Ñuble,1999,5. Cuerpo de agua,15301.312184
+col2,16,Región de Ñuble,2000,1. Bosque,230165.435078
+col2,16,Región de Ñuble,2000,2. Vegetación herbácea y arbustiva,358729.395442
+col2,16,Región de Ñuble,2000,3. Agropecuario,622105.555285
+col2,16,Región de Ñuble,2000,4. No Vegetado,83950.822354
+col2,16,Región de Ñuble,2000,5. Cuerpo de agua,14063.485846
+col2,16,Región de Ñuble,2001,1. Bosque,225242.492561
+col2,16,Región de Ñuble,2001,2. Vegetación herbácea y arbustiva,357629.535491
+col2,16,Región de Ñuble,2001,3. Agropecuario,629574.491394
+col2,16,Región de Ñuble,2001,4. No Vegetado,83837.884643
+col2,16,Región de Ñuble,2001,5. Cuerpo de agua,12730.289919
+col2,16,Región de Ñuble,2002,1. Bosque,230817.862871
+col2,16,Región de Ñuble,2002,2. Vegetación herbácea y arbustiva,346357.824694
+col2,16,Región de Ñuble,2002,3. Agropecuario,636046.594880
+col2,16,Región de Ñuble,2002,4. No Vegetado,82281.514862
+col2,16,Región de Ñuble,2002,5. Cuerpo de agua,13510.896696
+col2,16,Región de Ñuble,2003,1. Bosque,233713.475617
+col2,16,Región de Ñuble,2003,2. Vegetación herbácea y arbustiva,345610.911044
+col2,16,Región de Ñuble,2003,3. Agropecuario,633910.599441
+col2,16,Región de Ñuble,2003,4. No Vegetado,80862.109315
+col2,16,Región de Ñuble,2003,5. Cuerpo de agua,14917.598592
+col2,16,Región de Ñuble,2004,1. Bosque,233304.771787
+col2,16,Región de Ñuble,2004,2. Vegetación herbácea y arbustiva,349153.181202
+col2,16,Región de Ñuble,2004,3. Agropecuario,630251.261459
+col2,16,Región de Ñuble,2004,4. No Vegetado,79138.971015
+col2,16,Región de Ñuble,2004,5. Cuerpo de agua,17166.508542
+col2,16,Región de Ñuble,2005,1. Bosque,238274.020923
+col2,16,Región de Ñuble,2005,2. Vegetación herbácea y arbustiva,343786.198881
+col2,16,Región de Ñuble,2005,3. Agropecuario,630268.207282
+col2,16,Región de Ñuble,2005,4. No Vegetado,86177.926069
+col2,16,Región de Ñuble,2005,5. Cuerpo de agua,10508.340850
+col2,16,Región de Ñuble,2006,1. Bosque,239895.338776
+col2,16,Región de Ñuble,2006,2. Vegetación herbácea y arbustiva,335801.019709
+col2,16,Región de Ñuble,2006,3. Agropecuario,636762.857619
+col2,16,Región de Ñuble,2006,4. No Vegetado,79046.595348
+col2,16,Región de Ñuble,2006,5. Cuerpo de agua,17508.882553
+col2,16,Región de Ñuble,2007,1. Bosque,244895.471243
+col2,16,Región de Ñuble,2007,2. Vegetación herbácea y arbustiva,330714.659659
+col2,16,Región de Ñuble,2007,3. Agropecuario,636459.859177
+col2,16,Región de Ñuble,2007,4. No Vegetado,84122.102630
+col2,16,Región de Ñuble,2007,5. Cuerpo de agua,12822.601297
+col2,16,Región de Ñuble,2008,1. Bosque,248884.586930
+col2,16,Región de Ñuble,2008,2. Vegetación herbácea y arbustiva,333586.350775
+col2,16,Región de Ñuble,2008,3. Agropecuario,629648.369890
+col2,16,Región de Ñuble,2008,4. No Vegetado,85900.029383
+col2,16,Región de Ñuble,2008,5. Cuerpo de agua,10995.357026
+col2,16,Región de Ñuble,2009,1. Bosque,257344.574175
+col2,16,Región de Ñuble,2009,2. Vegetación herbácea y arbustiva,325697.077504
+col2,16,Región de Ñuble,2009,3. Agropecuario,627552.057044
+col2,16,Región de Ñuble,2009,4. No Vegetado,84815.113756
+col2,16,Región de Ñuble,2009,5. Cuerpo de agua,13605.871526
+col2,16,Región de Ñuble,2010,1. Bosque,246879.986163
+col2,16,Región de Ñuble,2010,2. Vegetación herbácea y arbustiva,327058.867233
+col2,16,Región de Ñuble,2010,3. Agropecuario,635332.610957
+col2,16,Región de Ñuble,2010,4. No Vegetado,84897.287444
+col2,16,Región de Ñuble,2010,5. Cuerpo de agua,14845.942207
+col2,16,Región de Ñuble,2011,1. Bosque,248525.461493
+col2,16,Región de Ñuble,2011,2. Vegetación herbácea y arbustiva,319841.949856
+col2,16,Región de Ñuble,2011,3. Agropecuario,641502.488347
+col2,16,Región de Ñuble,2011,4. No Vegetado,85337.793583
+col2,16,Región de Ñuble,2011,5. Cuerpo de agua,13807.000727
+col2,16,Región de Ñuble,2012,1. Bosque,245441.652553
+col2,16,Región de Ñuble,2012,2. Vegetación herbácea y arbustiva,318139.097887
+col2,16,Región de Ñuble,2012,3. Agropecuario,647756.157941
+col2,16,Región de Ñuble,2012,4. No Vegetado,81457.617966
+col2,16,Región de Ñuble,2012,5. Cuerpo de agua,16220.167657
+col2,16,Región de Ñuble,2013,1. Bosque,248140.317177
+col2,16,Región de Ñuble,2013,2. Vegetación herbácea y arbustiva,311848.403695
+col2,16,Región de Ñuble,2013,3. Agropecuario,652759.625996
+col2,16,Región de Ñuble,2013,4. No Vegetado,82424.799269
+col2,16,Región de Ñuble,2013,5. Cuerpo de agua,13841.547864
+col2,16,Región de Ñuble,2014,1. Bosque,246975.003736
+col2,16,Región de Ñuble,2014,2. Vegetación herbácea y arbustiva,303023.867745
+col2,16,Región de Ñuble,2014,3. Agropecuario,662797.951170
+col2,16,Región de Ñuble,2014,4. No Vegetado,76678.329997
+col2,16,Región de Ñuble,2014,5. Cuerpo de agua,19539.541353
+col2,16,Región de Ñuble,2015,1. Bosque,245859.782733
+col2,16,Región de Ñuble,2015,2. Vegetación herbácea y arbustiva,307093.171589
+col2,16,Región de Ñuble,2015,3. Agropecuario,661417.588005
+col2,16,Región de Ñuble,2015,4. No Vegetado,78904.551185
+col2,16,Región de Ñuble,2015,5. Cuerpo de agua,15739.600492
+col2,16,Región de Ñuble,2016,1. Bosque,228835.520081
+col2,16,Región de Ñuble,2016,2. Vegetación herbácea y arbustiva,306478.136722
+col2,16,Región de Ñuble,2016,3. Agropecuario,679678.785687
+col2,16,Región de Ñuble,2016,4. No Vegetado,82001.086910
+col2,16,Región de Ñuble,2016,5. Cuerpo de agua,12021.164606
+col2,16,Región de Ñuble,2017,1. Bosque,223905.484560
+col2,16,Región de Ñuble,2017,2. Vegetación herbácea y arbustiva,309147.065042
+col2,16,Región de Ñuble,2017,3. Agropecuario,684092.142208
+col2,16,Región de Ñuble,2017,4. No Vegetado,78806.186171
+col2,16,Región de Ñuble,2017,5. Cuerpo de agua,13063.816024
+col2,16,Región de Ñuble,2018,1. Bosque,229503.621739
+col2,16,Región de Ñuble,2018,2. Vegetación herbácea y arbustiva,307922.285636
+col2,16,Región de Ñuble,2018,3. Agropecuario,679670.852231
+col2,16,Región de Ñuble,2018,4. No Vegetado,72376.223617
+col2,16,Región de Ñuble,2018,5. Cuerpo de agua,19541.710783
+col2,16,Región de Ñuble,2019,1. Bosque,224822.191025
+col2,16,Región de Ñuble,2019,2. Vegetación herbácea y arbustiva,308412.799945
+col2,16,Región de Ñuble,2019,3. Agropecuario,684328.204320
+col2,16,Región de Ñuble,2019,4. No Vegetado,78144.564791
+col2,16,Región de Ñuble,2019,5. Cuerpo de agua,13306.933923
+col2,16,Región de Ñuble,2020,1. Bosque,213298.734571
+col2,16,Región de Ñuble,2020,2. Vegetación herbácea y arbustiva,308990.959772
+col2,16,Región de Ñuble,2020,3. Agropecuario,695894.997589
+col2,16,Región de Ñuble,2020,4. No Vegetado,75053.430937
+col2,16,Región de Ñuble,2020,5. Cuerpo de agua,15776.571135
+col2,16,Región de Ñuble,2021,1. Bosque,217112.499304
+col2,16,Región de Ñuble,2021,2. Vegetación herbácea y arbustiva,307679.199845
+col2,16,Región de Ñuble,2021,3. Agropecuario,692318.211709
+col2,16,Región de Ñuble,2021,4. No Vegetado,75988.306627
+col2,16,Región de Ñuble,2021,5. Cuerpo de agua,15916.476523
+col2,16,Región de Ñuble,2022,1. Bosque,214782.535232
+col2,16,Región de Ñuble,2022,2. Vegetación herbácea y arbustiva,317945.868470
+col2,16,Región de Ñuble,2022,3. Agropecuario,684318.051093
+col2,16,Región de Ñuble,2022,4. No Vegetado,79400.272469
+col2,16,Región de Ñuble,2022,5. Cuerpo de agua,12567.966743
+col2,16,Región de Ñuble,2023,1. Bosque,216185.574447
+col2,16,Región de Ñuble,2023,2. Vegetación herbácea y arbustiva,320347.157489
+col2,16,Región de Ñuble,2023,3. Agropecuario,677464.870456
+col2,16,Región de Ñuble,2023,4. No Vegetado,74878.400717
+col2,16,Región de Ñuble,2023,5. Cuerpo de agua,20138.690896
+col2,16,Región de Ñuble,2024,1. Bosque,203541.738525
+col2,16,Región de Ñuble,2024,2. Vegetación herbácea y arbustiva,338178.171391
+col2,16,Región de Ñuble,2024,3. Agropecuario,669873.655493
+col2,16,Región de Ñuble,2024,4. No Vegetado,77982.651191
+col2,16,Región de Ñuble,2024,5. Cuerpo de agua,19438.477402
+col2,8,Región del Bío-Bío,1999,1. Bosque,648913.226708
+col2,8,Región del Bío-Bío,1999,2. Vegetación herbácea y arbustiva,368602.865803
+col2,8,Región del Bío-Bío,1999,3. Agropecuario,1205207.096236
+col2,8,Región del Bío-Bío,1999,4. No Vegetado,123405.019986
+col2,8,Región del Bío-Bío,1999,5. Cuerpo de agua,43716.901735
+col2,8,Región del Bío-Bío,2000,1. Bosque,653462.389648
+col2,8,Región del Bío-Bío,2000,2. Vegetación herbácea y arbustiva,339925.446830
+col2,8,Región del Bío-Bío,2000,3. Agropecuario,1226852.463736
+col2,8,Región del Bío-Bío,2000,4. No Vegetado,127469.998756
+col2,8,Región del Bío-Bío,2000,5. Cuerpo de agua,42134.811497
+col2,8,Región del Bío-Bío,2001,1. Bosque,642223.899386
+col2,8,Región del Bío-Bío,2001,2. Vegetación herbácea y arbustiva,342178.114497
+col2,8,Región del Bío-Bío,2001,3. Agropecuario,1236426.533037
+col2,8,Región del Bío-Bío,2001,4. No Vegetado,122316.063943
+col2,8,Región del Bío-Bío,2001,5. Cuerpo de agua,46700.499603
+col2,8,Región del Bío-Bío,2002,1. Bosque,657816.677078
+col2,8,Región del Bío-Bío,2002,2. Vegetación herbácea y arbustiva,323918.654987
+col2,8,Región del Bío-Bío,2002,3. Agropecuario,1238493.261182
+col2,8,Región del Bío-Bío,2002,4. No Vegetado,123225.419366
+col2,8,Región del Bío-Bío,2002,5. Cuerpo de agua,46391.097854
+col2,8,Región del Bío-Bío,2003,1. Bosque,697399.589706
+col2,8,Región del Bío-Bío,2003,2. Vegetación herbácea y arbustiva,345417.688247
+col2,8,Región del Bío-Bío,2003,3. Agropecuario,1177083.517639
+col2,8,Región del Bío-Bío,2003,4. No Vegetado,124375.662700
+col2,8,Región del Bío-Bío,2003,5. Cuerpo de agua,45568.652177
+col2,8,Región del Bío-Bío,2004,1. Bosque,719017.834341
+col2,8,Región del Bío-Bío,2004,2. Vegetación herbácea y arbustiva,339148.648378
+col2,8,Región del Bío-Bío,2004,3. Agropecuario,1160017.880443
+col2,8,Región del Bío-Bío,2004,4. No Vegetado,123626.004323
+col2,8,Región del Bío-Bío,2004,5. Cuerpo de agua,48034.742981
+col2,8,Región del Bío-Bío,2005,1. Bosque,692606.117007
+col2,8,Región del Bío-Bío,2005,2. Vegetación herbácea y arbustiva,355937.536670
+col2,8,Región del Bío-Bío,2005,3. Agropecuario,1169387.442374
+col2,8,Región del Bío-Bío,2005,4. No Vegetado,128449.108537
+col2,8,Región del Bío-Bío,2005,5. Cuerpo de agua,43464.905878
+col2,8,Región del Bío-Bío,2006,1. Bosque,689324.294338
+col2,8,Región del Bío-Bío,2006,2. Vegetación herbácea y arbustiva,343139.989616
+col2,8,Región del Bío-Bío,2006,3. Agropecuario,1187005.025332
+col2,8,Región del Bío-Bío,2006,4. No Vegetado,122589.965063
+col2,8,Región del Bío-Bío,2006,5. Cuerpo de agua,47785.836113
+col2,8,Región del Bío-Bío,2007,1. Bosque,688067.472230
+col2,8,Región del Bío-Bío,2007,2. Vegetación herbácea y arbustiva,339648.084018
+col2,8,Región del Bío-Bío,2007,3. Agropecuario,1192374.726654
+col2,8,Región del Bío-Bío,2007,4. No Vegetado,125092.368707
+col2,8,Región del Bío-Bío,2007,5. Cuerpo de agua,44662.458855
+col2,8,Región del Bío-Bío,2008,1. Bosque,688290.236384
+col2,8,Región del Bío-Bío,2008,2. Vegetación herbácea y arbustiva,353117.923585
+col2,8,Región del Bío-Bío,2008,3. Agropecuario,1179277.776163
+col2,8,Región del Bío-Bío,2008,4. No Vegetado,126542.782564
+col2,8,Región del Bío-Bío,2008,5. Cuerpo de agua,42616.391769
+col2,8,Región del Bío-Bío,2009,1. Bosque,725271.294531
+col2,8,Región del Bío-Bío,2009,2. Vegetación herbácea y arbustiva,343651.752617
+col2,8,Región del Bío-Bío,2009,3. Agropecuario,1150437.803077
+col2,8,Región del Bío-Bío,2009,4. No Vegetado,123771.996855
+col2,8,Región del Bío-Bío,2009,5. Cuerpo de agua,46712.263388
+col2,8,Región del Bío-Bío,2010,1. Bosque,699386.989763
+col2,8,Región del Bío-Bío,2010,2. Vegetación herbácea y arbustiva,346852.534862
+col2,8,Región del Bío-Bío,2010,3. Agropecuario,1172698.113092
+col2,8,Región del Bío-Bío,2010,4. No Vegetado,120919.194672
+col2,8,Región del Bío-Bío,2010,5. Cuerpo de agua,49988.278078
+col2,8,Región del Bío-Bío,2011,1. Bosque,691722.287450
+col2,8,Región del Bío-Bío,2011,2. Vegetación herbácea y arbustiva,337429.207645
+col2,8,Región del Bío-Bío,2011,3. Agropecuario,1190335.177876
+col2,8,Región del Bío-Bío,2011,4. No Vegetado,121276.952413
+col2,8,Región del Bío-Bío,2011,5. Cuerpo de agua,49081.485086
+col2,8,Región del Bío-Bío,2012,1. Bosque,676144.557650
+col2,8,Región del Bío-Bío,2012,2. Vegetación herbácea y arbustiva,334791.697391
+col2,8,Región del Bío-Bío,2012,3. Agropecuario,1209987.913046
+col2,8,Región del Bío-Bío,2012,4. No Vegetado,122173.691674
+col2,8,Región del Bío-Bío,2012,5. Cuerpo de agua,46747.250706
+col2,8,Región del Bío-Bío,2013,1. Bosque,671064.035825
+col2,8,Región del Bío-Bío,2013,2. Vegetación herbácea y arbustiva,338212.477573
+col2,8,Región del Bío-Bío,2013,3. Agropecuario,1213372.335000
+col2,8,Región del Bío-Bío,2013,4. No Vegetado,123410.614181
+col2,8,Región del Bío-Bío,2013,5. Cuerpo de agua,43785.647887
+col2,8,Región del Bío-Bío,2014,1. Bosque,677516.593598
+col2,8,Región del Bío-Bío,2014,2. Vegetación herbácea y arbustiva,328592.589870
+col2,8,Región del Bío-Bío,2014,3. Agropecuario,1215960.790931
+col2,8,Región del Bío-Bío,2014,4. No Vegetado,120014.985165
+col2,8,Región del Bío-Bío,2014,5. Cuerpo de agua,47760.150904
+col2,8,Región del Bío-Bío,2015,1. Bosque,667274.920709
+col2,8,Región del Bío-Bío,2015,2. Vegetación herbácea y arbustiva,343045.575073
+col2,8,Región del Bío-Bío,2015,3. Agropecuario,1211983.863383
+col2,8,Región del Bío-Bío,2015,4. No Vegetado,121280.934680
+col2,8,Región del Bío-Bío,2015,5. Cuerpo de agua,46259.816622
+col2,8,Región del Bío-Bío,2016,1. Bosque,646470.594627
+col2,8,Región del Bío-Bío,2016,2. Vegetación herbácea y arbustiva,347379.115349
+col2,8,Región del Bío-Bío,2016,3. Agropecuario,1229533.787177
+col2,8,Región del Bío-Bío,2016,4. No Vegetado,123909.339927
+col2,8,Región del Bío-Bío,2016,5. Cuerpo de agua,42552.273386
+col2,8,Región del Bío-Bío,2017,1. Bosque,648325.497615
+col2,8,Región del Bío-Bío,2017,2. Vegetación herbácea y arbustiva,358965.785485
+col2,8,Región del Bío-Bío,2017,3. Agropecuario,1215817.272831
+col2,8,Región del Bío-Bío,2017,4. No Vegetado,114607.048932
+col2,8,Región del Bío-Bío,2017,5. Cuerpo de agua,52129.505602
+col2,8,Región del Bío-Bío,2018,1. Bosque,667620.648170
+col2,8,Región del Bío-Bío,2018,2. Vegetación herbácea y arbustiva,347790.654663
+col2,8,Región del Bío-Bío,2018,3. Agropecuario,1209386.894375
+col2,8,Región del Bío-Bío,2018,4. No Vegetado,110721.831742
+col2,8,Región del Bío-Bío,2018,5. Cuerpo de agua,54325.081516
+col2,8,Región del Bío-Bío,2019,1. Bosque,639385.048000
+col2,8,Región del Bío-Bío,2019,2. Vegetación herbácea y arbustiva,361729.177246
+col2,8,Región del Bío-Bío,2019,3. Agropecuario,1223975.036491
+col2,8,Región del Bío-Bío,2019,4. No Vegetado,114096.227719
+col2,8,Región del Bío-Bío,2019,5. Cuerpo de agua,50659.621008
+col2,8,Región del Bío-Bío,2020,1. Bosque,616659.434271
+col2,8,Región del Bío-Bío,2020,2. Vegetación herbácea y arbustiva,350281.454348
+col2,8,Región del Bío-Bío,2020,3. Agropecuario,1259608.901081
+col2,8,Región del Bío-Bío,2020,4. No Vegetado,114025.603960
+col2,8,Región del Bío-Bío,2020,5. Cuerpo de agua,49269.716805
+col2,8,Región del Bío-Bío,2021,1. Bosque,610855.477032
+col2,8,Región del Bío-Bío,2021,2. Vegetación herbácea y arbustiva,345649.394343
+col2,8,Región del Bío-Bío,2021,3. Agropecuario,1268990.220591
+col2,8,Región del Bío-Bío,2021,4. No Vegetado,114302.785705
+col2,8,Región del Bío-Bío,2021,5. Cuerpo de agua,50047.232797
+col2,8,Región del Bío-Bío,2022,1. Bosque,592254.029844
+col2,8,Región del Bío-Bío,2022,2. Vegetación herbácea y arbustiva,355228.341431
+col2,8,Región del Bío-Bío,2022,3. Agropecuario,1277416.669040
+col2,8,Región del Bío-Bío,2022,4. No Vegetado,115183.436962
+col2,8,Región del Bío-Bío,2022,5. Cuerpo de agua,49762.633188
+col2,8,Región del Bío-Bío,2023,1. Bosque,597975.894577
+col2,8,Región del Bío-Bío,2023,2. Vegetación herbácea y arbustiva,366049.246623
+col2,8,Región del Bío-Bío,2023,3. Agropecuario,1257410.310692
+col2,8,Región del Bío-Bío,2023,4. No Vegetado,115594.522050
+col2,8,Región del Bío-Bío,2023,5. Cuerpo de agua,52815.136525
+col2,8,Región del Bío-Bío,2024,1. Bosque,598151.394445
+col2,8,Región del Bío-Bío,2024,2. Vegetación herbácea y arbustiva,406514.865653
+col2,8,Región del Bío-Bío,2024,3. Agropecuario,1214118.034679
+col2,8,Región del Bío-Bío,2024,4. No Vegetado,117155.143936
+col2,8,Región del Bío-Bío,2024,5. Cuerpo de agua,53905.671758
+col2,9,Región de La Araucanía,1999,1. Bosque,1086481.751431
+col2,9,Región de La Araucanía,1999,2. Vegetación herbácea y arbustiva,458714.905184
+col2,9,Región de La Araucanía,1999,3. Agropecuario,1456305.886301
+col2,9,Región de La Araucanía,1999,4. No Vegetado,103709.898300
+col2,9,Región de La Araucanía,1999,5. Cuerpo de agua,74017.283730
+col2,9,Región de La Araucanía,2000,1. Bosque,1063253.538368
+col2,9,Región de La Araucanía,2000,2. Vegetación herbácea y arbustiva,423064.052848
+col2,9,Región de La Araucanía,2000,3. Agropecuario,1514404.462739
+col2,9,Región de La Araucanía,2000,4. No Vegetado,108137.650278
+col2,9,Región de La Araucanía,2000,5. Cuerpo de agua,70370.020717
+col2,9,Región de La Araucanía,2001,1. Bosque,1076625.987842
+col2,9,Región de La Araucanía,2001,2. Vegetación herbácea y arbustiva,415368.066020
+col2,9,Región de La Araucanía,2001,3. Agropecuario,1507992.456198
+col2,9,Región de La Araucanía,2001,4. No Vegetado,98858.419320
+col2,9,Región de La Araucanía,2001,5. Cuerpo de agua,80384.795567
+col2,9,Región de La Araucanía,2002,1. Bosque,1030678.390910
+col2,9,Región de La Araucanía,2002,2. Vegetación herbácea y arbustiva,404873.155701
+col2,9,Región de La Araucanía,2002,3. Agropecuario,1562323.625393
+col2,9,Región de La Araucanía,2002,4. No Vegetado,99957.435200
+col2,9,Región de La Araucanía,2002,5. Cuerpo de agua,81397.117746
+col2,9,Región de La Araucanía,2003,1. Bosque,1083499.998247
+col2,9,Región de La Araucanía,2003,2. Vegetación herbácea y arbustiva,410127.001435
+col2,9,Región de La Araucanía,2003,3. Agropecuario,1506310.303196
+col2,9,Región de La Araucanía,2003,4. No Vegetado,106790.428266
+col2,9,Región de La Araucanía,2003,5. Cuerpo de agua,72501.993802
+col2,9,Región de La Araucanía,2004,1. Bosque,1122212.412044
+col2,9,Región de La Araucanía,2004,2. Vegetación herbácea y arbustiva,400042.966539
+col2,9,Región de La Araucanía,2004,3. Agropecuario,1476909.624684
+col2,9,Región de La Araucanía,2004,4. No Vegetado,102031.206467
+col2,9,Región de La Araucanía,2004,5. Cuerpo de agua,78033.515214
+col2,9,Región de La Araucanía,2005,1. Bosque,1093804.149586
+col2,9,Región de La Araucanía,2005,2. Vegetación herbácea y arbustiva,423412.682508
+col2,9,Región de La Araucanía,2005,3. Agropecuario,1482926.232412
+col2,9,Región de La Araucanía,2005,4. No Vegetado,110795.414468
+col2,9,Región de La Araucanía,2005,5. Cuerpo de agua,68291.245972
+col2,9,Región de La Araucanía,2006,1. Bosque,1119017.625851
+col2,9,Región de La Araucanía,2006,2. Vegetación herbácea y arbustiva,402150.070318
+col2,9,Región de La Araucanía,2006,3. Agropecuario,1479686.700337
+col2,9,Región de La Araucanía,2006,4. No Vegetado,101093.924340
+col2,9,Región de La Araucanía,2006,5. Cuerpo de agua,77281.404102
+col2,9,Región de La Araucanía,2007,1. Bosque,1111487.705338
+col2,9,Región de La Araucanía,2007,2. Vegetación herbácea y arbustiva,409845.199298
+col2,9,Región de La Araucanía,2007,3. Agropecuario,1478239.872359
+col2,9,Región de La Araucanía,2007,4. No Vegetado,103222.082646
+col2,9,Región de La Araucanía,2007,5. Cuerpo de agua,76434.865309
+col2,9,Región de La Araucanía,2008,1. Bosque,1114383.985199
+col2,9,Región de La Araucanía,2008,2. Vegetación herbácea y arbustiva,423255.957538
+col2,9,Región de La Araucanía,2008,3. Agropecuario,1463827.030181
+col2,9,Región de La Araucanía,2008,4. No Vegetado,102178.635346
+col2,9,Región de La Araucanía,2008,5. Cuerpo de agua,75584.116681
+col2,9,Región de La Araucanía,2009,1. Bosque,1099119.234477
+col2,9,Región de La Araucanía,2009,2. Vegetación herbácea y arbustiva,420420.204874
+col2,9,Región de La Araucanía,2009,3. Agropecuario,1480987.061227
+col2,9,Región de La Araucanía,2009,4. No Vegetado,102460.292080
+col2,9,Región de La Araucanía,2009,5. Cuerpo de agua,76242.932291
+col2,9,Región de La Araucanía,2010,1. Bosque,1080802.433949
+col2,9,Región de La Araucanía,2010,2. Vegetación herbácea y arbustiva,408656.426732
+col2,9,Región de La Araucanía,2010,3. Agropecuario,1511076.257892
+col2,9,Región de La Araucanía,2010,4. No Vegetado,94014.682907
+col2,9,Región de La Araucanía,2010,5. Cuerpo de agua,84679.923470
+col2,9,Región de La Araucanía,2011,1. Bosque,1047598.124639
+col2,9,Región de La Araucanía,2011,2. Vegetación herbácea y arbustiva,405468.952648
+col2,9,Región de La Araucanía,2011,3. Agropecuario,1547763.345615
+col2,9,Región de La Araucanía,2011,4. No Vegetado,94878.480496
+col2,9,Región de La Araucanía,2011,5. Cuerpo de agua,83520.821558
+col2,9,Región de La Araucanía,2012,1. Bosque,1052667.198180
+col2,9,Región de La Araucanía,2012,2. Vegetación herbácea y arbustiva,399331.923523
+col2,9,Región de La Araucanía,2012,3. Agropecuario,1551124.377191
+col2,9,Región de La Araucanía,2012,4. No Vegetado,95402.910126
+col2,9,Región de La Araucanía,2012,5. Cuerpo de agua,80703.315925
+col2,9,Región de La Araucanía,2013,1. Bosque,1064488.055681
+col2,9,Región de La Araucanía,2013,2. Vegetación herbácea y arbustiva,402276.988155
+col2,9,Región de La Araucanía,2013,3. Agropecuario,1531411.076126
+col2,9,Región de La Araucanía,2013,4. No Vegetado,87350.313125
+col2,9,Región de La Araucanía,2013,5. Cuerpo de agua,93703.291861
+col2,9,Región de La Araucanía,2014,1. Bosque,1067353.158497
+col2,9,Región de La Araucanía,2014,2. Vegetación herbácea y arbustiva,387620.370305
+col2,9,Región de La Araucanía,2014,3. Agropecuario,1548594.035879
+col2,9,Región de La Araucanía,2014,4. No Vegetado,100411.294100
+col2,9,Región de La Araucanía,2014,5. Cuerpo de agua,75250.866167
+col2,9,Región de La Araucanía,2015,1. Bosque,1075259.566485
+col2,9,Región de La Araucanía,2015,2. Vegetación herbácea y arbustiva,397406.749118
+col2,9,Región de La Araucanía,2015,3. Agropecuario,1532152.326563
+col2,9,Región de La Araucanía,2015,4. No Vegetado,98902.761974
+col2,9,Región de La Araucanía,2015,5. Cuerpo de agua,75508.320812
+col2,9,Región de La Araucanía,2016,1. Bosque,1064935.875984
+col2,9,Región de La Araucanía,2016,2. Vegetación herbácea y arbustiva,399959.455077
+col2,9,Región de La Araucanía,2016,3. Agropecuario,1540442.823602
+col2,9,Región de La Araucanía,2016,4. No Vegetado,103816.781223
+col2,9,Región de La Araucanía,2016,5. Cuerpo de agua,70074.789061
+col2,9,Región de La Araucanía,2017,1. Bosque,1075662.236978
+col2,9,Región de La Araucanía,2017,2. Vegetación herbácea y arbustiva,393216.911532
+col2,9,Región de La Araucanía,2017,3. Agropecuario,1528083.486024
+col2,9,Región de La Araucanía,2017,4. No Vegetado,92635.884516
+col2,9,Región de La Araucanía,2017,5. Cuerpo de agua,89631.205894
+col2,9,Región de La Araucanía,2018,1. Bosque,1117472.542885
+col2,9,Región de La Araucanía,2018,2. Vegetación herbácea y arbustiva,382981.674426
+col2,9,Región de La Araucanía,2018,3. Agropecuario,1504459.094989
+col2,9,Región de La Araucanía,2018,4. No Vegetado,89913.338537
+col2,9,Región de La Araucanía,2018,5. Cuerpo de agua,84403.074109
+col2,9,Región de La Araucanía,2019,1. Bosque,1104301.008574
+col2,9,Región de La Araucanía,2019,2. Vegetación herbácea y arbustiva,392709.226164
+col2,9,Región de La Araucanía,2019,3. Agropecuario,1508032.797588
+col2,9,Región de La Araucanía,2019,4. No Vegetado,94159.783617
+col2,9,Región de La Araucanía,2019,5. Cuerpo de agua,80026.909007
+col2,9,Región de La Araucanía,2020,1. Bosque,1118243.128677
+col2,9,Región de La Araucanía,2020,2. Vegetación herbácea y arbustiva,365288.948931
+col2,9,Región de La Araucanía,2020,3. Agropecuario,1522460.944692
+col2,9,Región de La Araucanía,2020,4. No Vegetado,94418.448586
+col2,9,Región de La Araucanía,2020,5. Cuerpo de agua,78818.254063
+col2,9,Región de La Araucanía,2021,1. Bosque,1114874.778984
+col2,9,Región de La Araucanía,2021,2. Vegetación herbácea y arbustiva,364906.260116
+col2,9,Región de La Araucanía,2021,3. Agropecuario,1525301.549899
+col2,9,Región de La Araucanía,2021,4. No Vegetado,92877.315192
+col2,9,Región de La Araucanía,2021,5. Cuerpo de agua,81269.820758
+col2,9,Región de La Araucanía,2022,1. Bosque,1100060.078292
+col2,9,Región de La Araucanía,2022,2. Vegetación herbácea y arbustiva,364110.604787
+col2,9,Región de La Araucanía,2022,3. Agropecuario,1536291.044707
+col2,9,Región de La Araucanía,2022,4. No Vegetado,89895.633108
+col2,9,Región de La Araucanía,2022,5. Cuerpo de agua,88872.364059
+col2,9,Región de La Araucanía,2023,1. Bosque,1109816.747170
+col2,9,Región de La Araucanía,2023,2. Vegetación herbácea y arbustiva,380213.693598
+col2,9,Región de La Araucanía,2023,3. Agropecuario,1514572.619506
+col2,9,Región de La Araucanía,2023,4. No Vegetado,94956.349870
+col2,9,Región de La Araucanía,2023,5. Cuerpo de agua,79670.314803
+col2,9,Región de La Araucanía,2024,1. Bosque,1102118.985251
+col2,9,Región de La Araucanía,2024,2. Vegetación herbácea y arbustiva,404617.965103
+col2,9,Región de La Araucanía,2024,3. Agropecuario,1496385.566734
+col2,9,Región de La Araucanía,2024,4. No Vegetado,97960.116285
+col2,9,Región de La Araucanía,2024,5. Cuerpo de agua,78147.091574
+col2,14,Región de Los Ríos,1999,1. Bosque,993799.719301
+col2,14,Región de Los Ríos,1999,2. Vegetación herbácea y arbustiva,51435.855708
+col2,14,Región de Los Ríos,1999,3. Agropecuario,624052.347039
+col2,14,Región de Los Ríos,1999,4. No Vegetado,37781.926033
+col2,14,Región de Los Ríos,1999,5. Cuerpo de agua,114183.438672
+col2,14,Región de Los Ríos,2000,1. Bosque,1009621.132884
+col2,14,Región de Los Ríos,2000,2. Vegetación herbácea y arbustiva,44229.970962
+col2,14,Región de Los Ríos,2000,3. Agropecuario,616982.384020
+col2,14,Región de Los Ríos,2000,4. No Vegetado,40134.106304
+col2,14,Región de Los Ríos,2000,5. Cuerpo de agua,110285.692582
+col2,14,Región de Los Ríos,2001,1. Bosque,1005240.943511
+col2,14,Región de Los Ríos,2001,2. Vegetación herbácea y arbustiva,43763.059291
+col2,14,Región de Los Ríos,2001,3. Agropecuario,620825.239942
+col2,14,Región de Los Ríos,2001,4. No Vegetado,37410.750640
+col2,14,Región de Los Ríos,2001,5. Cuerpo de agua,114013.293369
+col2,14,Región de Los Ríos,2002,1. Bosque,1001244.861594
+col2,14,Región de Los Ríos,2002,2. Vegetación herbácea y arbustiva,35487.732564
+col2,14,Región de Los Ríos,2002,3. Agropecuario,632147.590503
+col2,14,Región de Los Ríos,2002,4. No Vegetado,37252.720921
+col2,14,Región de Los Ríos,2002,5. Cuerpo de agua,115120.381169
+col2,14,Región de Los Ríos,2003,1. Bosque,985560.484352
+col2,14,Región de Los Ríos,2003,2. Vegetación herbácea y arbustiva,38863.102688
+col2,14,Región de Los Ríos,2003,3. Agropecuario,645032.120358
+col2,14,Región de Los Ríos,2003,4. No Vegetado,36961.525251
+col2,14,Región de Los Ríos,2003,5. Cuerpo de agua,114836.054101
+col2,14,Región de Los Ríos,2004,1. Bosque,974024.219018
+col2,14,Región de Los Ríos,2004,2. Vegetación herbácea y arbustiva,43128.254575
+col2,14,Región de Los Ríos,2004,3. Agropecuario,651639.297264
+col2,14,Región de Los Ríos,2004,4. No Vegetado,40024.294526
+col2,14,Región de Los Ríos,2004,5. Cuerpo de agua,112437.221369
+col2,14,Región de Los Ríos,2005,1. Bosque,964522.896966
+col2,14,Región de Los Ríos,2005,2. Vegetación herbácea y arbustiva,45039.178669
+col2,14,Región de Los Ríos,2005,3. Agropecuario,660988.673919
+col2,14,Región de Los Ríos,2005,4. No Vegetado,40257.301791
+col2,14,Región de Los Ríos,2005,5. Cuerpo de agua,110445.235408
+col2,14,Región de Los Ríos,2006,1. Bosque,954565.783554
+col2,14,Región de Los Ríos,2006,2. Vegetación herbácea y arbustiva,44739.189288
+col2,14,Región de Los Ríos,2006,3. Agropecuario,668967.078399
+col2,14,Región de Los Ríos,2006,4. No Vegetado,33320.234293
+col2,14,Región de Los Ríos,2006,5. Cuerpo de agua,119661.001220
+col2,14,Región de Los Ríos,2007,1. Bosque,955479.509132
+col2,14,Región de Los Ríos,2007,2. Vegetación herbácea y arbustiva,47403.252452
+col2,14,Región de Los Ríos,2007,3. Agropecuario,665873.904085
+col2,14,Región de Los Ríos,2007,4. No Vegetado,33109.492471
+col2,14,Región de Los Ríos,2007,5. Cuerpo de agua,119387.128611
+col2,14,Región de Los Ríos,2008,1. Bosque,953185.683523
+col2,14,Región de Los Ríos,2008,2. Vegetación herbácea y arbustiva,48126.738216
+col2,14,Región de Los Ríos,2008,3. Agropecuario,669015.172287
+col2,14,Región de Los Ríos,2008,4. No Vegetado,33721.594890
+col2,14,Región de Los Ríos,2008,5. Cuerpo de agua,117204.097839
+col2,14,Región de Los Ríos,2009,1. Bosque,941908.499292
+col2,14,Región de Los Ríos,2009,2. Vegetación herbácea y arbustiva,49070.102258
+col2,14,Región de Los Ríos,2009,3. Agropecuario,679647.660827
+col2,14,Región de Los Ríos,2009,4. No Vegetado,46417.948510
+col2,14,Región de Los Ríos,2009,5. Cuerpo de agua,104209.075865
+col2,14,Región de Los Ríos,2010,1. Bosque,921350.002355
+col2,14,Región de Los Ríos,2010,2. Vegetación herbácea y arbustiva,45920.231968
+col2,14,Región de Los Ríos,2010,3. Agropecuario,700416.045671
+col2,14,Región de Los Ríos,2010,4. No Vegetado,31604.110723
+col2,14,Región de Los Ríos,2010,5. Cuerpo de agua,121962.896039
+col2,14,Región de Los Ríos,2011,1. Bosque,921458.433955
+col2,14,Región de Los Ríos,2011,2. Vegetación herbácea y arbustiva,47488.029721
+col2,14,Región de Los Ríos,2011,3. Agropecuario,698712.901278
+col2,14,Región de Los Ríos,2011,4. No Vegetado,45343.109939
+col2,14,Región de Los Ríos,2011,5. Cuerpo de agua,108250.811860
+col2,14,Región de Los Ríos,2012,1. Bosque,881904.000940
+col2,14,Región de Los Ríos,2012,2. Vegetación herbácea y arbustiva,56189.985352
+col2,14,Región de Los Ríos,2012,3. Agropecuario,718224.574389
+col2,14,Región de Los Ríos,2012,4. No Vegetado,45544.700740
+col2,14,Región de Los Ríos,2012,5. Cuerpo de agua,119390.025335
+col2,14,Región de Los Ríos,2013,1. Bosque,886290.143464
+col2,14,Región de Los Ríos,2013,2. Vegetación herbácea y arbustiva,54179.418316
+col2,14,Región de Los Ríos,2013,3. Agropecuario,716119.183753
+col2,14,Región de Los Ríos,2013,4. No Vegetado,42752.449538
+col2,14,Región de Los Ríos,2013,5. Cuerpo de agua,121912.091684
+col2,14,Región de Los Ríos,2014,1. Bosque,905763.965401
+col2,14,Región de Los Ríos,2014,2. Vegetación herbácea y arbustiva,59680.591971
+col2,14,Región de Los Ríos,2014,3. Agropecuario,691879.148460
+col2,14,Región de Los Ríos,2014,4. No Vegetado,52455.978585
+col2,14,Región de Los Ríos,2014,5. Cuerpo de agua,111473.602336
+col2,14,Región de Los Ríos,2015,1. Bosque,891177.650884
+col2,14,Región de Los Ríos,2015,2. Vegetación herbácea y arbustiva,68861.517414
+col2,14,Región de Los Ríos,2015,3. Agropecuario,698156.621798
+col2,14,Región de Los Ríos,2015,4. No Vegetado,50947.187217
+col2,14,Región de Los Ríos,2015,5. Cuerpo de agua,112110.309442
+col2,14,Región de Los Ríos,2016,1. Bosque,905436.181568
+col2,14,Región de Los Ríos,2016,2. Vegetación herbácea y arbustiva,69384.007684
+col2,14,Región de Los Ríos,2016,3. Agropecuario,684777.319413
+col2,14,Región de Los Ríos,2016,4. No Vegetado,53936.334807
+col2,14,Región de Los Ríos,2016,5. Cuerpo de agua,107719.443281
+col2,14,Región de Los Ríos,2017,1. Bosque,888861.817774
+col2,14,Región de Los Ríos,2017,2. Vegetación herbácea y arbustiva,65447.106476
+col2,14,Región de Los Ríos,2017,3. Agropecuario,705797.491857
+col2,14,Región de Los Ríos,2017,4. No Vegetado,47397.604927
+col2,14,Región de Los Ríos,2017,5. Cuerpo de agua,113749.265716
+col2,14,Región de Los Ríos,2018,1. Bosque,918873.228766
+col2,14,Región de Los Ríos,2018,2. Vegetación herbácea y arbustiva,47660.704654
+col2,14,Región de Los Ríos,2018,3. Agropecuario,692178.473787
+col2,14,Región de Los Ríos,2018,4. No Vegetado,43384.966470
+col2,14,Región de Los Ríos,2018,5. Cuerpo de agua,119155.913077
+col2,14,Región de Los Ríos,2019,1. Bosque,880076.004921
+col2,14,Región de Los Ríos,2019,2. Vegetación herbácea y arbustiva,50960.440894
+col2,14,Región de Los Ríos,2019,3. Agropecuario,729259.298098
+col2,14,Región de Los Ríos,2019,4. No Vegetado,44732.723708
+col2,14,Región de Los Ríos,2019,5. Cuerpo de agua,116224.819132
+col2,14,Región de Los Ríos,2020,1. Bosque,939614.528977
+col2,14,Región de Los Ríos,2020,2. Vegetación herbácea y arbustiva,36629.942004
+col2,14,Región de Los Ríos,2020,3. Agropecuario,684319.863346
+col2,14,Región de Los Ríos,2020,4. No Vegetado,43485.364075
+col2,14,Región de Los Ríos,2020,5. Cuerpo de agua,117203.588350
+col2,14,Región de Los Ríos,2021,1. Bosque,926270.307000
+col2,14,Región de Los Ríos,2021,2. Vegetación herbácea y arbustiva,48488.510541
+col2,14,Región de Los Ríos,2021,3. Agropecuario,685080.915827
+col2,14,Región de Los Ríos,2021,4. No Vegetado,41234.890335
+col2,14,Región de Los Ríos,2021,5. Cuerpo de agua,120178.663049
+col2,14,Región de Los Ríos,2022,1. Bosque,913755.809575
+col2,14,Región de Los Ríos,2022,2. Vegetación herbácea y arbustiva,45371.794378
+col2,14,Región de Los Ríos,2022,3. Agropecuario,701259.319530
+col2,14,Región de Los Ríos,2022,4. No Vegetado,46590.493559
+col2,14,Región de Los Ríos,2022,5. Cuerpo de agua,114275.869711
+col2,14,Región de Los Ríos,2023,1. Bosque,915104.352989
+col2,14,Región de Los Ríos,2023,2. Vegetación herbácea y arbustiva,43673.947178
+col2,14,Región de Los Ríos,2023,3. Agropecuario,702519.884957
+col2,14,Región de Los Ríos,2023,4. No Vegetado,48172.990242
+col2,14,Región de Los Ríos,2023,5. Cuerpo de agua,111782.111386
+col2,14,Región de Los Ríos,2024,1. Bosque,930009.145292
+col2,14,Región de Los Ríos,2024,2. Vegetación herbácea y arbustiva,42871.146726
+col2,14,Región de Los Ríos,2024,3. Agropecuario,687932.866846
+col2,14,Región de Los Ríos,2024,4. No Vegetado,49831.033444
+col2,14,Región de Los Ríos,2024,5. Cuerpo de agua,110609.094447
+col2,10,Región de Los Lagos,1999,1. Bosque,2877194.489205
+col2,10,Región de Los Lagos,1999,2. Vegetación herbácea y arbustiva,345428.048544
+col2,10,Región de Los Lagos,1999,3. Agropecuario,922414.888995
+col2,10,Región de Los Lagos,1999,4. No Vegetado,277422.044138
+col2,10,Región de Los Lagos,1999,5. Cuerpo de agua,398900.879889
+col2,10,Región de Los Lagos,2000,1. Bosque,2922740.684489
+col2,10,Región de Los Lagos,2000,2. Vegetación herbácea y arbustiva,315102.305516
+col2,10,Región de Los Lagos,2000,3. Agropecuario,921428.854861
+col2,10,Región de Los Lagos,2000,4. No Vegetado,268040.795088
+col2,10,Región de Los Lagos,2000,5. Cuerpo de agua,394047.710820
+col2,10,Región de Los Lagos,2001,1. Bosque,2920441.025137
+col2,10,Región de Los Lagos,2001,2. Vegetación herbácea y arbustiva,310893.811566
+col2,10,Región de Los Lagos,2001,3. Agropecuario,902699.399137
+col2,10,Región de Los Lagos,2001,4. No Vegetado,214589.693517
+col2,10,Región de Los Lagos,2001,5. Cuerpo de agua,472736.421418
+col2,10,Región de Los Lagos,2002,1. Bosque,2903838.639690
+col2,10,Región de Los Lagos,2002,2. Vegetación herbácea y arbustiva,270354.366747
+col2,10,Región de Los Lagos,2002,3. Agropecuario,955596.694153
+col2,10,Región de Los Lagos,2002,4. No Vegetado,193638.522561
+col2,10,Región de Los Lagos,2002,5. Cuerpo de agua,497932.127619
+col2,10,Región de Los Lagos,2003,1. Bosque,2927944.825782
+col2,10,Región de Los Lagos,2003,2. Vegetación herbácea y arbustiva,291483.544427
+col2,10,Región de Los Lagos,2003,3. Agropecuario,928094.043629
+col2,10,Región de Los Lagos,2003,4. No Vegetado,192026.573517
+col2,10,Región de Los Lagos,2003,5. Cuerpo de agua,481811.363416
+col2,10,Región de Los Lagos,2004,1. Bosque,2882374.477591
+col2,10,Región de Los Lagos,2004,2. Vegetación herbácea y arbustiva,312666.612267
+col2,10,Región de Los Lagos,2004,3. Agropecuario,947759.277577
+col2,10,Región de Los Lagos,2004,4. No Vegetado,201504.560058
+col2,10,Región de Los Lagos,2004,5. Cuerpo de agua,477055.423279
+col2,10,Región de Los Lagos,2005,1. Bosque,2906045.981327
+col2,10,Región de Los Lagos,2005,2. Vegetación herbácea y arbustiva,309697.486201
+col2,10,Región de Los Lagos,2005,3. Agropecuario,947435.885410
+col2,10,Región de Los Lagos,2005,4. No Vegetado,205595.294366
+col2,10,Región de Los Lagos,2005,5. Cuerpo de agua,452585.703467
+col2,10,Región de Los Lagos,2006,1. Bosque,2852441.299773
+col2,10,Región de Los Lagos,2006,2. Vegetación herbácea y arbustiva,318662.071487
+col2,10,Región de Los Lagos,2006,3. Agropecuario,982092.989472
+col2,10,Región de Los Lagos,2006,4. No Vegetado,218363.100581
+col2,10,Región de Los Lagos,2006,5. Cuerpo de agua,449800.889457
+col2,10,Región de Los Lagos,2007,1. Bosque,2844144.725180
+col2,10,Región de Los Lagos,2007,2. Vegetación herbácea y arbustiva,307978.576662
+col2,10,Región de Los Lagos,2007,3. Agropecuario,979018.042013
+col2,10,Región de Los Lagos,2007,4. No Vegetado,193245.757449
+col2,10,Región de Los Lagos,2007,5. Cuerpo de agua,496973.249465
+col2,10,Región de Los Lagos,2008,1. Bosque,2834054.548447
+col2,10,Región de Los Lagos,2008,2. Vegetación herbácea y arbustiva,317607.226711
+col2,10,Región de Los Lagos,2008,3. Agropecuario,983380.136920
+col2,10,Región de Los Lagos,2008,4. No Vegetado,193352.079066
+col2,10,Región de Los Lagos,2008,5. Cuerpo de agua,492966.359630
+col2,10,Región de Los Lagos,2009,1. Bosque,2844192.767168
+col2,10,Región de Los Lagos,2009,2. Vegetación herbácea y arbustiva,308292.121150
+col2,10,Región de Los Lagos,2009,3. Agropecuario,973784.554818
+col2,10,Región de Los Lagos,2009,4. No Vegetado,210715.069219
+col2,10,Región de Los Lagos,2009,5. Cuerpo de agua,484375.838415
+col2,10,Región de Los Lagos,2010,1. Bosque,2805635.252901
+col2,10,Región de Los Lagos,2010,2. Vegetación herbácea y arbustiva,318604.386290
+col2,10,Región de Los Lagos,2010,3. Agropecuario,1003016.237199
+col2,10,Región de Los Lagos,2010,4. No Vegetado,197531.190077
+col2,10,Región de Los Lagos,2010,5. Cuerpo de agua,496573.284305
+col2,10,Región de Los Lagos,2011,1. Bosque,2821107.687387
+col2,10,Región de Los Lagos,2011,2. Vegetación herbácea y arbustiva,338687.461784
+col2,10,Región de Los Lagos,2011,3. Agropecuario,972719.879103
+col2,10,Región de Los Lagos,2011,4. No Vegetado,230921.816489
+col2,10,Región de Los Lagos,2011,5. Cuerpo de agua,457923.506009
+col2,10,Región de Los Lagos,2012,1. Bosque,2785773.518906
+col2,10,Región de Los Lagos,2012,2. Vegetación herbácea y arbustiva,356956.237922
+col2,10,Región de Los Lagos,2012,3. Agropecuario,999162.093472
+col2,10,Región de Los Lagos,2012,4. No Vegetado,236479.161654
+col2,10,Región de Los Lagos,2012,5. Cuerpo de agua,442989.338817
+col2,10,Región de Los Lagos,2013,1. Bosque,2788561.585170
+col2,10,Región de Los Lagos,2013,2. Vegetación herbácea y arbustiva,359126.048144
+col2,10,Región de Los Lagos,2013,3. Agropecuario,979234.553039
+col2,10,Región de Los Lagos,2013,4. No Vegetado,192822.397530
+col2,10,Región de Los Lagos,2013,5. Cuerpo de agua,501615.766888
+col2,10,Región de Los Lagos,2014,1. Bosque,2814832.974017
+col2,10,Región de Los Lagos,2014,2. Vegetación herbácea y arbustiva,365476.985508
+col2,10,Región de Los Lagos,2014,3. Agropecuario,947010.773163
+col2,10,Región de Los Lagos,2014,4. No Vegetado,206300.154508
+col2,10,Región de Los Lagos,2014,5. Cuerpo de agua,487739.463575
+col2,10,Región de Los Lagos,2015,1. Bosque,2836360.813079
+col2,10,Región de Los Lagos,2015,2. Vegetación herbácea y arbustiva,391633.375667
+col2,10,Región de Los Lagos,2015,3. Agropecuario,929318.686832
+col2,10,Región de Los Lagos,2015,4. No Vegetado,234335.065874
+col2,10,Región de Los Lagos,2015,5. Cuerpo de agua,429712.409320
+col2,10,Región de Los Lagos,2016,1. Bosque,2816437.927952
+col2,10,Región de Los Lagos,2016,2. Vegetación herbácea y arbustiva,390552.998167
+col2,10,Región de Los Lagos,2016,3. Agropecuario,951281.318316
+col2,10,Región de Los Lagos,2016,4. No Vegetado,230835.766880
+col2,10,Región de Los Lagos,2016,5. Cuerpo de agua,432252.339457
+col2,10,Región de Los Lagos,2017,1. Bosque,2842590.985197
+col2,10,Región de Los Lagos,2017,2. Vegetación herbácea y arbustiva,356719.149908
+col2,10,Región de Los Lagos,2017,3. Agropecuario,955584.048521
+col2,10,Región de Los Lagos,2017,4. No Vegetado,183698.230724
+col2,10,Región de Los Lagos,2017,5. Cuerpo de agua,482767.936421
+col2,10,Región de Los Lagos,2018,1. Bosque,2889239.578827
+col2,10,Región de Los Lagos,2018,2. Vegetación herbácea y arbustiva,323287.455385
+col2,10,Región de Los Lagos,2018,3. Agropecuario,923821.421457
+col2,10,Región de Los Lagos,2018,4. No Vegetado,172507.798018
+col2,10,Región de Los Lagos,2018,5. Cuerpo de agua,512504.097083
+col2,10,Región de Los Lagos,2019,1. Bosque,2869297.515524
+col2,10,Región de Los Lagos,2019,2. Vegetación herbácea y arbustiva,315157.245844
+col2,10,Región de Los Lagos,2019,3. Agropecuario,963853.797514
+col2,10,Región de Los Lagos,2019,4. No Vegetado,188850.550409
+col2,10,Región de Los Lagos,2019,5. Cuerpo de agua,484201.241480
+col2,10,Región de Los Lagos,2020,1. Bosque,2912694.659527
+col2,10,Región de Los Lagos,2020,2. Vegetación herbácea y arbustiva,292404.891992
+col2,10,Región de Los Lagos,2020,3. Agropecuario,942785.110281
+col2,10,Región de Los Lagos,2020,4. No Vegetado,162597.095734
+col2,10,Región de Los Lagos,2020,5. Cuerpo de agua,510878.593239
+col2,10,Región de Los Lagos,2021,1. Bosque,2886254.301143
+col2,10,Región de Los Lagos,2021,2. Vegetación herbácea y arbustiva,314303.545092
+col2,10,Región de Los Lagos,2021,3. Agropecuario,944312.913587
+col2,10,Región de Los Lagos,2021,4. No Vegetado,168969.262484
+col2,10,Región de Los Lagos,2021,5. Cuerpo de agua,507520.328465
+col2,10,Región de Los Lagos,2022,1. Bosque,2892027.655769
+col2,10,Región de Los Lagos,2022,2. Vegetación herbácea y arbustiva,293226.750766
+col2,10,Región de Los Lagos,2022,3. Agropecuario,967472.603748
+col2,10,Región de Los Lagos,2022,4. No Vegetado,193706.589421
+col2,10,Región de Los Lagos,2022,5. Cuerpo de agua,474926.751063
+col2,10,Región de Los Lagos,2023,1. Bosque,2893040.511388
+col2,10,Región de Los Lagos,2023,2. Vegetación herbácea y arbustiva,304359.119919
+col2,10,Región de Los Lagos,2023,3. Agropecuario,967071.382985
+col2,10,Región de Los Lagos,2023,4. No Vegetado,201571.682532
+col2,10,Región de Los Lagos,2023,5. Cuerpo de agua,455317.653949
+col2,10,Región de Los Lagos,2024,1. Bosque,2929461.226863
+col2,10,Región de Los Lagos,2024,2. Vegetación herbácea y arbustiva,307263.357317
+col2,10,Región de Los Lagos,2024,3. Agropecuario,924336.131775
+col2,10,Región de Los Lagos,2024,4. No Vegetado,218643.384825
+col2,10,Región de Los Lagos,2024,5. Cuerpo de agua,441656.249990
+col2,11,Región de Aysén del Gral.Ibañez del Campo,1999,1. Bosque,4744891.339768
+col2,11,Región de Aysén del Gral.Ibañez del Campo,1999,2. Vegetación herbácea y arbustiva,2450462.273934
+col2,11,Región de Aysén del Gral.Ibañez del Campo,1999,3. Agropecuario,158531.268414
+col2,11,Región de Aysén del Gral.Ibañez del Campo,1999,4. No Vegetado,1164321.456850
+col2,11,Región de Aysén del Gral.Ibañez del Campo,1999,5. Cuerpo de agua,2104879.799029
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2000,1. Bosque,4819254.508601
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2000,2. Vegetación herbácea y arbustiva,2422436.916612
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2000,3. Agropecuario,167670.809970
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2000,4. No Vegetado,1134969.290592
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2000,5. Cuerpo de agua,2078754.612218
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2001,1. Bosque,4740528.026670
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2001,2. Vegetación herbácea y arbustiva,2436120.565459
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2001,3. Agropecuario,175743.087747
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2001,4. No Vegetado,957239.956918
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2001,5. Cuerpo de agua,2313454.501203
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2002,1. Bosque,4825801.361329
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2002,2. Vegetación herbácea y arbustiva,2329034.227212
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2002,3. Agropecuario,209972.017740
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2002,4. No Vegetado,925612.805556
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2002,5. Cuerpo de agua,2332665.726160
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2003,1. Bosque,4876929.277470
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2003,2. Vegetación herbácea y arbustiva,2360364.023628
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2003,3. Agropecuario,166667.955413
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2003,4. No Vegetado,932902.128599
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2003,5. Cuerpo de agua,2286222.752890
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2004,1. Bosque,4762972.582541
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2004,2. Vegetación herbácea y arbustiva,2505646.125499
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2004,3. Agropecuario,134922.954011
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2004,4. No Vegetado,972814.064850
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2004,5. Cuerpo de agua,2246730.411099
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2005,1. Bosque,4859116.455677
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2005,2. Vegetación herbácea y arbustiva,2463509.917500
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2005,3. Agropecuario,120457.717944
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2005,4. No Vegetado,994676.465528
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2005,5. Cuerpo de agua,2185325.581348
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2006,1. Bosque,4825307.819018
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2006,2. Vegetación herbácea y arbustiva,2451584.133835
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2006,3. Agropecuario,146815.214554
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2006,4. No Vegetado,969902.938018
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2006,5. Cuerpo de agua,2229476.032576
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2007,1. Bosque,4737542.146177
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2007,2. Vegetación herbácea y arbustiva,2513709.397812
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2007,3. Agropecuario,144793.314164
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2007,4. No Vegetado,919165.920993
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2007,5. Cuerpo de agua,2307875.358851
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2008,1. Bosque,4773692.315032
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2008,2. Vegetación herbácea y arbustiva,2501997.903914
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2008,3. Agropecuario,141826.692925
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2008,4. No Vegetado,898522.677384
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2008,5. Cuerpo de agua,2307046.548744
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2009,1. Bosque,4778512.012598
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2009,2. Vegetación herbácea y arbustiva,2454494.736428
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2009,3. Agropecuario,159806.491011
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2009,4. No Vegetado,862155.318073
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2009,5. Cuerpo de agua,2368117.579888
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2010,1. Bosque,4790070.810450
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2010,2. Vegetación herbácea y arbustiva,2459984.085794
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2010,3. Agropecuario,181793.018530
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2010,4. No Vegetado,820697.112839
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2010,5. Cuerpo de agua,2370541.110383
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2011,1. Bosque,4847776.945784
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2011,2. Vegetación herbácea y arbustiva,2409105.913156
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2011,3. Agropecuario,178401.625731
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2011,4. No Vegetado,863243.482716
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2011,5. Cuerpo de agua,2324558.170609
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2012,1. Bosque,4809095.863149
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2012,2. Vegetación herbácea y arbustiva,2483808.759504
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2012,3. Agropecuario,159439.501176
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2012,4. No Vegetado,854971.583761
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2012,5. Cuerpo de agua,2315770.430407
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2013,1. Bosque,4799776.875637
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2013,2. Vegetación herbácea y arbustiva,2476896.139616
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2013,3. Agropecuario,172066.531582
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2013,4. No Vegetado,838637.869266
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2013,5. Cuerpo de agua,2335708.721895
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2014,1. Bosque,4844891.823060
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2014,2. Vegetación herbácea y arbustiva,2481078.830426
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2014,3. Agropecuario,157280.657895
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2014,4. No Vegetado,852845.630496
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2014,5. Cuerpo de agua,2286989.196118
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2015,1. Bosque,4851530.509083
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2015,2. Vegetación herbácea y arbustiva,2527611.086778
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2015,3. Agropecuario,138374.919573
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2015,4. No Vegetado,891084.462652
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2015,5. Cuerpo de agua,2214485.159912
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2016,1. Bosque,4908463.155464
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2016,2. Vegetación herbácea y arbustiva,2489967.854196
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2016,3. Agropecuario,137546.949925
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2016,4. No Vegetado,883413.935516
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2016,5. Cuerpo de agua,2203694.242893
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2017,1. Bosque,4933005.482247
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2017,2. Vegetación herbácea y arbustiva,2405796.054901
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2017,3. Agropecuario,173368.263800
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2017,4. No Vegetado,840084.604208
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2017,5. Cuerpo de agua,2270831.732840
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2018,1. Bosque,4927479.340813
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2018,2. Vegetación herbácea y arbustiva,2364223.722431
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2018,3. Agropecuario,167550.031335
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2018,4. No Vegetado,838949.996235
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2018,5. Cuerpo de agua,2324883.047182
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2019,1. Bosque,4979616.711880
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2019,2. Vegetación herbácea y arbustiva,2354182.398437
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2019,3. Agropecuario,148514.180049
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2019,4. No Vegetado,817107.235127
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2019,5. Cuerpo de agua,2323665.612504
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2020,1. Bosque,5035098.720466
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2020,2. Vegetación herbácea y arbustiva,2299473.841266
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2020,3. Agropecuario,145874.782547
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2020,4. No Vegetado,830666.173925
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2020,5. Cuerpo de agua,2311972.619795
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2021,1. Bosque,4983693.298178
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2021,2. Vegetación herbácea y arbustiva,2348790.009803
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2021,3. Agropecuario,181263.984784
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2021,4. No Vegetado,808983.656711
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2021,5. Cuerpo de agua,2300355.188522
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2022,1. Bosque,4970808.715124
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2022,2. Vegetación herbácea y arbustiva,2378259.716969
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2022,3. Agropecuario,167959.453646
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2022,4. No Vegetado,856389.629842
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2022,5. Cuerpo de agua,2249668.622420
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2023,1. Bosque,5026809.129343
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2023,2. Vegetación herbácea y arbustiva,2312885.476136
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2023,3. Agropecuario,158946.290056
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2023,4. No Vegetado,866216.148409
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2023,5. Cuerpo de agua,2258229.094055
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2024,1. Bosque,5044996.043915
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2024,2. Vegetación herbácea y arbustiva,2327408.204949
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2024,3. Agropecuario,125313.784635
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2024,4. No Vegetado,922859.276334
+col2,11,Región de Aysén del Gral.Ibañez del Campo,2024,5. Cuerpo de agua,2202508.828163
+col2,12,Región de Magallanes y Antártica Chilena,1999,1. Bosque,2781768.244997
+col2,12,Región de Magallanes y Antártica Chilena,1999,2. Vegetación herbácea y arbustiva,5782280.385216
+col2,12,Región de Magallanes y Antártica Chilena,1999,3. Agropecuario,20072.838523
+col2,12,Región de Magallanes y Antártica Chilena,1999,4. No Vegetado,1822283.059379
+col2,12,Región de Magallanes y Antártica Chilena,1999,5. Cuerpo de agua,2465274.204582
+col2,12,Región de Magallanes y Antártica Chilena,2000,1. Bosque,2767205.967469
+col2,12,Región de Magallanes y Antártica Chilena,2000,2. Vegetación herbácea y arbustiva,5765355.483012
+col2,12,Región de Magallanes y Antártica Chilena,2000,3. Agropecuario,14711.262926
+col2,12,Región de Magallanes y Antártica Chilena,2000,4. No Vegetado,1830884.412401
+col2,12,Región de Magallanes y Antártica Chilena,2000,5. Cuerpo de agua,2493521.606889
+col2,12,Región de Magallanes y Antártica Chilena,2001,1. Bosque,2878249.436493
+col2,12,Región de Magallanes y Antártica Chilena,2001,2. Vegetación herbácea y arbustiva,5478697.823031
+col2,12,Región de Magallanes y Antártica Chilena,2001,3. Agropecuario,13907.867159
+col2,12,Región de Magallanes y Antártica Chilena,2001,4. No Vegetado,1823204.082133
+col2,12,Región de Magallanes y Antártica Chilena,2001,5. Cuerpo de agua,2677619.523878
+col2,12,Región de Magallanes y Antártica Chilena,2002,1. Bosque,2937963.631466
+col2,12,Región de Magallanes y Antártica Chilena,2002,2. Vegetación herbácea y arbustiva,5357316.625862
+col2,12,Región de Magallanes y Antártica Chilena,2002,3. Agropecuario,12400.258060
+col2,12,Región de Magallanes y Antártica Chilena,2002,4. No Vegetado,1840444.276841
+col2,12,Región de Magallanes y Antártica Chilena,2002,5. Cuerpo de agua,2723553.940468
+col2,12,Región de Magallanes y Antártica Chilena,2003,1. Bosque,2977643.179520
+col2,12,Región de Magallanes y Antártica Chilena,2003,2. Vegetación herbácea y arbustiva,5408089.165547
+col2,12,Región de Magallanes y Antártica Chilena,2003,3. Agropecuario,8730.431595
+col2,12,Región de Magallanes y Antártica Chilena,2003,4. No Vegetado,1835501.770975
+col2,12,Región de Magallanes y Antártica Chilena,2003,5. Cuerpo de agua,2641714.185059
+col2,12,Región de Magallanes y Antártica Chilena,2004,1. Bosque,2975992.246189
+col2,12,Región de Magallanes y Antártica Chilena,2004,2. Vegetación herbácea y arbustiva,5668367.185043
+col2,12,Región de Magallanes y Antártica Chilena,2004,3. Agropecuario,13362.817830
+col2,12,Región de Magallanes y Antártica Chilena,2004,4. No Vegetado,1647728.189614
+col2,12,Región de Magallanes y Antártica Chilena,2004,5. Cuerpo de agua,2566228.294021
+col2,12,Región de Magallanes y Antártica Chilena,2005,1. Bosque,2992165.957010
+col2,12,Región de Magallanes y Antártica Chilena,2005,2. Vegetación herbácea y arbustiva,5764444.315788
+col2,12,Región de Magallanes y Antártica Chilena,2005,3. Agropecuario,6922.246472
+col2,12,Región de Magallanes y Antártica Chilena,2005,4. No Vegetado,1580381.055160
+col2,12,Región de Magallanes y Antártica Chilena,2005,5. Cuerpo de agua,2527765.158266
+col2,12,Región de Magallanes y Antártica Chilena,2006,1. Bosque,3027586.501191
+col2,12,Región de Magallanes y Antártica Chilena,2006,2. Vegetación herbácea y arbustiva,5706301.257724
+col2,12,Región de Magallanes y Antártica Chilena,2006,3. Agropecuario,7480.354529
+col2,12,Región de Magallanes y Antártica Chilena,2006,4. No Vegetado,1591614.453169
+col2,12,Región de Magallanes y Antártica Chilena,2006,5. Cuerpo de agua,2538696.166085
+col2,12,Región de Magallanes y Antártica Chilena,2007,1. Bosque,2960215.342174
+col2,12,Región de Magallanes y Antártica Chilena,2007,2. Vegetación herbácea y arbustiva,5762546.406641
+col2,12,Región de Magallanes y Antártica Chilena,2007,3. Agropecuario,14266.933954
+col2,12,Región de Magallanes y Antártica Chilena,2007,4. No Vegetado,1512481.736988
+col2,12,Región de Magallanes y Antártica Chilena,2007,5. Cuerpo de agua,2622168.312942
+col2,12,Región de Magallanes y Antártica Chilena,2008,1. Bosque,2951090.390396
+col2,12,Región de Magallanes y Antártica Chilena,2008,2. Vegetación herbácea y arbustiva,5637113.002917
+col2,12,Región de Magallanes y Antártica Chilena,2008,3. Agropecuario,8716.568143
+col2,12,Región de Magallanes y Antártica Chilena,2008,4. No Vegetado,1684248.590746
+col2,12,Región de Magallanes y Antártica Chilena,2008,5. Cuerpo de agua,2590510.180493
+col2,12,Región de Magallanes y Antártica Chilena,2009,1. Bosque,3030086.635817
+col2,12,Región de Magallanes y Antártica Chilena,2009,2. Vegetación herbácea y arbustiva,5516283.589756
+col2,12,Región de Magallanes y Antártica Chilena,2009,3. Agropecuario,6598.796444
+col2,12,Región de Magallanes y Antártica Chilena,2009,4. No Vegetado,1721363.716481
+col2,12,Región de Magallanes y Antártica Chilena,2009,5. Cuerpo de agua,2597345.994201
+col2,12,Región de Magallanes y Antártica Chilena,2010,1. Bosque,3006306.087015
+col2,12,Región de Magallanes y Antártica Chilena,2010,2. Vegetación herbácea y arbustiva,5603310.344597
+col2,12,Región de Magallanes y Antártica Chilena,2010,3. Agropecuario,6665.760817
+col2,12,Región de Magallanes y Antártica Chilena,2010,4. No Vegetado,1645713.709566
+col2,12,Región de Magallanes y Antártica Chilena,2010,5. Cuerpo de agua,2609682.830700
+col2,12,Región de Magallanes y Antártica Chilena,2011,1. Bosque,2930912.902140
+col2,12,Región de Magallanes y Antártica Chilena,2011,2. Vegetación herbácea y arbustiva,5627773.567311
+col2,12,Región de Magallanes y Antártica Chilena,2011,3. Agropecuario,9255.981953
+col2,12,Región de Magallanes y Antártica Chilena,2011,4. No Vegetado,1701708.719536
+col2,12,Región de Magallanes y Antártica Chilena,2011,5. Cuerpo de agua,2602027.561756
+col2,12,Región de Magallanes y Antártica Chilena,2012,1. Bosque,2893161.891754
+col2,12,Región de Magallanes y Antártica Chilena,2012,2. Vegetación herbácea y arbustiva,5858022.686912
+col2,12,Región de Magallanes y Antártica Chilena,2012,3. Agropecuario,7819.361608
+col2,12,Región de Magallanes y Antártica Chilena,2012,4. No Vegetado,1480505.080408
+col2,12,Región de Magallanes y Antártica Chilena,2012,5. Cuerpo de agua,2632169.712015
+col2,12,Región de Magallanes y Antártica Chilena,2013,1. Bosque,2793077.419860
+col2,12,Región de Magallanes y Antártica Chilena,2013,2. Vegetación herbácea y arbustiva,6032353.736312
+col2,12,Región de Magallanes y Antártica Chilena,2013,3. Agropecuario,8196.659300
+col2,12,Región de Magallanes y Antártica Chilena,2013,4. No Vegetado,1401261.395130
+col2,12,Región de Magallanes y Antártica Chilena,2013,5. Cuerpo de agua,2636789.522096
+col2,12,Región de Magallanes y Antártica Chilena,2014,1. Bosque,2813018.152197
+col2,12,Región de Magallanes y Antártica Chilena,2014,2. Vegetación herbácea y arbustiva,6088950.202524
+col2,12,Región de Magallanes y Antártica Chilena,2014,3. Agropecuario,13258.520812
+col2,12,Región de Magallanes y Antártica Chilena,2014,4. No Vegetado,1348863.843487
+col2,12,Región de Magallanes y Antártica Chilena,2014,5. Cuerpo de agua,2607588.013679
+col2,12,Región de Magallanes y Antártica Chilena,2015,1. Bosque,2835735.235606
+col2,12,Región de Magallanes y Antártica Chilena,2015,2. Vegetación herbácea y arbustiva,6165387.694906
+col2,12,Región de Magallanes y Antártica Chilena,2015,3. Agropecuario,9828.490276
+col2,12,Región de Magallanes y Antártica Chilena,2015,4. No Vegetado,1320549.986938
+col2,12,Región de Magallanes y Antártica Chilena,2015,5. Cuerpo de agua,2540177.324974
+col2,12,Región de Magallanes y Antártica Chilena,2016,1. Bosque,2853451.937041
+col2,12,Región de Magallanes y Antártica Chilena,2016,2. Vegetación herbácea y arbustiva,6119460.784969
+col2,12,Región de Magallanes y Antártica Chilena,2016,3. Agropecuario,11033.462821
+col2,12,Región de Magallanes y Antártica Chilena,2016,4. No Vegetado,1391958.192962
+col2,12,Región de Magallanes y Antártica Chilena,2016,5. Cuerpo de agua,2495774.354902
+col2,12,Región de Magallanes y Antártica Chilena,2017,1. Bosque,2878911.303756
+col2,12,Región de Magallanes y Antártica Chilena,2017,2. Vegetación herbácea y arbustiva,6123256.512006
+col2,12,Región de Magallanes y Antártica Chilena,2017,3. Agropecuario,7300.854286
+col2,12,Región de Magallanes y Antártica Chilena,2017,4. No Vegetado,1424567.433336
+col2,12,Región de Magallanes y Antártica Chilena,2017,5. Cuerpo de agua,2437642.629310
+col2,12,Región de Magallanes y Antártica Chilena,2018,1. Bosque,2995770.958812
+col2,12,Región de Magallanes y Antártica Chilena,2018,2. Vegetación herbácea y arbustiva,5842680.376145
+col2,12,Región de Magallanes y Antártica Chilena,2018,3. Agropecuario,6543.162631
+col2,12,Región de Magallanes y Antártica Chilena,2018,4. No Vegetado,1567247.047921
+col2,12,Región de Magallanes y Antártica Chilena,2018,5. Cuerpo de agua,2459437.187187
+col2,12,Región de Magallanes y Antártica Chilena,2019,1. Bosque,3106685.971383
+col2,12,Región de Magallanes y Antártica Chilena,2019,2. Vegetación herbácea y arbustiva,5785117.688042
+col2,12,Región de Magallanes y Antártica Chilena,2019,3. Agropecuario,8188.906449
+col2,12,Región de Magallanes y Antártica Chilena,2019,4. No Vegetado,1519687.318294
+col2,12,Región de Magallanes y Antártica Chilena,2019,5. Cuerpo de agua,2451998.848527
+col2,12,Región de Magallanes y Antártica Chilena,2020,1. Bosque,3124492.090391
+col2,12,Región de Magallanes y Antártica Chilena,2020,2. Vegetación herbácea y arbustiva,5538061.130654
+col2,12,Región de Magallanes y Antártica Chilena,2020,3. Agropecuario,10238.865842
+col2,12,Región de Magallanes y Antártica Chilena,2020,4. No Vegetado,1821819.283629
+col2,12,Región de Magallanes y Antártica Chilena,2020,5. Cuerpo de agua,2377067.362181
+col2,12,Región de Magallanes y Antártica Chilena,2021,1. Bosque,3173547.601953
+col2,12,Región de Magallanes y Antártica Chilena,2021,2. Vegetación herbácea y arbustiva,5635381.096385
+col2,12,Región de Magallanes y Antártica Chilena,2021,3. Agropecuario,14353.010728
+col2,12,Región de Magallanes y Antártica Chilena,2021,4. No Vegetado,1821232.114893
+col2,12,Región de Magallanes y Antártica Chilena,2021,5. Cuerpo de agua,2227164.908738
+col2,12,Región de Magallanes y Antártica Chilena,2022,1. Bosque,3209004.729904
+col2,12,Región de Magallanes y Antártica Chilena,2022,2. Vegetación herbácea y arbustiva,5680926.574062
+col2,12,Región de Magallanes y Antártica Chilena,2022,3. Agropecuario,10251.393066
+col2,12,Región de Magallanes y Antártica Chilena,2022,4. No Vegetado,1682871.913041
+col2,12,Región de Magallanes y Antártica Chilena,2022,5. Cuerpo de agua,2288624.122624
+col2,12,Región de Magallanes y Antártica Chilena,2023,1. Bosque,3247044.842440
+col2,12,Región de Magallanes y Antártica Chilena,2023,2. Vegetación herbácea y arbustiva,5465041.259720
+col2,12,Región de Magallanes y Antártica Chilena,2023,3. Agropecuario,10927.942079
+col2,12,Región de Magallanes y Antártica Chilena,2023,4. No Vegetado,1878504.967361
+col2,12,Región de Magallanes y Antártica Chilena,2023,5. Cuerpo de agua,2270159.721098
+col2,12,Región de Magallanes y Antártica Chilena,2024,1. Bosque,3237272.039098
+col2,12,Región de Magallanes y Antártica Chilena,2024,2. Vegetación herbácea y arbustiva,5273150.311816
+col2,12,Región de Magallanes y Antártica Chilena,2024,3. Agropecuario,11535.964290
+col2,12,Región de Magallanes y Antártica Chilena,2024,4. No Vegetado,2094987.627012
+col2,12,Región de Magallanes y Antártica Chilena,2024,5. Cuerpo de agua,2254732.790480
+col2,0,Zona sin demarcar,1999,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2000,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2001,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2002,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2003,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2004,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2005,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2006,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2007,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2008,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2009,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2010,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2011,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2012,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2013,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2014,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2015,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2016,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2017,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2018,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2019,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2020,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2021,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2022,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2023,5. Cuerpo de agua,1.744829
+col2,0,Zona sin demarcar,2024,5. Cuerpo de agua,1.744829
+col2,-1,Fuera de las regiones administrativas,1999,1. Bosque,121941.170770
+col2,-1,Fuera de las regiones administrativas,1999,2. Vegetación herbácea y arbustiva,92433.452983
+col2,-1,Fuera de las regiones administrativas,1999,3. Agropecuario,1847.749830
+col2,-1,Fuera de las regiones administrativas,1999,4. No Vegetado,60492.481602
+col2,-1,Fuera de las regiones administrativas,1999,5. Cuerpo de agua,165434.388860
+col2,-1,Fuera de las regiones administrativas,2000,1. Bosque,125693.743620
+col2,-1,Fuera de las regiones administrativas,2000,2. Vegetación herbácea y arbustiva,88652.047635
+col2,-1,Fuera de las regiones administrativas,2000,3. Agropecuario,1875.067632
+col2,-1,Fuera de las regiones administrativas,2000,4. No Vegetado,63906.911925
+col2,-1,Fuera de las regiones administrativas,2000,5. Cuerpo de agua,162021.473231
+col2,-1,Fuera de las regiones administrativas,2001,1. Bosque,132571.769424
+col2,-1,Fuera de las regiones administrativas,2001,2. Vegetación herbácea y arbustiva,80876.103064
+col2,-1,Fuera de las regiones administrativas,2001,3. Agropecuario,1733.847165
+col2,-1,Fuera de las regiones administrativas,2001,4. No Vegetado,66247.231234
+col2,-1,Fuera de las regiones administrativas,2001,5. Cuerpo de agua,160720.293161
+col2,-1,Fuera de las regiones administrativas,2002,1. Bosque,136297.454560
+col2,-1,Fuera de las regiones administrativas,2002,2. Vegetación herbácea y arbustiva,76165.717176
+col2,-1,Fuera de las regiones administrativas,2002,3. Agropecuario,2200.932612
+col2,-1,Fuera de las regiones administrativas,2002,4. No Vegetado,64273.359130
+col2,-1,Fuera de las regiones administrativas,2002,5. Cuerpo de agua,163211.780566
+col2,-1,Fuera de las regiones administrativas,2003,1. Bosque,139252.670090
+col2,-1,Fuera de las regiones administrativas,2003,2. Vegetación herbácea y arbustiva,76167.995736
+col2,-1,Fuera de las regiones administrativas,2003,3. Agropecuario,1868.274541
+col2,-1,Fuera de las regiones administrativas,2003,4. No Vegetado,63153.943856
+col2,-1,Fuera de las regiones administrativas,2003,5. Cuerpo de agua,161706.359823
+col2,-1,Fuera de las regiones administrativas,2004,1. Bosque,135427.639052
+col2,-1,Fuera de las regiones administrativas,2004,2. Vegetación herbácea y arbustiva,84995.496447
+col2,-1,Fuera de las regiones administrativas,2004,3. Agropecuario,1950.342852
+col2,-1,Fuera de las regiones administrativas,2004,4. No Vegetado,56530.794556
+col2,-1,Fuera de las regiones administrativas,2004,5. Cuerpo de agua,163244.971140
+col2,-1,Fuera de las regiones administrativas,2005,1. Bosque,136756.350128
+col2,-1,Fuera de las regiones administrativas,2005,2. Vegetación herbácea y arbustiva,86068.202632
+col2,-1,Fuera de las regiones administrativas,2005,3. Agropecuario,1805.147386
+col2,-1,Fuera de las regiones administrativas,2005,4. No Vegetado,53423.087823
+col2,-1,Fuera de las regiones administrativas,2005,5. Cuerpo de agua,164096.456077
+col2,-1,Fuera de las regiones administrativas,2006,1. Bosque,137234.352468
+col2,-1,Fuera de las regiones administrativas,2006,2. Vegetación herbácea y arbustiva,82290.302052
+col2,-1,Fuera de las regiones administrativas,2006,3. Agropecuario,1980.277757
+col2,-1,Fuera de las regiones administrativas,2006,4. No Vegetado,52567.658189
+col2,-1,Fuera de las regiones administrativas,2006,5. Cuerpo de agua,168076.653577
+col2,-1,Fuera de las regiones administrativas,2007,1. Bosque,134941.322199
+col2,-1,Fuera de las regiones administrativas,2007,2. Vegetación herbácea y arbustiva,84942.922633
+col2,-1,Fuera de las regiones administrativas,2007,3. Agropecuario,2008.718332
+col2,-1,Fuera de las regiones administrativas,2007,4. No Vegetado,52107.701703
+col2,-1,Fuera de las regiones administrativas,2007,5. Cuerpo de agua,168148.579177
+col2,-1,Fuera de las regiones administrativas,2008,1. Bosque,130965.858301
+col2,-1,Fuera de las regiones administrativas,2008,2. Vegetación herbácea y arbustiva,78769.325390
+col2,-1,Fuera de las regiones administrativas,2008,3. Agropecuario,1940.638400
+col2,-1,Fuera de las regiones administrativas,2008,4. No Vegetado,62159.970513
+col2,-1,Fuera de las regiones administrativas,2008,5. Cuerpo de agua,168313.451440
+col2,-1,Fuera de las regiones administrativas,2009,1. Bosque,138479.458234
+col2,-1,Fuera de las regiones administrativas,2009,2. Vegetación herbácea y arbustiva,73917.466506
+col2,-1,Fuera de las regiones administrativas,2009,3. Agropecuario,1986.754440
+col2,-1,Fuera de las regiones administrativas,2009,4. No Vegetado,63243.935908
+col2,-1,Fuera de las regiones administrativas,2009,5. Cuerpo de agua,164521.628960
+col2,-1,Fuera de las regiones administrativas,2010,1. Bosque,135467.916133
+col2,-1,Fuera de las regiones administrativas,2010,2. Vegetación herbácea y arbustiva,76272.446683
+col2,-1,Fuera de las regiones administrativas,2010,3. Agropecuario,2007.572444
+col2,-1,Fuera de las regiones administrativas,2010,4. No Vegetado,61715.199913
+col2,-1,Fuera de las regiones administrativas,2010,5. Cuerpo de agua,166686.108874
+col2,-1,Fuera de las regiones administrativas,2011,1. Bosque,133592.901626
+col2,-1,Fuera de las regiones administrativas,2011,2. Vegetación herbácea y arbustiva,74213.973158
+col2,-1,Fuera de las regiones administrativas,2011,3. Agropecuario,2117.350798
+col2,-1,Fuera de las regiones administrativas,2011,4. No Vegetado,63802.056985
+col2,-1,Fuera de las regiones administrativas,2011,5. Cuerpo de agua,168422.961477
+col2,-1,Fuera de las regiones administrativas,2012,1. Bosque,129069.128242
+col2,-1,Fuera de las regiones administrativas,2012,2. Vegetación herbácea y arbustiva,83496.464897
+col2,-1,Fuera de las regiones administrativas,2012,3. Agropecuario,2199.329893
+col2,-1,Fuera de las regiones administrativas,2012,4. No Vegetado,55970.253191
+col2,-1,Fuera de las regiones administrativas,2012,5. Cuerpo de agua,171414.067825
+col2,-1,Fuera de las regiones administrativas,2013,1. Bosque,124439.639409
+col2,-1,Fuera de las regiones administrativas,2013,2. Vegetación herbácea y arbustiva,91819.044607
+col2,-1,Fuera de las regiones administrativas,2013,3. Agropecuario,2182.542875
+col2,-1,Fuera de las regiones administrativas,2013,4. No Vegetado,53488.633353
+col2,-1,Fuera de las regiones administrativas,2013,5. Cuerpo de agua,170219.383799
+col2,-1,Fuera de las regiones administrativas,2014,1. Bosque,124898.879088
+col2,-1,Fuera de las regiones administrativas,2014,2. Vegetación herbácea y arbustiva,90479.578521
+col2,-1,Fuera de las regiones administrativas,2014,3. Agropecuario,1958.917861
+col2,-1,Fuera de las regiones administrativas,2014,4. No Vegetado,52121.959403
+col2,-1,Fuera de las regiones administrativas,2014,5. Cuerpo de agua,172689.909177
+col2,-1,Fuera de las regiones administrativas,2015,1. Bosque,123146.800395
+col2,-1,Fuera de las regiones administrativas,2015,2. Vegetación herbácea y arbustiva,91375.509421
+col2,-1,Fuera de las regiones administrativas,2015,3. Agropecuario,1772.834560
+col2,-1,Fuera de las regiones administrativas,2015,4. No Vegetado,49768.856898
+col2,-1,Fuera de las regiones administrativas,2015,5. Cuerpo de agua,176085.242776
+col2,-1,Fuera de las regiones administrativas,2016,1. Bosque,123414.021930
+col2,-1,Fuera de las regiones administrativas,2016,2. Vegetación herbácea y arbustiva,86870.091493
+col2,-1,Fuera de las regiones administrativas,2016,3. Agropecuario,1884.645625
+col2,-1,Fuera de las regiones administrativas,2016,4. No Vegetado,51651.942319
+col2,-1,Fuera de las regiones administrativas,2016,5. Cuerpo de agua,178328.542678
+col2,-1,Fuera de las regiones administrativas,2017,1. Bosque,124628.449288
+col2,-1,Fuera de las regiones administrativas,2017,2. Vegetación herbácea y arbustiva,88640.069246
+col2,-1,Fuera de las regiones administrativas,2017,3. Agropecuario,2046.385463
+col2,-1,Fuera de las regiones administrativas,2017,4. No Vegetado,50230.617215
+col2,-1,Fuera de las regiones administrativas,2017,5. Cuerpo de agua,176603.882459
+col2,-1,Fuera de las regiones administrativas,2018,1. Bosque,128939.565453
+col2,-1,Fuera de las regiones administrativas,2018,2. Vegetación herbácea y arbustiva,81467.586669
+col2,-1,Fuera de las regiones administrativas,2018,3. Agropecuario,2168.272380
+col2,-1,Fuera de las regiones administrativas,2018,4. No Vegetado,55964.908005
+col2,-1,Fuera de las regiones administrativas,2018,5. Cuerpo de agua,173609.071188
+col2,-1,Fuera de las regiones administrativas,2019,1. Bosque,133462.804551
+col2,-1,Fuera de las regiones administrativas,2019,2. Vegetación herbácea y arbustiva,81413.564497
+col2,-1,Fuera de las regiones administrativas,2019,3. Agropecuario,2142.161245
+col2,-1,Fuera de las regiones administrativas,2019,4. No Vegetado,55033.895710
+col2,-1,Fuera de las regiones administrativas,2019,5. Cuerpo de agua,170096.897842
+col2,-1,Fuera de las regiones administrativas,2020,1. Bosque,131576.252662
+col2,-1,Fuera de las regiones administrativas,2020,2. Vegetación herbácea y arbustiva,75012.593075
+col2,-1,Fuera de las regiones administrativas,2020,3. Agropecuario,2261.238800
+col2,-1,Fuera de las regiones administrativas,2020,4. No Vegetado,62653.436469
+col2,-1,Fuera de las regiones administrativas,2020,5. Cuerpo de agua,170645.961523
+col2,-1,Fuera de las regiones administrativas,2021,1. Bosque,131389.299201
+col2,-1,Fuera de las regiones administrativas,2021,2. Vegetación herbácea y arbustiva,74675.665223
+col2,-1,Fuera de las regiones administrativas,2021,3. Agropecuario,2186.870927
+col2,-1,Fuera de las regiones administrativas,2021,4. No Vegetado,60727.997302
+col2,-1,Fuera de las regiones administrativas,2021,5. Cuerpo de agua,173169.571047
+col2,-1,Fuera de las regiones administrativas,2022,1. Bosque,134526.033154
+col2,-1,Fuera de las regiones administrativas,2022,2. Vegetación herbácea y arbustiva,76920.399662
+col2,-1,Fuera de las regiones administrativas,2022,3. Agropecuario,2238.097055
+col2,-1,Fuera de las regiones administrativas,2022,4. No Vegetado,56126.115004
+col2,-1,Fuera de las regiones administrativas,2022,5. Cuerpo de agua,172338.678987
+col2,-1,Fuera de las regiones administrativas,2023,1. Bosque,143882.046691
+col2,-1,Fuera de las regiones administrativas,2023,2. Vegetación herbácea y arbustiva,66750.737877
+col2,-1,Fuera de las regiones administrativas,2023,3. Agropecuario,2056.866452
+col2,-1,Fuera de las regiones administrativas,2023,4. No Vegetado,60310.934235
+col2,-1,Fuera de las regiones administrativas,2023,5. Cuerpo de agua,169148.738619
+col2,-1,Fuera de las regiones administrativas,2024,1. Bosque,145591.863199
+col2,-1,Fuera de las regiones administrativas,2024,2. Vegetación herbácea y arbustiva,61454.578118
+col2,-1,Fuera de las regiones administrativas,2024,3. Agropecuario,1905.808215
+col2,-1,Fuera de las regiones administrativas,2024,4. No Vegetado,67205.981619
+col2,-1,Fuera de las regiones administrativas,2024,5. Cuerpo de agua,165991.092720
 hmm,15,Región de Arica y Parinacota,1996,1. Bosque,58.040511
 hmm,15,Región de Arica y Parinacota,1996,2. Vegetación herbácea y arbustiva,924924.145910
 hmm,15,Región de Arica y Parinacota,1996,3. Agropecuario,1594.255764

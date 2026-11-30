@@ -57,11 +57,26 @@ def slug(texto: str) -> str:
 
 
 def _valores(tabla: pd.DataFrame, unidad: str, anios: list[int]) -> dict[tuple[str, str, int], list[float]]:
+    """Series por método, unidad y clase. Los años que el método no tiene quedan en NaN."""
     tabla = tabla[tabla["anio"].isin(anios) & (tabla["pixel_id"] != 0)]
     ancho = tabla.pivot_table(
-        index=["metodo", unidad, "pixel_id"], columns="anio", values="hectareas", aggfunc="sum", fill_value=0.0
-    ).reindex(columns=anios, fill_value=0.0)
+        index=["metodo", unidad, "pixel_id"], columns="anio", values="hectareas", aggfunc="sum"
+    ).reindex(columns=anios)
+    for metodo, anios_metodo in tabla.groupby("metodo")["anio"].unique().items():
+        filas = ancho.index.get_level_values("metodo") == metodo
+        columnas = [a for a in anios if a in set(anios_metodo)]
+        ancho.loc[filas, columnas] = ancho.loc[filas, columnas].fillna(0.0)
     return {(m, str(u), int(p)): fila.tolist() for (m, u, p), fila in ancho.iterrows()}
+
+
+def periodos(tabla: pd.DataFrame, anios: list[int]) -> dict[str, tuple[int, int]]:
+    """Primer y último año de los métodos que no cubren todo el período de los gráficos."""
+    disponibles = tabla[tabla["anio"].isin(anios)].groupby("metodo")["anio"].agg(["min", "max", "nunique"])
+    return {
+        metodo: (int(fila["min"]), int(fila["max"]))
+        for metodo, fila in disponibles.iterrows()
+        if fila["nunique"] < len(anios)
+    }
 
 
 def _nivel2(ids: list[int], clases: dict[int, leyenda.Clase]) -> list[Grupo]:
@@ -162,4 +177,5 @@ def cargar(config: Config):
         "niveles": {p: clases[p].nivel if p in clases else None for p in nombres},
         "vistas": {"eco": vista_eco, "region": vista_region, "nacional": vista_nacional},
         "faltantes": faltantes,
+        "periodos": periodos(nacional, anios),
     }

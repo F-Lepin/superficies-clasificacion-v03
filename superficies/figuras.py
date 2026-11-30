@@ -90,9 +90,10 @@ def ejecutar(config: Config) -> None:
     if raiz.exists():
         shutil.rmtree(raiz)
     total = 0
+    con_figuras = {nombre for nombre, metodo in config.metodos.items() if metodo.figuras}
     eco = datos["vistas"]["eco"]
     for unidad in eco.unidades:
-        for metodo in unidad.metodos:
+        for metodo in con_figuras.intersection(unidad.metodos):
             total += figuras_unidad(
                 raiz / "ecoregion" / metodo / unidad.clave,
                 f"{unidad.etiqueta} · {metodo}",
@@ -100,14 +101,14 @@ def ejecutar(config: Config) -> None:
             )
     region = datos["vistas"]["region"]
     for indice, unidad in enumerate(region.unidades, start=1):
-        for metodo in unidad.metodos:
+        for metodo in con_figuras.intersection(unidad.metodos):
             total += figuras_unidad(
                 raiz / "region" / metodo / nombre_carpeta_region(indice, unidad.clave, unidad.etiqueta),
                 f"{unidad.etiqueta} · {metodo}",
                 datos, region, metodo, unidad.clave,
             )
     nacional = datos["vistas"]["nacional"]
-    for metodo in nacional.unidades[0].metodos:
+    for metodo in con_figuras.intersection(nacional.unidades[0].metodos):
         total += figuras_unidad(
             raiz / "nacional" / metodo,
             f"Chile, suma de ecorregiones · {metodo}",

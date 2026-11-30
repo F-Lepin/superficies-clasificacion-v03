@@ -1,4 +1,1955 @@
 metodo,ecoregion,anio,grupo_nivel1,hectareas
+col2,e01,1999,1. Bosque,2343.260725
+col2,e01,1999,2. Vegetación herbácea y arbustiva,2056018.646487
+col2,e01,1999,3. Agropecuario,4059.959752
+col2,e01,1999,4. No Vegetado,6238982.693876
+col2,e01,1999,5. Cuerpo de agua,74705.523599
+col2,e01,2000,1. Bosque,2145.048003
+col2,e01,2000,2. Vegetación herbácea y arbustiva,2123900.828891
+col2,e01,2000,3. Agropecuario,4061.698561
+col2,e01,2000,4. No Vegetado,6170206.602137
+col2,e01,2000,5. Cuerpo de agua,75795.906849
+col2,e01,2001,1. Bosque,2244.596536
+col2,e01,2001,2. Vegetación herbácea y arbustiva,2145552.904084
+col2,e01,2001,3. Agropecuario,4032.510085
+col2,e01,2001,4. No Vegetado,6150335.509982
+col2,e01,2001,5. Cuerpo de agua,73944.563753
+col2,e01,2002,1. Bosque,2249.676624
+col2,e01,2002,2. Vegetación herbácea y arbustiva,2152124.795870
+col2,e01,2002,3. Agropecuario,3993.631578
+col2,e01,2002,4. No Vegetado,6142521.308571
+col2,e01,2002,5. Cuerpo de agua,75220.671796
+col2,e01,2003,1. Bosque,2057.461484
+col2,e01,2003,2. Vegetación herbácea y arbustiva,2143645.850937
+col2,e01,2003,3. Agropecuario,3772.089015
+col2,e01,2003,4. No Vegetado,6153782.172527
+col2,e01,2003,5. Cuerpo de agua,72852.510479
+col2,e01,2004,1. Bosque,2118.499935
+col2,e01,2004,2. Vegetación herbácea y arbustiva,2137812.120475
+col2,e01,2004,3. Agropecuario,3800.310924
+col2,e01,2004,4. No Vegetado,6159206.160328
+col2,e01,2004,5. Cuerpo de agua,73172.992781
+col2,e01,2005,1. Bosque,2043.913738
+col2,e01,2005,2. Vegetación herbácea y arbustiva,2136427.768643
+col2,e01,2005,3. Agropecuario,3801.199360
+col2,e01,2005,4. No Vegetado,6155493.370451
+col2,e01,2005,5. Cuerpo de agua,78343.832250
+col2,e01,2006,1. Bosque,2270.819147
+col2,e01,2006,2. Vegetación herbácea y arbustiva,2132384.005732
+col2,e01,2006,3. Agropecuario,3803.674674
+col2,e01,2006,4. No Vegetado,6159047.080338
+col2,e01,2006,5. Cuerpo de agua,78604.504550
+col2,e01,2007,1. Bosque,2486.442847
+col2,e01,2007,2. Vegetación herbácea y arbustiva,2106635.129218
+col2,e01,2007,3. Agropecuario,3635.622127
+col2,e01,2007,4. No Vegetado,6186169.764511
+col2,e01,2007,5. Cuerpo de agua,77183.125741
+col2,e01,2008,1. Bosque,2587.562879
+col2,e01,2008,2. Vegetación herbácea y arbustiva,2098618.666782
+col2,e01,2008,3. Agropecuario,3532.832161
+col2,e01,2008,4. No Vegetado,6199396.139519
+col2,e01,2008,5. Cuerpo de agua,71974.883098
+col2,e01,2009,1. Bosque,2520.995450
+col2,e01,2009,2. Vegetación herbácea y arbustiva,2093215.013818
+col2,e01,2009,3. Agropecuario,3496.585398
+col2,e01,2009,4. No Vegetado,6206426.611715
+col2,e01,2009,5. Cuerpo de agua,70450.878060
+col2,e01,2010,1. Bosque,2548.514958
+col2,e01,2010,2. Vegetación herbácea y arbustiva,2108335.633797
+col2,e01,2010,3. Agropecuario,3483.549113
+col2,e01,2010,4. No Vegetado,6188899.691864
+col2,e01,2010,5. Cuerpo de agua,72842.694707
+col2,e01,2011,1. Bosque,2465.699898
+col2,e01,2011,2. Vegetación herbácea y arbustiva,2183059.107054
+col2,e01,2011,3. Agropecuario,3543.714386
+col2,e01,2011,4. No Vegetado,6105962.238076
+col2,e01,2011,5. Cuerpo de agua,81079.325028
+col2,e01,2012,1. Bosque,2075.634202
+col2,e01,2012,2. Vegetación herbácea y arbustiva,2263523.204892
+col2,e01,2012,3. Agropecuario,3534.456141
+col2,e01,2012,4. No Vegetado,6022354.412732
+col2,e01,2012,5. Cuerpo de agua,84622.376476
+col2,e01,2013,1. Bosque,2199.112982
+col2,e01,2013,2. Vegetación herbácea y arbustiva,2294834.760000
+col2,e01,2013,3. Agropecuario,3456.343003
+col2,e01,2013,4. No Vegetado,5974025.328146
+col2,e01,2013,5. Cuerpo de agua,101594.540315
+col2,e01,2014,1. Bosque,2244.570840
+col2,e01,2014,2. Vegetación herbácea y arbustiva,2321652.570127
+col2,e01,2014,3. Agropecuario,3367.555334
+col2,e01,2014,4. No Vegetado,5947076.106900
+col2,e01,2014,5. Cuerpo de agua,101769.281236
+col2,e01,2015,1. Bosque,2225.324298
+col2,e01,2015,2. Vegetación herbácea y arbustiva,2378396.793314
+col2,e01,2015,3. Agropecuario,3284.069192
+col2,e01,2015,4. No Vegetado,5885173.216125
+col2,e01,2015,5. Cuerpo de agua,107030.681508
+col2,e01,2016,1. Bosque,2118.981701
+col2,e01,2016,2. Vegetación herbácea y arbustiva,2387431.431763
+col2,e01,2016,3. Agropecuario,3229.570687
+col2,e01,2016,4. No Vegetado,5891018.170944
+col2,e01,2016,5. Cuerpo de agua,92311.929348
+col2,e01,2017,1. Bosque,1907.551264
+col2,e01,2017,2. Vegetación herbácea y arbustiva,2379935.950042
+col2,e01,2017,3. Agropecuario,3183.242421
+col2,e01,2017,4. No Vegetado,5899598.425003
+col2,e01,2017,5. Cuerpo de agua,91484.915712
+col2,e01,2018,1. Bosque,1739.099377
+col2,e01,2018,2. Vegetación herbácea y arbustiva,2378112.667632
+col2,e01,2018,3. Agropecuario,3153.280510
+col2,e01,2018,4. No Vegetado,5905129.995145
+col2,e01,2018,5. Cuerpo de agua,87975.041776
+col2,e01,2019,1. Bosque,1608.314374
+col2,e01,2019,2. Vegetación herbácea y arbustiva,2363357.942564
+col2,e01,2019,3. Agropecuario,3208.801916
+col2,e01,2019,4. No Vegetado,5918921.742230
+col2,e01,2019,5. Cuerpo de agua,89013.283355
+col2,e01,2020,1. Bosque,1354.270224
+col2,e01,2020,2. Vegetación herbácea y arbustiva,2347122.668138
+col2,e01,2020,3. Agropecuario,3220.533524
+col2,e01,2020,4. No Vegetado,5936271.291151
+col2,e01,2020,5. Cuerpo de agua,88141.321404
+col2,e01,2021,1. Bosque,1380.895807
+col2,e01,2021,2. Vegetación herbácea y arbustiva,2316578.558065
+col2,e01,2021,3. Agropecuario,3222.650358
+col2,e01,2021,4. No Vegetado,5971104.584393
+col2,e01,2021,5. Cuerpo de agua,83823.395821
+col2,e01,2022,1. Bosque,1462.440681
+col2,e01,2022,2. Vegetación herbácea y arbustiva,2315754.669413
+col2,e01,2022,3. Agropecuario,3298.694173
+col2,e01,2022,4. No Vegetado,5980736.062365
+col2,e01,2022,5. Cuerpo de agua,74858.217803
+col2,e01,2023,1. Bosque,1442.596428
+col2,e01,2023,2. Vegetación herbácea y arbustiva,2351330.156837
+col2,e01,2023,3. Agropecuario,3375.872678
+col2,e01,2023,4. No Vegetado,5947055.190327
+col2,e01,2023,5. Cuerpo de agua,72906.268170
+col2,e01,2024,1. Bosque,1516.985752
+col2,e01,2024,2. Vegetación herbácea y arbustiva,2343753.198071
+col2,e01,2024,3. Agropecuario,3547.739791
+col2,e01,2024,4. No Vegetado,5958924.232375
+col2,e01,2024,5. Cuerpo de agua,68367.928454
+col2,e02,1999,1. Bosque,19103.623885
+col2,e02,1999,2. Vegetación herbácea y arbustiva,658679.729854
+col2,e02,1999,3. Agropecuario,10539.456955
+col2,e02,1999,4. No Vegetado,9946556.758199
+col2,e02,1999,5. Cuerpo de agua,2575.877176
+col2,e02,2000,1. Bosque,19097.406307
+col2,e02,2000,2. Vegetación herbácea y arbustiva,670986.183807
+col2,e02,2000,3. Agropecuario,10211.485774
+col2,e02,2000,4. No Vegetado,9934776.356831
+col2,e02,2000,5. Cuerpo de agua,2384.013343
+col2,e02,2001,1. Bosque,19174.422368
+col2,e02,2001,2. Vegetación herbácea y arbustiva,667688.438545
+col2,e02,2001,3. Agropecuario,10220.457399
+col2,e02,2001,4. No Vegetado,9937895.433992
+col2,e02,2001,5. Cuerpo de agua,2476.693761
+col2,e02,2002,1. Bosque,18790.351544
+col2,e02,2002,2. Vegetación herbácea y arbustiva,699121.168447
+col2,e02,2002,3. Agropecuario,10111.978604
+col2,e02,2002,4. No Vegetado,9906953.641607
+col2,e02,2002,5. Cuerpo de agua,2478.305867
+col2,e02,2003,1. Bosque,17702.219158
+col2,e02,2003,2. Vegetación herbácea y arbustiva,722218.876629
+col2,e02,2003,3. Agropecuario,10259.888309
+col2,e02,2003,4. No Vegetado,9884742.113243
+col2,e02,2003,5. Cuerpo de agua,2532.348727
+col2,e02,2004,1. Bosque,17765.938686
+col2,e02,2004,2. Vegetación herbácea y arbustiva,751371.435394
+col2,e02,2004,3. Agropecuario,10260.531705
+col2,e02,2004,4. No Vegetado,9855478.979577
+col2,e02,2004,5. Cuerpo de agua,2578.560705
+col2,e02,2005,1. Bosque,17742.041527
+col2,e02,2005,2. Vegetación herbácea y arbustiva,759972.245334
+col2,e02,2005,3. Agropecuario,10219.458348
+col2,e02,2005,4. No Vegetado,9846868.047859
+col2,e02,2005,5. Cuerpo de agua,2653.652991
+col2,e02,2006,1. Bosque,17847.119183
+col2,e02,2006,2. Vegetación herbácea y arbustiva,794470.411250
+col2,e02,2006,3. Agropecuario,10232.759120
+col2,e02,2006,4. No Vegetado,9812106.193869
+col2,e02,2006,5. Cuerpo de agua,2798.962639
+col2,e02,2007,1. Bosque,17700.464706
+col2,e02,2007,2. Vegetación herbácea y arbustiva,806489.609368
+col2,e02,2007,3. Agropecuario,10248.218669
+col2,e02,2007,4. No Vegetado,9800091.195725
+col2,e02,2007,5. Cuerpo de agua,2925.957593
+col2,e02,2008,1. Bosque,18661.064735
+col2,e02,2008,2. Vegetación herbácea y arbustiva,756150.688618
+col2,e02,2008,3. Agropecuario,10404.460851
+col2,e02,2008,4. No Vegetado,9849207.914990
+col2,e02,2008,5. Cuerpo de agua,3031.316871
+col2,e02,2009,1. Bosque,19443.261813
+col2,e02,2009,2. Vegetación herbácea y arbustiva,755765.430054
+col2,e02,2009,3. Agropecuario,10504.727833
+col2,e02,2009,4. No Vegetado,9848191.360649
+col2,e02,2009,5. Cuerpo de agua,3550.665718
+col2,e02,2010,1. Bosque,19600.617352
+col2,e02,2010,2. Vegetación herbácea y arbustiva,746645.297791
+col2,e02,2010,3. Agropecuario,10542.033619
+col2,e02,2010,4. No Vegetado,9856504.150481
+col2,e02,2010,5. Cuerpo de agua,4163.346822
+col2,e02,2011,1. Bosque,20153.785770
+col2,e02,2011,2. Vegetación herbácea y arbustiva,684216.872208
+col2,e02,2011,3. Agropecuario,10592.337787
+col2,e02,2011,4. No Vegetado,9918244.078875
+col2,e02,2011,5. Cuerpo de agua,4248.371426
+col2,e02,2012,1. Bosque,19943.592718
+col2,e02,2012,2. Vegetación herbácea y arbustiva,687347.038562
+col2,e02,2012,3. Agropecuario,10599.555168
+col2,e02,2012,4. No Vegetado,9915111.494891
+col2,e02,2012,5. Cuerpo de agua,4453.764726
+col2,e02,2013,1. Bosque,19352.502679
+col2,e02,2013,2. Vegetación herbácea y arbustiva,707744.136977
+col2,e02,2013,3. Agropecuario,10921.437034
+col2,e02,2013,4. No Vegetado,9894592.732786
+col2,e02,2013,5. Cuerpo de agua,4844.636588
+col2,e02,2014,1. Bosque,19385.242492
+col2,e02,2014,2. Vegetación herbácea y arbustiva,758366.229046
+col2,e02,2014,3. Agropecuario,11189.221865
+col2,e02,2014,4. No Vegetado,9843346.537552
+col2,e02,2014,5. Cuerpo de agua,5168.215110
+col2,e02,2015,1. Bosque,19569.848871
+col2,e02,2015,2. Vegetación herbácea y arbustiva,770754.674503
+col2,e02,2015,3. Agropecuario,11367.277955
+col2,e02,2015,4. No Vegetado,9830470.280270
+col2,e02,2015,5. Cuerpo de agua,5293.364467
+col2,e02,2016,1. Bosque,19222.211274
+col2,e02,2016,2. Vegetación herbácea y arbustiva,760903.296450
+col2,e02,2016,3. Agropecuario,11382.540873
+col2,e02,2016,4. No Vegetado,9840531.277532
+col2,e02,2016,5. Cuerpo de agua,5416.119934
+col2,e02,2017,1. Bosque,19881.534849
+col2,e02,2017,2. Vegetación herbácea y arbustiva,789565.209427
+col2,e02,2017,3. Agropecuario,11590.238995
+col2,e02,2017,4. No Vegetado,9811167.136696
+col2,e02,2017,5. Cuerpo de agua,5251.326095
+col2,e02,2018,1. Bosque,19903.884990
+col2,e02,2018,2. Vegetación herbácea y arbustiva,777959.546493
+col2,e02,2018,3. Agropecuario,11877.106431
+col2,e02,2018,4. No Vegetado,9822540.848517
+col2,e02,2018,5. Cuerpo de agua,5174.059637
+col2,e02,2019,1. Bosque,19813.261817
+col2,e02,2019,2. Vegetación herbácea y arbustiva,737444.608703
+col2,e02,2019,3. Agropecuario,12125.065474
+col2,e02,2019,4. No Vegetado,9861264.818821
+col2,e02,2019,5. Cuerpo de agua,6807.691252
+col2,e02,2020,1. Bosque,19914.488809
+col2,e02,2020,2. Vegetación herbácea y arbustiva,731339.727641
+col2,e02,2020,3. Agropecuario,12318.725233
+col2,e02,2020,4. No Vegetado,9867047.991466
+col2,e02,2020,5. Cuerpo de agua,6834.512920
+col2,e02,2021,1. Bosque,19445.832821
+col2,e02,2021,2. Vegetación herbácea y arbustiva,735566.450457
+col2,e02,2021,3. Agropecuario,12498.393226
+col2,e02,2021,4. No Vegetado,9865518.513897
+col2,e02,2021,5. Cuerpo de agua,4426.255666
+col2,e02,2022,1. Bosque,19046.255648
+col2,e02,2022,2. Vegetación herbácea y arbustiva,731253.949032
+col2,e02,2022,3. Agropecuario,12750.470626
+col2,e02,2022,4. No Vegetado,9870428.158015
+col2,e02,2022,5. Cuerpo de agua,3976.612743
+col2,e02,2023,1. Bosque,18368.605412
+col2,e02,2023,2. Vegetación herbácea y arbustiva,739658.671204
+col2,e02,2023,3. Agropecuario,13017.353352
+col2,e02,2023,4. No Vegetado,9862749.157254
+col2,e02,2023,5. Cuerpo de agua,3661.658843
+col2,e02,2024,1. Bosque,18142.235327
+col2,e02,2024,2. Vegetación herbácea y arbustiva,739985.830175
+col2,e02,2024,3. Agropecuario,13443.722593
+col2,e02,2024,4. No Vegetado,9863134.126984
+col2,e02,2024,5. Cuerpo de agua,2749.530987
+col2,e03,1999,1. Bosque,367.499005
+col2,e03,1999,2. Vegetación herbácea y arbustiva,736825.324321
+col2,e03,1999,3. Agropecuario,9288.209650
+col2,e03,1999,4. No Vegetado,4003351.317239
+col2,e03,1999,5. Cuerpo de agua,2543.031314
+col2,e03,2000,1. Bosque,199.568579
+col2,e03,2000,2. Vegetación herbácea y arbustiva,694529.273001
+col2,e03,2000,3. Agropecuario,9115.953673
+col2,e03,2000,4. No Vegetado,4046325.617262
+col2,e03,2000,5. Cuerpo de agua,2204.969014
+col2,e03,2001,1. Bosque,39.215265
+col2,e03,2001,2. Vegetación herbácea y arbustiva,664633.047661
+col2,e03,2001,3. Agropecuario,9137.758050
+col2,e03,2001,4. No Vegetado,4076526.330849
+col2,e03,2001,5. Cuerpo de agua,2039.029706
+col2,e03,2002,1. Bosque,13.299950
+col2,e03,2002,2. Vegetación herbácea y arbustiva,627757.792763
+col2,e03,2002,3. Agropecuario,9150.478761
+col2,e03,2002,4. No Vegetado,4113496.429868
+col2,e03,2002,5. Cuerpo de agua,1957.380186
+col2,e03,2003,1. Bosque,12.419480
+col2,e03,2003,2. Vegetación herbácea y arbustiva,607699.095537
+col2,e03,2003,3. Agropecuario,9146.573032
+col2,e03,2003,4. No Vegetado,4133415.875843
+col2,e03,2003,5. Cuerpo de agua,2101.417638
+col2,e03,2004,1. Bosque,3.399458
+col2,e03,2004,2. Vegetación herbácea y arbustiva,603061.996243
+col2,e03,2004,3. Agropecuario,9233.117866
+col2,e03,2004,4. No Vegetado,4138031.835149
+col2,e03,2004,5. Cuerpo de agua,2045.032812
+col2,e03,2005,1. Bosque,2.432006
+col2,e03,2005,2. Vegetación herbácea y arbustiva,602574.900754
+col2,e03,2005,3. Agropecuario,9277.343431
+col2,e03,2005,4. No Vegetado,4138454.953713
+col2,e03,2005,5. Cuerpo de agua,2065.751626
+col2,e03,2006,1. Bosque,2.270136
+col2,e03,2006,2. Vegetación herbácea y arbustiva,679982.762753
+col2,e03,2006,3. Agropecuario,9381.615637
+col2,e03,2006,4. No Vegetado,4061133.658438
+col2,e03,2006,5. Cuerpo de agua,1875.074565
+col2,e03,2007,1. Bosque,1.375901
+col2,e03,2007,2. Vegetación herbácea y arbustiva,691456.261276
+col2,e03,2007,3. Agropecuario,9553.503008
+col2,e03,2007,4. No Vegetado,4049669.409152
+col2,e03,2007,5. Cuerpo de agua,1694.832194
+col2,e03,2008,1. Bosque,1.375901
+col2,e03,2008,2. Vegetación herbácea y arbustiva,693419.952119
+col2,e03,2008,3. Agropecuario,9477.946663
+col2,e03,2008,4. No Vegetado,4047833.757101
+col2,e03,2008,5. Cuerpo de agua,1642.349739
+col2,e03,2009,1. Bosque,2.443977
+col2,e03,2009,2. Vegetación herbácea y arbustiva,698249.205200
+col2,e03,2009,3. Agropecuario,9657.257939
+col2,e03,2009,4. No Vegetado,4042850.002934
+col2,e03,2009,5. Cuerpo de agua,1616.471478
+col2,e03,2010,1. Bosque,3.551512
+col2,e03,2010,2. Vegetación herbácea y arbustiva,675577.085842
+col2,e03,2010,3. Agropecuario,10050.308080
+col2,e03,2010,4. No Vegetado,4065170.155724
+col2,e03,2010,5. Cuerpo de agua,1574.280370
+col2,e03,2011,1. Bosque,7.273038
+col2,e03,2011,2. Vegetación herbácea y arbustiva,660999.599639
+col2,e03,2011,3. Agropecuario,10405.020933
+col2,e03,2011,4. No Vegetado,4079295.424671
+col2,e03,2011,5. Cuerpo de agua,1668.063248
+col2,e03,2012,1. Bosque,12.384143
+col2,e03,2012,2. Vegetación herbácea y arbustiva,674556.411838
+col2,e03,2012,3. Agropecuario,10477.535085
+col2,e03,2012,4. No Vegetado,4065466.415670
+col2,e03,2012,5. Cuerpo de agua,1862.634792
+col2,e03,2013,1. Bosque,7.584997
+col2,e03,2013,2. Vegetación herbácea y arbustiva,672228.655641
+col2,e03,2013,3. Agropecuario,10322.365378
+col2,e03,2013,4. No Vegetado,4067671.031502
+col2,e03,2013,5. Cuerpo de agua,2145.744010
+col2,e03,2014,1. Bosque,2.904773
+col2,e03,2014,2. Vegetación herbácea y arbustiva,684115.545312
+col2,e03,2014,3. Agropecuario,10382.207735
+col2,e03,2014,4. No Vegetado,4055629.424496
+col2,e03,2014,5. Cuerpo de agua,2245.299213
+col2,e03,2015,2. Vegetación herbácea y arbustiva,678846.669776
+col2,e03,2015,3. Agropecuario,10486.674483
+col2,e03,2015,4. No Vegetado,4060828.606845
+col2,e03,2015,5. Cuerpo de agua,2213.430427
+col2,e03,2016,1. Bosque,1.150235
+col2,e03,2016,2. Vegetación herbácea y arbustiva,666374.174915
+col2,e03,2016,3. Agropecuario,10324.074436
+col2,e03,2016,4. No Vegetado,4073407.301496
+col2,e03,2016,5. Cuerpo de agua,2268.680449
+col2,e03,2017,1. Bosque,3.504247
+col2,e03,2017,2. Vegetación herbácea y arbustiva,647510.813618
+col2,e03,2017,3. Agropecuario,10538.424648
+col2,e03,2017,4. No Vegetado,4092544.262715
+col2,e03,2017,5. Cuerpo de agua,1778.535929
+col2,e03,2018,1. Bosque,3.504247
+col2,e03,2018,2. Vegetación herbácea y arbustiva,643992.213748
+col2,e03,2018,3. Agropecuario,10908.529858
+col2,e03,2018,4. No Vegetado,4095789.165222
+col2,e03,2018,5. Cuerpo de agua,1682.128101
+col2,e03,2019,1. Bosque,8.994206
+col2,e03,2019,2. Vegetación herbácea y arbustiva,641964.228697
+col2,e03,2019,3. Agropecuario,11294.599682
+col2,e03,2019,4. No Vegetado,4097423.421075
+col2,e03,2019,5. Cuerpo de agua,1684.217671
+col2,e03,2020,1. Bosque,6.290706
+col2,e03,2020,2. Vegetación herbácea y arbustiva,641392.582778
+col2,e03,2020,3. Agropecuario,11596.660077
+col2,e03,2020,4. No Vegetado,4097637.802321
+col2,e03,2020,5. Cuerpo de agua,1742.205301
+col2,e03,2021,1. Bosque,9.349845
+col2,e03,2021,2. Vegetación herbácea y arbustiva,667222.390007
+col2,e03,2021,3. Agropecuario,11813.951728
+col2,e03,2021,4. No Vegetado,4071474.680842
+col2,e03,2021,5. Cuerpo de agua,1855.168770
+col2,e03,2022,1. Bosque,5.796039
+col2,e03,2022,2. Vegetación herbácea y arbustiva,664395.413366
+col2,e03,2022,3. Agropecuario,11951.446086
+col2,e03,2022,4. No Vegetado,4074094.059414
+col2,e03,2022,5. Cuerpo de agua,1928.746453
+col2,e03,2023,1. Bosque,12.351137
+col2,e03,2023,2. Vegetación herbácea y arbustiva,667892.877561
+col2,e03,2023,3. Agropecuario,12019.590634
+col2,e03,2023,4. No Vegetado,4070288.358226
+col2,e03,2023,5. Cuerpo de agua,2162.283803
+col2,e03,2024,1. Bosque,6.884244
+col2,e03,2024,2. Vegetación herbácea y arbustiva,669866.094237
+col2,e03,2024,3. Agropecuario,12095.869959
+col2,e03,2024,4. No Vegetado,4068296.437351
+col2,e03,2024,5. Cuerpo de agua,2110.175566
+col2,e04,1999,1. Bosque,420.904238
+col2,e04,1999,2. Vegetación herbácea y arbustiva,452639.403615
+col2,e04,1999,3. Agropecuario,1586.168413
+col2,e04,1999,4. No Vegetado,2313632.557361
+col2,e04,1999,5. Cuerpo de agua,217953.930818
+col2,e04,2000,1. Bosque,263.434874
+col2,e04,2000,2. Vegetación herbácea y arbustiva,445446.069267
+col2,e04,2000,3. Agropecuario,1480.900081
+col2,e04,2000,4. No Vegetado,2315550.257147
+col2,e04,2000,5. Cuerpo de agua,223492.303076
+col2,e04,2001,1. Bosque,292.062123
+col2,e04,2001,2. Vegetación herbácea y arbustiva,444750.052029
+col2,e04,2001,3. Agropecuario,1450.721136
+col2,e04,2001,4. No Vegetado,2287996.065152
+col2,e04,2001,5. Cuerpo de agua,251744.140312
+col2,e04,2002,1. Bosque,236.678022
+col2,e04,2002,2. Vegetación herbácea y arbustiva,449348.062368
+col2,e04,2002,3. Agropecuario,1465.573934
+col2,e04,2002,4. No Vegetado,2268442.959484
+col2,e04,2002,5. Cuerpo de agua,266739.766942
+col2,e04,2003,1. Bosque,353.367944
+col2,e04,2003,2. Vegetación herbácea y arbustiva,473704.372523
+col2,e04,2003,3. Agropecuario,1491.841629
+col2,e04,2003,4. No Vegetado,2267727.938352
+col2,e04,2003,5. Cuerpo de agua,242955.520302
+col2,e04,2004,1. Bosque,311.066999
+col2,e04,2004,2. Vegetación herbácea y arbustiva,463921.646376
+col2,e04,2004,3. Agropecuario,1457.154664
+col2,e04,2004,4. No Vegetado,2273525.731986
+col2,e04,2004,5. Cuerpo de agua,247017.440729
+col2,e04,2005,1. Bosque,438.136982
+col2,e04,2005,2. Vegetación herbácea y arbustiva,453088.110164
+col2,e04,2005,3. Agropecuario,1449.206030
+col2,e04,2005,4. No Vegetado,2267726.280623
+col2,e04,2005,5. Cuerpo de agua,263531.306958
+col2,e04,2006,1. Bosque,605.885972
+col2,e04,2006,2. Vegetación herbácea y arbustiva,457553.107234
+col2,e04,2006,3. Agropecuario,1550.939341
+col2,e04,2006,4. No Vegetado,2275685.379160
+col2,e04,2006,5. Cuerpo de agua,250837.729044
+col2,e04,2007,1. Bosque,568.506902
+col2,e04,2007,2. Vegetación herbácea y arbustiva,457904.083116
+col2,e04,2007,3. Agropecuario,1563.797428
+col2,e04,2007,4. No Vegetado,2288376.811726
+col2,e04,2007,5. Cuerpo de agua,237819.765273
+col2,e04,2008,1. Bosque,546.391465
+col2,e04,2008,2. Vegetación herbácea y arbustiva,444541.778211
+col2,e04,2008,3. Agropecuario,1580.705737
+col2,e04,2008,4. No Vegetado,2323764.442056
+col2,e04,2008,5. Cuerpo de agua,215799.646975
+col2,e04,2009,1. Bosque,585.326982
+col2,e04,2009,2. Vegetación herbácea y arbustiva,440084.167539
+col2,e04,2009,3. Agropecuario,1628.580898
+col2,e04,2009,4. No Vegetado,2344487.221776
+col2,e04,2009,5. Cuerpo de agua,199447.667245
+col2,e04,2010,1. Bosque,582.655669
+col2,e04,2010,2. Vegetación herbácea y arbustiva,423156.982549
+col2,e04,2010,3. Agropecuario,1554.469695
+col2,e04,2010,4. No Vegetado,2336589.320426
+col2,e04,2010,5. Cuerpo de agua,224349.536104
+col2,e04,2011,1. Bosque,485.535084
+col2,e04,2011,2. Vegetación herbácea y arbustiva,417812.681804
+col2,e04,2011,3. Agropecuario,1479.997783
+col2,e04,2011,4. No Vegetado,2336228.879408
+col2,e04,2011,5. Cuerpo de agua,230225.870363
+col2,e04,2012,1. Bosque,495.496773
+col2,e04,2012,2. Vegetación herbácea y arbustiva,426266.817919
+col2,e04,2012,3. Agropecuario,1461.414529
+col2,e04,2012,4. No Vegetado,2314171.545424
+col2,e04,2012,5. Cuerpo de agua,243837.689792
+col2,e04,2013,1. Bosque,443.239722
+col2,e04,2013,2. Vegetación herbácea y arbustiva,432374.906222
+col2,e04,2013,3. Agropecuario,1344.977129
+col2,e04,2013,4. No Vegetado,2261392.459541
+col2,e04,2013,5. Cuerpo de agua,290677.381829
+col2,e04,2014,1. Bosque,463.794123
+col2,e04,2014,2. Vegetación herbácea y arbustiva,442196.514579
+col2,e04,2014,3. Agropecuario,1413.611777
+col2,e04,2014,4. No Vegetado,2274047.211826
+col2,e04,2014,5. Cuerpo de agua,268111.832133
+col2,e04,2015,1. Bosque,318.170734
+col2,e04,2015,2. Vegetación herbácea y arbustiva,441030.568136
+col2,e04,2015,3. Agropecuario,1356.941032
+col2,e04,2015,4. No Vegetado,2279710.982859
+col2,e04,2015,5. Cuerpo de agua,263816.301681
+col2,e04,2016,1. Bosque,378.083505
+col2,e04,2016,2. Vegetación herbácea y arbustiva,447837.757787
+col2,e04,2016,3. Agropecuario,1365.915099
+col2,e04,2016,4. No Vegetado,2265548.930718
+col2,e04,2016,5. Cuerpo de agua,271102.277332
+col2,e04,2017,1. Bosque,440.036598
+col2,e04,2017,2. Vegetación herbácea y arbustiva,440796.064821
+col2,e04,2017,3. Agropecuario,1396.636935
+col2,e04,2017,4. No Vegetado,2327187.671284
+col2,e04,2017,5. Cuerpo de agua,216412.554809
+col2,e04,2018,1. Bosque,474.491434
+col2,e04,2018,2. Vegetación herbácea y arbustiva,453507.263793
+col2,e04,2018,3. Agropecuario,1418.118585
+col2,e04,2018,4. No Vegetado,2314439.419087
+col2,e04,2018,5. Cuerpo de agua,216393.747853
+col2,e04,2019,1. Bosque,674.439919
+col2,e04,2019,2. Vegetación herbácea y arbustiva,464339.331759
+col2,e04,2019,3. Agropecuario,1419.989040
+col2,e04,2019,4. No Vegetado,2326973.974364
+col2,e04,2019,5. Cuerpo de agua,192825.305669
+col2,e04,2020,1. Bosque,680.369126
+col2,e04,2020,2. Vegetación herbácea y arbustiva,471166.963615
+col2,e04,2020,3. Agropecuario,1401.993288
+col2,e04,2020,4. No Vegetado,2317170.635296
+col2,e04,2020,5. Cuerpo de agua,195813.079431
+col2,e04,2021,1. Bosque,909.320262
+col2,e04,2021,2. Vegetación herbácea y arbustiva,468689.841680
+col2,e04,2021,3. Agropecuario,1357.130394
+col2,e04,2021,4. No Vegetado,2327048.023490
+col2,e04,2021,5. Cuerpo de agua,188228.724926
+col2,e04,2022,1. Bosque,790.755626
+col2,e04,2022,2. Vegetación herbácea y arbustiva,470691.721907
+col2,e04,2022,3. Agropecuario,1317.248132
+col2,e04,2022,4. No Vegetado,2330957.574378
+col2,e04,2022,5. Cuerpo de agua,182475.740710
+col2,e04,2023,1. Bosque,673.585577
+col2,e04,2023,2. Vegetación herbácea y arbustiva,481004.931583
+col2,e04,2023,3. Agropecuario,1348.832070
+col2,e04,2023,4. No Vegetado,2334385.623529
+col2,e04,2023,5. Cuerpo de agua,168820.067991
+col2,e04,2024,1. Bosque,483.908349
+col2,e04,2024,2. Vegetación herbácea y arbustiva,481763.713339
+col2,e04,2024,3. Agropecuario,1351.219818
+col2,e04,2024,4. No Vegetado,2345358.223934
+col2,e04,2024,5. Cuerpo de agua,157275.975309
+col2,e05,1999,1. Bosque,77249.677957
+col2,e05,1999,2. Vegetación herbácea y arbustiva,3800402.670029
+col2,e05,1999,3. Agropecuario,128287.221320
+col2,e05,1999,4. No Vegetado,891018.516185
+col2,e05,1999,5. Cuerpo de agua,8798.818592
+col2,e05,2000,1. Bosque,79316.949578
+col2,e05,2000,2. Vegetación herbácea y arbustiva,3848964.250910
+col2,e05,2000,3. Agropecuario,129865.962145
+col2,e05,2000,4. No Vegetado,838025.961447
+col2,e05,2000,5. Cuerpo de agua,9583.779998
+col2,e05,2001,1. Bosque,80181.974978
+col2,e05,2001,2. Vegetación herbácea y arbustiva,3867309.954166
+col2,e05,2001,3. Agropecuario,130541.163627
+col2,e05,2001,4. No Vegetado,818028.504334
+col2,e05,2001,5. Cuerpo de agua,9695.306979
+col2,e05,2002,1. Bosque,81892.182814
+col2,e05,2002,2. Vegetación herbácea y arbustiva,3920020.709140
+col2,e05,2002,3. Agropecuario,133712.757547
+col2,e05,2002,4. No Vegetado,759402.094992
+col2,e05,2002,5. Cuerpo de agua,10729.159588
+col2,e05,2003,1. Bosque,81796.534267
+col2,e05,2003,2. Vegetación herbácea y arbustiva,3925586.496119
+col2,e05,2003,3. Agropecuario,133697.384420
+col2,e05,2003,4. No Vegetado,754894.063048
+col2,e05,2003,5. Cuerpo de agua,9782.426227
+col2,e05,2004,1. Bosque,81133.027595
+col2,e05,2004,2. Vegetación herbácea y arbustiva,3902557.024253
+col2,e05,2004,3. Agropecuario,137075.082965
+col2,e05,2004,4. No Vegetado,775363.239440
+col2,e05,2004,5. Cuerpo de agua,9628.529827
+col2,e05,2005,1. Bosque,82071.443140
+col2,e05,2005,2. Vegetación herbácea y arbustiva,3833150.124365
+col2,e05,2005,3. Agropecuario,138319.269430
+col2,e05,2005,4. No Vegetado,841116.731081
+col2,e05,2005,5. Cuerpo de agua,11099.336065
+col2,e05,2006,1. Bosque,83244.842716
+col2,e05,2006,2. Vegetación herbácea y arbustiva,3760257.168580
+col2,e05,2006,3. Agropecuario,140685.909955
+col2,e05,2006,4. No Vegetado,913014.538462
+col2,e05,2006,5. Cuerpo de agua,8554.444368
+col2,e05,2007,1. Bosque,86454.455826
+col2,e05,2007,2. Vegetación herbácea y arbustiva,3735714.027632
+col2,e05,2007,3. Agropecuario,142813.815553
+col2,e05,2007,4. No Vegetado,933183.043238
+col2,e05,2007,5. Cuerpo de agua,7591.561834
+col2,e05,2008,1. Bosque,87368.804166
+col2,e05,2008,2. Vegetación herbácea y arbustiva,3727126.498146
+col2,e05,2008,3. Agropecuario,146344.695123
+col2,e05,2008,4. No Vegetado,937496.643348
+col2,e05,2008,5. Cuerpo de agua,7420.263296
+col2,e05,2009,1. Bosque,88523.093564
+col2,e05,2009,2. Vegetación herbácea y arbustiva,3719878.794906
+col2,e05,2009,3. Agropecuario,149394.179840
+col2,e05,2009,4. No Vegetado,940774.105930
+col2,e05,2009,5. Cuerpo de agua,7186.729841
+col2,e05,2010,1. Bosque,88707.825406
+col2,e05,2010,2. Vegetación herbácea y arbustiva,3705763.580956
+col2,e05,2010,3. Agropecuario,153110.268795
+col2,e05,2010,4. No Vegetado,950986.044617
+col2,e05,2010,5. Cuerpo de agua,7189.184306
+col2,e05,2011,1. Bosque,78771.170777
+col2,e05,2011,2. Vegetación herbácea y arbustiva,3713211.539816
+col2,e05,2011,3. Agropecuario,154472.244821
+col2,e05,2011,4. No Vegetado,951170.870399
+col2,e05,2011,5. Cuerpo de agua,8131.078271
+col2,e05,2012,1. Bosque,77265.667962
+col2,e05,2012,2. Vegetación herbácea y arbustiva,3702182.194770
+col2,e05,2012,3. Agropecuario,152839.424029
+col2,e05,2012,4. No Vegetado,965609.589213
+col2,e05,2012,5. Cuerpo de agua,7860.028109
+col2,e05,2013,1. Bosque,73716.279189
+col2,e05,2013,2. Vegetación herbácea y arbustiva,3701218.703757
+col2,e05,2013,3. Agropecuario,148774.541866
+col2,e05,2013,4. No Vegetado,972572.861835
+col2,e05,2013,5. Cuerpo de agua,9474.517432
+col2,e05,2014,1. Bosque,72130.341886
+col2,e05,2014,2. Vegetación herbácea y arbustiva,3696988.664617
+col2,e05,2014,3. Agropecuario,143400.450269
+col2,e05,2014,4. No Vegetado,985266.801763
+col2,e05,2014,5. Cuerpo de agua,7970.645545
+col2,e05,2015,1. Bosque,72185.407436
+col2,e05,2015,2. Vegetación herbácea y arbustiva,3739389.666298
+col2,e05,2015,3. Agropecuario,143893.486805
+col2,e05,2015,4. No Vegetado,942260.437429
+col2,e05,2015,5. Cuerpo de agua,8027.981647
+col2,e05,2016,1. Bosque,73729.846690
+col2,e05,2016,2. Vegetación herbácea y arbustiva,3754069.983138
+col2,e05,2016,3. Agropecuario,143565.778292
+col2,e05,2016,4. No Vegetado,924190.761400
+col2,e05,2016,5. Cuerpo de agua,10200.534561
+col2,e05,2017,1. Bosque,76587.539098
+col2,e05,2017,2. Vegetación herbácea y arbustiva,3796555.367631
+col2,e05,2017,3. Agropecuario,146729.615067
+col2,e05,2017,4. No Vegetado,877355.766922
+col2,e05,2017,5. Cuerpo de agua,8528.615364
+col2,e05,2018,1. Bosque,76677.722721
+col2,e05,2018,2. Vegetación herbácea y arbustiva,3842951.804182
+col2,e05,2018,3. Agropecuario,143408.484499
+col2,e05,2018,4. No Vegetado,834398.448725
+col2,e05,2018,5. Cuerpo de agua,8320.519404
+col2,e05,2019,1. Bosque,75664.403499
+col2,e05,2019,2. Vegetación herbácea y arbustiva,3810297.510268
+col2,e05,2019,3. Agropecuario,144104.556868
+col2,e05,2019,4. No Vegetado,867887.559713
+col2,e05,2019,5. Cuerpo de agua,7802.949181
+col2,e05,2020,1. Bosque,73264.577193
+col2,e05,2020,2. Vegetación herbácea y arbustiva,3789118.329394
+col2,e05,2020,3. Agropecuario,146434.078571
+col2,e05,2020,4. No Vegetado,889307.182422
+col2,e05,2020,5. Cuerpo de agua,7632.890788
+col2,e05,2021,1. Bosque,72990.384527
+col2,e05,2021,2. Vegetación herbácea y arbustiva,3766472.100273
+col2,e05,2021,3. Agropecuario,147255.609185
+col2,e05,2021,4. No Vegetado,912669.161520
+col2,e05,2021,5. Cuerpo de agua,6369.724022
+col2,e05,2022,1. Bosque,70672.089311
+col2,e05,2022,2. Vegetación herbácea y arbustiva,3767064.595793
+col2,e05,2022,3. Agropecuario,152655.765161
+col2,e05,2022,4. No Vegetado,908936.465285
+col2,e05,2022,5. Cuerpo de agua,6428.063983
+col2,e05,2023,1. Bosque,69786.127082
+col2,e05,2023,2. Vegetación herbácea y arbustiva,3775475.288127
+col2,e05,2023,3. Agropecuario,156525.585192
+col2,e05,2023,4. No Vegetado,897635.680540
+col2,e05,2023,5. Cuerpo de agua,6334.298596
+col2,e05,2024,1. Bosque,69338.790271
+col2,e05,2024,2. Vegetación herbácea y arbustiva,3775006.310425
+col2,e05,2024,3. Agropecuario,161801.013548
+col2,e05,2024,4. No Vegetado,893579.026225
+col2,e05,2024,5. Cuerpo de agua,6031.839066
+col2,e06,1999,1. Bosque,41303.846751
+col2,e06,1999,2. Vegetación herbácea y arbustiva,281849.917398
+col2,e06,1999,3. Agropecuario,33222.193281
+col2,e06,1999,4. No Vegetado,262669.850368
+col2,e06,1999,5. Cuerpo de agua,40886.593904
+col2,e06,2000,1. Bosque,40888.664500
+col2,e06,2000,2. Vegetación herbácea y arbustiva,282322.339363
+col2,e06,2000,3. Agropecuario,33751.197826
+col2,e06,2000,4. No Vegetado,264861.875977
+col2,e06,2000,5. Cuerpo de agua,38108.324032
+col2,e06,2001,1. Bosque,41110.818300
+col2,e06,2001,2. Vegetación herbácea y arbustiva,285002.051156
+col2,e06,2001,3. Agropecuario,32862.123807
+col2,e06,2001,4. No Vegetado,257032.697031
+col2,e06,2001,5. Cuerpo de agua,43924.711409
+col2,e06,2002,1. Bosque,41835.164591
+col2,e06,2002,2. Vegetación herbácea y arbustiva,285043.621954
+col2,e06,2002,3. Agropecuario,32756.580578
+col2,e06,2002,4. No Vegetado,257159.122697
+col2,e06,2002,5. Cuerpo de agua,43137.911881
+col2,e06,2003,1. Bosque,44262.805059
+col2,e06,2003,2. Vegetación herbácea y arbustiva,282716.560469
+col2,e06,2003,3. Agropecuario,31970.258853
+col2,e06,2003,4. No Vegetado,258017.123273
+col2,e06,2003,5. Cuerpo de agua,42965.654049
+col2,e06,2004,1. Bosque,44122.213696
+col2,e06,2004,2. Vegetación herbácea y arbustiva,283910.868529
+col2,e06,2004,3. Agropecuario,31962.790282
+col2,e06,2004,4. No Vegetado,255679.284122
+col2,e06,2004,5. Cuerpo de agua,44257.245073
+col2,e06,2005,1. Bosque,45434.817583
+col2,e06,2005,2. Vegetación herbácea y arbustiva,282475.783842
+col2,e06,2005,3. Agropecuario,32083.302467
+col2,e06,2005,4. No Vegetado,258934.422839
+col2,e06,2005,5. Cuerpo de agua,41004.074972
+col2,e06,2006,1. Bosque,44232.699539
+col2,e06,2006,2. Vegetación herbácea y arbustiva,284076.370271
+col2,e06,2006,3. Agropecuario,32628.628542
+col2,e06,2006,4. No Vegetado,254773.503384
+col2,e06,2006,5. Cuerpo de agua,44221.199966
+col2,e06,2007,1. Bosque,44519.542148
+col2,e06,2007,2. Vegetación herbácea y arbustiva,283053.621181
+col2,e06,2007,3. Agropecuario,33148.265599
+col2,e06,2007,4. No Vegetado,257306.101855
+col2,e06,2007,5. Cuerpo de agua,41904.870919
+col2,e06,2008,1. Bosque,44291.727075
+col2,e06,2008,2. Vegetación herbácea y arbustiva,282206.909876
+col2,e06,2008,3. Agropecuario,33434.101135
+col2,e06,2008,4. No Vegetado,257543.829505
+col2,e06,2008,5. Cuerpo de agua,42455.834108
+col2,e06,2009,1. Bosque,44504.569684
+col2,e06,2009,2. Vegetación herbácea y arbustiva,282133.768946
+col2,e06,2009,3. Agropecuario,33425.441204
+col2,e06,2009,4. No Vegetado,263922.797292
+col2,e06,2009,5. Cuerpo de agua,35945.824573
+col2,e06,2010,1. Bosque,45629.936025
+col2,e06,2010,2. Vegetación herbácea y arbustiva,281352.348177
+col2,e06,2010,3. Agropecuario,33518.308957
+col2,e06,2010,4. No Vegetado,255580.123907
+col2,e06,2010,5. Cuerpo de agua,43851.684637
+col2,e06,2011,1. Bosque,45410.509052
+col2,e06,2011,2. Vegetación herbácea y arbustiva,280840.487839
+col2,e06,2011,3. Agropecuario,34008.363524
+col2,e06,2011,4. No Vegetado,259273.181905
+col2,e06,2011,5. Cuerpo de agua,40399.859382
+col2,e06,2012,1. Bosque,45149.535372
+col2,e06,2012,2. Vegetación herbácea y arbustiva,280053.206853
+col2,e06,2012,3. Agropecuario,34371.850813
+col2,e06,2012,4. No Vegetado,255424.589344
+col2,e06,2012,5. Cuerpo de agua,44933.219320
+col2,e06,2013,1. Bosque,46717.939550
+col2,e06,2013,2. Vegetación herbácea y arbustiva,279763.097962
+col2,e06,2013,3. Agropecuario,33738.667270
+col2,e06,2013,4. No Vegetado,255427.046258
+col2,e06,2013,5. Cuerpo de agua,44285.650661
+col2,e06,2014,1. Bosque,48093.927486
+col2,e06,2014,2. Vegetación herbácea y arbustiva,279837.773805
+col2,e06,2014,3. Agropecuario,33733.286188
+col2,e06,2014,4. No Vegetado,255420.564330
+col2,e06,2014,5. Cuerpo de agua,42846.849892
+col2,e06,2015,1. Bosque,48734.640734
+col2,e06,2015,2. Vegetación herbácea y arbustiva,279787.044722
+col2,e06,2015,3. Agropecuario,34033.187733
+col2,e06,2015,4. No Vegetado,260287.692166
+col2,e06,2015,5. Cuerpo de agua,37089.836346
+col2,e06,2016,1. Bosque,49468.821288
+col2,e06,2016,2. Vegetación herbácea y arbustiva,280733.341175
+col2,e06,2016,3. Agropecuario,33761.360627
+col2,e06,2016,4. No Vegetado,257342.819322
+col2,e06,2016,5. Cuerpo de agua,38626.059286
+col2,e06,2017,1. Bosque,50181.278643
+col2,e06,2017,2. Vegetación herbácea y arbustiva,280316.820484
+col2,e06,2017,3. Agropecuario,34543.121456
+col2,e06,2017,4. No Vegetado,257955.819442
+col2,e06,2017,5. Cuerpo de agua,36935.361675
+col2,e06,2018,1. Bosque,51537.168267
+col2,e06,2018,2. Vegetación herbácea y arbustiva,279000.582205
+col2,e06,2018,3. Agropecuario,34982.236476
+col2,e06,2018,4. No Vegetado,258227.388011
+col2,e06,2018,5. Cuerpo de agua,36185.026741
+col2,e06,2019,1. Bosque,50383.484208
+col2,e06,2019,2. Vegetación herbácea y arbustiva,278720.194035
+col2,e06,2019,3. Agropecuario,34829.067095
+col2,e06,2019,4. No Vegetado,263086.944931
+col2,e06,2019,5. Cuerpo de agua,32912.711434
+col2,e06,2020,1. Bosque,46390.212062
+col2,e06,2020,2. Vegetación herbácea y arbustiva,280052.577784
+col2,e06,2020,3. Agropecuario,35843.067941
+col2,e06,2020,4. No Vegetado,262993.303529
+col2,e06,2020,5. Cuerpo de agua,34653.240386
+col2,e06,2021,1. Bosque,47686.740239
+col2,e06,2021,2. Vegetación herbácea y arbustiva,277987.689722
+col2,e06,2021,3. Agropecuario,35502.383517
+col2,e06,2021,4. No Vegetado,263460.142032
+col2,e06,2021,5. Cuerpo de agua,35295.446193
+col2,e06,2022,1. Bosque,48136.117221
+col2,e06,2022,2. Vegetación herbácea y arbustiva,278435.728481
+col2,e06,2022,3. Agropecuario,34817.133149
+col2,e06,2022,4. No Vegetado,260604.028834
+col2,e06,2022,5. Cuerpo de agua,37939.394019
+col2,e06,2023,1. Bosque,46080.251935
+col2,e06,2023,2. Vegetación herbácea y arbustiva,280543.590969
+col2,e06,2023,3. Agropecuario,34806.341392
+col2,e06,2023,4. No Vegetado,260728.032542
+col2,e06,2023,5. Cuerpo de agua,37774.184862
+col2,e06,2024,1. Bosque,49829.713826
+col2,e06,2024,2. Vegetación herbácea y arbustiva,281862.349912
+col2,e06,2024,3. Agropecuario,31983.275341
+col2,e06,2024,4. No Vegetado,258937.948987
+col2,e06,2024,5. Cuerpo de agua,37319.113635
+col2,e07,1999,1. Bosque,1182479.744374
+col2,e07,1999,2. Vegetación herbácea y arbustiva,1038665.977027
+col2,e07,1999,3. Agropecuario,315672.146357
+col2,e07,1999,4. No Vegetado,824954.587653
+col2,e07,1999,5. Cuerpo de agua,176240.890503
+col2,e07,2000,1. Bosque,1202676.217457
+col2,e07,2000,2. Vegetación herbácea y arbustiva,982703.791883
+col2,e07,2000,3. Agropecuario,350664.226724
+col2,e07,2000,4. No Vegetado,836625.052174
+col2,e07,2000,5. Cuerpo de agua,165344.057679
+col2,e07,2001,1. Bosque,1182676.394389
+col2,e07,2001,2. Vegetación herbácea y arbustiva,1008450.212124
+col2,e07,2001,3. Agropecuario,354143.172936
+col2,e07,2001,4. No Vegetado,808826.144568
+col2,e07,2001,5. Cuerpo de agua,183917.421903
+col2,e07,2002,1. Bosque,1211038.229920
+col2,e07,2002,2. Vegetación herbácea y arbustiva,979473.095279
+col2,e07,2002,3. Agropecuario,364590.956646
+col2,e07,2002,4. No Vegetado,800792.138826
+col2,e07,2002,5. Cuerpo de agua,182118.925247
+col2,e07,2003,1. Bosque,1197923.363781
+col2,e07,2003,2. Vegetación herbácea y arbustiva,992719.610892
+col2,e07,2003,3. Agropecuario,371680.396079
+col2,e07,2003,4. No Vegetado,785427.188246
+col2,e07,2003,5. Cuerpo de agua,190262.786927
+col2,e07,2004,1. Bosque,1204959.187142
+col2,e07,2004,2. Vegetación herbácea y arbustiva,973121.887813
+col2,e07,2004,3. Agropecuario,381635.147287
+col2,e07,2004,4. No Vegetado,776056.020883
+col2,e07,2004,5. Cuerpo de agua,202241.102798
+col2,e07,2005,1. Bosque,1209784.508212
+col2,e07,2005,2. Vegetación herbácea y arbustiva,978719.992042
+col2,e07,2005,3. Agropecuario,370190.603263
+col2,e07,2005,4. No Vegetado,826629.593328
+col2,e07,2005,5. Cuerpo de agua,152688.649073
+col2,e07,2006,1. Bosque,1209102.647311
+col2,e07,2006,2. Vegetación herbácea y arbustiva,971431.013716
+col2,e07,2006,3. Agropecuario,381940.361308
+col2,e07,2006,4. No Vegetado,770187.721780
+col2,e07,2006,5. Cuerpo de agua,205351.601803
+col2,e07,2007,1. Bosque,1220852.997062
+col2,e07,2007,2. Vegetación herbácea y arbustiva,952063.098681
+col2,e07,2007,3. Agropecuario,376947.371263
+col2,e07,2007,4. No Vegetado,817715.936798
+col2,e07,2007,5. Cuerpo de agua,170433.942110
+col2,e07,2008,1. Bosque,1200172.689586
+col2,e07,2008,2. Vegetación herbácea y arbustiva,973130.560126
+col2,e07,2008,3. Agropecuario,381081.548353
+col2,e07,2008,4. No Vegetado,814534.579264
+col2,e07,2008,5. Cuerpo de agua,169093.968590
+col2,e07,2009,1. Bosque,1205428.755809
+col2,e07,2009,2. Vegetación herbácea y arbustiva,945266.320561
+col2,e07,2009,3. Agropecuario,392259.922351
+col2,e07,2009,4. No Vegetado,823659.228215
+col2,e07,2009,5. Cuerpo de agua,171399.118983
+col2,e07,2010,1. Bosque,1166304.406530
+col2,e07,2010,2. Vegetación herbácea y arbustiva,994158.440819
+col2,e07,2010,3. Agropecuario,375603.291439
+col2,e07,2010,4. No Vegetado,825697.844382
+col2,e07,2010,5. Cuerpo de agua,176249.362750
+col2,e07,2011,1. Bosque,1189559.513411
+col2,e07,2011,2. Vegetación herbácea y arbustiva,953058.946628
+col2,e07,2011,3. Agropecuario,389854.929203
+col2,e07,2011,4. No Vegetado,765440.707822
+col2,e07,2011,5. Cuerpo de agua,240099.248857
+col2,e07,2012,1. Bosque,1189816.667780
+col2,e07,2012,2. Vegetación herbácea y arbustiva,982275.057731
+col2,e07,2012,3. Agropecuario,373664.302185
+col2,e07,2012,4. No Vegetado,765263.043389
+col2,e07,2012,5. Cuerpo de agua,226994.274833
+col2,e07,2013,1. Bosque,1201777.789520
+col2,e07,2013,2. Vegetación herbácea y arbustiva,983493.231796
+col2,e07,2013,3. Agropecuario,370377.042778
+col2,e07,2013,4. No Vegetado,778563.637979
+col2,e07,2013,5. Cuerpo de agua,203801.643842
+col2,e07,2014,1. Bosque,1180959.732567
+col2,e07,2014,2. Vegetación herbácea y arbustiva,979569.179885
+col2,e07,2014,3. Agropecuario,398232.654385
+col2,e07,2014,4. No Vegetado,736557.608379
+col2,e07,2014,5. Cuerpo de agua,242694.170702
+col2,e07,2015,1. Bosque,1192152.524978
+col2,e07,2015,2. Vegetación herbácea y arbustiva,1008580.182513
+col2,e07,2015,3. Agropecuario,377505.132515
+col2,e07,2015,4. No Vegetado,757583.562705
+col2,e07,2015,5. Cuerpo de agua,202191.943205
+col2,e07,2016,1. Bosque,1154421.887040
+col2,e07,2016,2. Vegetación herbácea y arbustiva,1035855.012242
+col2,e07,2016,3. Agropecuario,394608.101451
+col2,e07,2016,4. No Vegetado,776716.850695
+col2,e07,2016,5. Cuerpo de agua,176411.494492
+col2,e07,2017,1. Bosque,1154802.282460
+col2,e07,2017,2. Vegetación herbácea y arbustiva,1052770.054408
+col2,e07,2017,3. Agropecuario,375030.879898
+col2,e07,2017,4. No Vegetado,719692.158448
+col2,e07,2017,5. Cuerpo de agua,235717.970701
+col2,e07,2018,1. Bosque,1152666.981405
+col2,e07,2018,2. Vegetación herbácea y arbustiva,1061681.546655
+col2,e07,2018,3. Agropecuario,381157.685606
+col2,e07,2018,4. No Vegetado,674319.560631
+col2,e07,2018,5. Cuerpo de agua,268187.571623
+col2,e07,2019,1. Bosque,1171489.050667
+col2,e07,2019,2. Vegetación herbácea y arbustiva,1053190.155887
+col2,e07,2019,3. Agropecuario,376267.059154
+col2,e07,2019,4. No Vegetado,726547.187884
+col2,e07,2019,5. Cuerpo de agua,210519.892327
+col2,e07,2020,1. Bosque,1152141.807171
+col2,e07,2020,2. Vegetación herbácea y arbustiva,1078358.807561
+col2,e07,2020,3. Agropecuario,382178.676021
+col2,e07,2020,4. No Vegetado,721637.716378
+col2,e07,2020,5. Cuerpo de agua,203696.338786
+col2,e07,2021,1. Bosque,1165475.307583
+col2,e07,2021,2. Vegetación herbácea y arbustiva,1064573.519398
+col2,e07,2021,3. Agropecuario,379435.284923
+col2,e07,2021,4. No Vegetado,725677.049940
+col2,e07,2021,5. Cuerpo de agua,202852.184076
+col2,e07,2022,1. Bosque,1175777.183560
+col2,e07,2022,2. Vegetación herbácea y arbustiva,1056242.260181
+col2,e07,2022,3. Agropecuario,374599.787039
+col2,e07,2022,4. No Vegetado,732881.228307
+col2,e07,2022,5. Cuerpo de agua,198512.886833
+col2,e07,2023,1. Bosque,1170076.825687
+col2,e07,2023,2. Vegetación herbácea y arbustiva,1071447.481466
+col2,e07,2023,3. Agropecuario,358768.375108
+col2,e07,2023,4. No Vegetado,729579.863100
+col2,e07,2023,5. Cuerpo de agua,208140.800557
+col2,e07,2024,1. Bosque,1151875.011966
+col2,e07,2024,2. Vegetación herbácea y arbustiva,1086196.144217
+col2,e07,2024,3. Agropecuario,349119.455788
+col2,e07,2024,4. No Vegetado,752616.313347
+col2,e07,2024,5. Cuerpo de agua,198206.420598
+col2,e08,1999,1. Bosque,583033.306994
+col2,e08,1999,2. Vegetación herbácea y arbustiva,1854265.408971
+col2,e08,1999,3. Agropecuario,2746683.185771
+col2,e08,1999,4. No Vegetado,291535.773970
+col2,e08,1999,5. Cuerpo de agua,30966.783394
+col2,e08,2000,1. Bosque,592943.671508
+col2,e08,2000,2. Vegetación herbácea y arbustiva,1839256.760572
+col2,e08,2000,3. Agropecuario,2755927.620818
+col2,e08,2000,4. No Vegetado,288435.707840
+col2,e08,2000,5. Cuerpo de agua,29920.698365
+col2,e08,2001,1. Bosque,619262.775285
+col2,e08,2001,2. Vegetación herbácea y arbustiva,1820834.147264
+col2,e08,2001,3. Agropecuario,2749088.554225
+col2,e08,2001,4. No Vegetado,285831.935499
+col2,e08,2001,5. Cuerpo de agua,31467.046832
+col2,e08,2002,1. Bosque,580190.077751
+col2,e08,2002,2. Vegetación herbácea y arbustiva,1801866.610962
+col2,e08,2002,3. Agropecuario,2809094.416070
+col2,e08,2002,4. No Vegetado,281552.590212
+col2,e08,2002,5. Cuerpo de agua,33780.764110
+col2,e08,2003,1. Bosque,603933.246188
+col2,e08,2003,2. Vegetación herbácea y arbustiva,1795628.908899
+col2,e08,2003,3. Agropecuario,2786547.980850
+col2,e08,2003,4. No Vegetado,290336.300836
+col2,e08,2003,5. Cuerpo de agua,30038.022332
+col2,e08,2004,1. Bosque,631061.412004
+col2,e08,2004,2. Vegetación herbácea y arbustiva,1801417.767656
+col2,e08,2004,3. Agropecuario,2759067.036106
+col2,e08,2004,4. No Vegetado,285318.391392
+col2,e08,2004,5. Cuerpo de agua,29618.346989
+col2,e08,2004,6. No observado,1.504955
+col2,e08,2005,1. Bosque,620000.482610
+col2,e08,2005,2. Vegetación herbácea y arbustiva,1818988.058094
+col2,e08,2005,3. Agropecuario,2752392.894017
+col2,e08,2005,4. No Vegetado,282751.155488
+col2,e08,2005,5. Cuerpo de agua,32351.868893
+col2,e08,2006,1. Bosque,660750.459373
+col2,e08,2006,2. Vegetación herbácea y arbustiva,1792890.625440
+col2,e08,2006,3. Agropecuario,2738610.825659
+col2,e08,2006,4. No Vegetado,283236.112671
+col2,e08,2006,5. Cuerpo de agua,30996.435955
+col2,e08,2007,1. Bosque,677303.263231
+col2,e08,2007,2. Vegetación herbácea y arbustiva,1786123.733476
+col2,e08,2007,3. Agropecuario,2728763.292541
+col2,e08,2007,4. No Vegetado,284491.633489
+col2,e08,2007,5. Cuerpo de agua,29802.536368
+col2,e08,2008,1. Bosque,666824.421212
+col2,e08,2008,2. Vegetación herbácea y arbustiva,1787345.756604
+col2,e08,2008,3. Agropecuario,2739086.377678
+col2,e08,2008,4. No Vegetado,282319.037611
+col2,e08,2008,5. Cuerpo de agua,30908.866002
+col2,e08,2009,1. Bosque,683211.432417
+col2,e08,2009,2. Vegetación herbácea y arbustiva,1789714.689739
+col2,e08,2009,3. Agropecuario,2714801.966961
+col2,e08,2009,4. No Vegetado,286555.357144
+col2,e08,2009,5. Cuerpo de agua,32201.012844
+col2,e08,2010,1. Bosque,702313.085278
+col2,e08,2010,2. Vegetación herbácea y arbustiva,1765371.807977
+col2,e08,2010,3. Agropecuario,2717943.873006
+col2,e08,2010,4. No Vegetado,291048.143364
+col2,e08,2010,5. Cuerpo de agua,29805.969275
+col2,e08,2010,6. No observado,1.580203
+col2,e08,2011,1. Bosque,690234.305730
+col2,e08,2011,2. Vegetación herbácea y arbustiva,1767843.229164
+col2,e08,2011,3. Agropecuario,2728635.778984
+col2,e08,2011,4. No Vegetado,292564.947852
+col2,e08,2011,5. Cuerpo de agua,27206.197375
+col2,e08,2012,1. Bosque,681718.159184
+col2,e08,2012,2. Vegetación herbácea y arbustiva,1734096.193408
+col2,e08,2012,3. Agropecuario,2771427.415587
+col2,e08,2012,4. No Vegetado,289721.542373
+col2,e08,2012,5. Cuerpo de agua,29521.148556
+col2,e08,2013,1. Bosque,720859.582965
+col2,e08,2013,2. Vegetación herbácea y arbustiva,1689531.784919
+col2,e08,2013,3. Agropecuario,2779155.548842
+col2,e08,2013,4. No Vegetado,284666.881677
+col2,e08,2013,5. Cuerpo de agua,32270.660699
+col2,e08,2014,1. Bosque,708282.849012
+col2,e08,2014,2. Vegetación herbácea y arbustiva,1653441.828254
+col2,e08,2014,3. Agropecuario,2831282.944284
+col2,e08,2014,4. No Vegetado,284629.822903
+col2,e08,2014,5. Cuerpo de agua,28847.014643
+col2,e08,2015,1. Bosque,703801.013228
+col2,e08,2015,2. Vegetación herbácea y arbustiva,1649967.478655
+col2,e08,2015,3. Agropecuario,2844143.208291
+col2,e08,2015,4. No Vegetado,281772.171828
+col2,e08,2015,5. Cuerpo de agua,26800.587101
+col2,e08,2016,1. Bosque,683713.962859
+col2,e08,2016,2. Vegetación herbácea y arbustiva,1645464.417090
+col2,e08,2016,3. Agropecuario,2868517.725010
+col2,e08,2016,4. No Vegetado,278661.876367
+col2,e08,2016,5. Cuerpo de agua,30126.477778
+col2,e08,2017,1. Bosque,646993.557056
+col2,e08,2017,2. Vegetación herbácea y arbustiva,1654545.612196
+col2,e08,2017,3. Agropecuario,2893129.897430
+col2,e08,2017,4. No Vegetado,283754.290277
+col2,e08,2017,5. Cuerpo de agua,28061.102143
+col2,e08,2018,1. Bosque,718454.445220
+col2,e08,2018,2. Vegetación herbácea y arbustiva,1653700.801828
+col2,e08,2018,3. Agropecuario,2814614.818771
+col2,e08,2018,4. No Vegetado,290262.393056
+col2,e08,2018,5. Cuerpo de agua,29452.000231
+col2,e08,2019,1. Bosque,730027.304323
+col2,e08,2019,2. Vegetación herbácea y arbustiva,1666017.233083
+col2,e08,2019,3. Agropecuario,2780776.197623
+col2,e08,2019,4. No Vegetado,301658.060363
+col2,e08,2019,5. Cuerpo de agua,28005.663713
+col2,e08,2020,1. Bosque,711780.496870
+col2,e08,2020,2. Vegetación herbácea y arbustiva,1686064.688371
+col2,e08,2020,3. Agropecuario,2776687.555591
+col2,e08,2020,4. No Vegetado,303017.873111
+col2,e08,2020,5. Cuerpo de agua,28933.845160
+col2,e08,2021,1. Bosque,715523.643881
+col2,e08,2021,2. Vegetación herbácea y arbustiva,1684955.035915
+col2,e08,2021,3. Agropecuario,2768272.626173
+col2,e08,2021,4. No Vegetado,307695.873311
+col2,e08,2021,5. Cuerpo de agua,30037.279826
+col2,e08,2022,1. Bosque,700217.805238
+col2,e08,2022,2. Vegetación herbácea y arbustiva,1702270.475892
+col2,e08,2022,3. Agropecuario,2772098.645694
+col2,e08,2022,4. No Vegetado,303440.759214
+col2,e08,2022,5. Cuerpo de agua,28456.773067
+col2,e08,2023,1. Bosque,701386.570380
+col2,e08,2023,2. Vegetación herbácea y arbustiva,1701379.311190
+col2,e08,2023,3. Agropecuario,2771694.838469
+col2,e08,2023,4. No Vegetado,301442.772518
+col2,e08,2023,5. Cuerpo de agua,30580.966545
+col2,e08,2024,1. Bosque,689999.626927
+col2,e08,2024,2. Vegetación herbácea y arbustiva,1698772.256535
+col2,e08,2024,3. Agropecuario,2778791.488676
+col2,e08,2024,4. No Vegetado,305256.509578
+col2,e08,2024,5. Cuerpo de agua,33664.577387
+col2,e09,1999,1. Bosque,488015.373313
+col2,e09,1999,2. Vegetación herbácea y arbustiva,451784.342321
+col2,e09,1999,3. Agropecuario,1819711.321033
+col2,e09,1999,4. No Vegetado,48515.498489
+col2,e09,1999,5. Cuerpo de agua,40091.255285
+col2,e09,2000,1. Bosque,477209.105370
+col2,e09,2000,2. Vegetación herbácea y arbustiva,402698.342065
+col2,e09,2000,3. Agropecuario,1879856.772201
+col2,e09,2000,4. No Vegetado,47687.703788
+col2,e09,2000,5. Cuerpo de agua,40665.867018
+col2,e09,2001,1. Bosque,468533.238166
+col2,e09,2001,2. Vegetación herbácea y arbustiva,397683.675978
+col2,e09,2001,3. Agropecuario,1892495.961826
+col2,e09,2001,4. No Vegetado,47715.234785
+col2,e09,2001,5. Cuerpo de agua,41689.679682
+col2,e09,2002,1. Bosque,500779.647702
+col2,e09,2002,2. Vegetación herbácea y arbustiva,376394.907814
+col2,e09,2002,3. Agropecuario,1881358.917037
+col2,e09,2002,4. No Vegetado,47638.957019
+col2,e09,2002,5. Cuerpo de agua,41945.360869
+col2,e09,2003,1. Bosque,592111.460015
+col2,e09,2003,2. Vegetación herbácea y arbustiva,384965.856359
+col2,e09,2003,3. Agropecuario,1781416.396930
+col2,e09,2003,4. No Vegetado,48342.915022
+col2,e09,2003,5. Cuerpo de agua,41281.162114
+col2,e09,2004,1. Bosque,642189.516296
+col2,e09,2004,2. Vegetación herbácea y arbustiva,368642.944410
+col2,e09,2004,3. Agropecuario,1748168.107411
+col2,e09,2004,4. No Vegetado,47995.335826
+col2,e09,2004,5. Cuerpo de agua,41121.886496
+col2,e09,2005,1. Bosque,605256.107510
+col2,e09,2005,2. Vegetación herbácea y arbustiva,366814.857529
+col2,e09,2005,3. Agropecuario,1786646.867631
+col2,e09,2005,4. No Vegetado,48511.156102
+col2,e09,2005,5. Cuerpo de agua,40888.801667
+col2,e09,2006,1. Bosque,616598.241499
+col2,e09,2006,2. Vegetación herbácea y arbustiva,351544.093384
+col2,e09,2006,3. Agropecuario,1791586.180841
+col2,e09,2006,4. No Vegetado,47784.644132
+col2,e09,2006,5. Cuerpo de agua,40604.630585
+col2,e09,2007,1. Bosque,608661.533310
+col2,e09,2007,2. Vegetación herbácea y arbustiva,341600.902485
+col2,e09,2007,3. Agropecuario,1809710.379451
+col2,e09,2007,4. No Vegetado,47477.956720
+col2,e09,2007,5. Cuerpo de agua,40667.018473
+col2,e09,2008,1. Bosque,635636.998034
+col2,e09,2008,2. Vegetación herbácea y arbustiva,358266.208640
+col2,e09,2008,3. Agropecuario,1765998.944924
+col2,e09,2008,4. No Vegetado,48203.702669
+col2,e09,2008,5. Cuerpo de agua,40011.936167
+col2,e09,2009,1. Bosque,665832.649615
+col2,e09,2009,2. Vegetación herbácea y arbustiva,357249.130178
+col2,e09,2009,3. Agropecuario,1737082.131194
+col2,e09,2009,4. No Vegetado,47647.779301
+col2,e09,2009,5. Cuerpo de agua,40306.100153
+col2,e09,2010,1. Bosque,607546.172875
+col2,e09,2010,2. Vegetación herbácea y arbustiva,331338.461799
+col2,e09,2010,3. Agropecuario,1820224.669129
+col2,e09,2010,4. No Vegetado,48007.375275
+col2,e09,2010,5. Cuerpo de agua,41001.111360
+col2,e09,2011,1. Bosque,548133.257447
+col2,e09,2011,2. Vegetación herbácea y arbustiva,334573.235148
+col2,e09,2011,3. Agropecuario,1876572.600630
+col2,e09,2011,4. No Vegetado,48235.158279
+col2,e09,2011,5. Cuerpo de agua,40603.538937
+col2,e09,2012,1. Bosque,514206.560673
+col2,e09,2012,2. Vegetación herbácea y arbustiva,339976.566098
+col2,e09,2012,3. Agropecuario,1905970.488863
+col2,e09,2012,4. No Vegetado,47158.750080
+col2,e09,2012,5. Cuerpo de agua,40805.424725
+col2,e09,2013,1. Bosque,502212.422641
+col2,e09,2013,2. Vegetación herbácea y arbustiva,351504.441533
+col2,e09,2013,3. Agropecuario,1906129.678810
+col2,e09,2013,4. No Vegetado,47191.076610
+col2,e09,2013,5. Cuerpo de agua,41080.170841
+col2,e09,2014,1. Bosque,532908.710585
+col2,e09,2014,2. Vegetación herbácea y arbustiva,343606.276973
+col2,e09,2014,3. Agropecuario,1882968.609128
+col2,e09,2014,4. No Vegetado,46686.335470
+col2,e09,2014,5. Cuerpo de agua,41947.858283
+col2,e09,2015,1. Bosque,524476.684730
+col2,e09,2015,2. Vegetación herbácea y arbustiva,339061.489661
+col2,e09,2015,3. Agropecuario,1895817.933499
+col2,e09,2015,4. No Vegetado,45560.572898
+col2,e09,2015,5. Cuerpo de agua,43201.109651
+col2,e09,2016,1. Bosque,510037.815642
+col2,e09,2016,2. Vegetación herbácea y arbustiva,344575.293959
+col2,e09,2016,3. Agropecuario,1905606.914555
+col2,e09,2016,4. No Vegetado,45175.535192
+col2,e09,2016,5. Cuerpo de agua,42722.231091
+col2,e09,2017,1. Bosque,528207.612135
+col2,e09,2017,2. Vegetación herbácea y arbustiva,355611.660409
+col2,e09,2017,3. Agropecuario,1876143.784362
+col2,e09,2017,4. No Vegetado,44395.042789
+col2,e09,2017,5. Cuerpo de agua,43759.690743
+col2,e09,2018,1. Bosque,539204.001368
+col2,e09,2018,2. Vegetación herbácea y arbustiva,341243.444473
+col2,e09,2018,3. Agropecuario,1879777.595968
+col2,e09,2018,4. No Vegetado,44632.390050
+col2,e09,2018,5. Cuerpo de agua,43260.358579
+col2,e09,2019,1. Bosque,468058.250030
+col2,e09,2019,2. Vegetación herbácea y arbustiva,379522.830370
+col2,e09,2019,3. Agropecuario,1912098.040723
+col2,e09,2019,4. No Vegetado,44860.685866
+col2,e09,2019,5. Cuerpo de agua,43577.983450
+col2,e09,2020,1. Bosque,425321.153892
+col2,e09,2020,2. Vegetación herbácea y arbustiva,350188.522413
+col2,e09,2020,3. Agropecuario,1983616.724535
+col2,e09,2020,4. No Vegetado,45214.197889
+col2,e09,2020,5. Cuerpo de agua,43777.191709
+col2,e09,2021,1. Bosque,403861.188829
+col2,e09,2021,2. Vegetación herbácea y arbustiva,351390.404503
+col2,e09,2021,3. Agropecuario,2004108.360792
+col2,e09,2021,4. No Vegetado,45674.393027
+col2,e09,2021,5. Cuerpo de agua,43083.443285
+col2,e09,2022,1. Bosque,363776.550498
+col2,e09,2022,2. Vegetación herbácea y arbustiva,380190.166053
+col2,e09,2022,3. Agropecuario,2014955.515608
+col2,e09,2022,4. No Vegetado,45604.891749
+col2,e09,2022,5. Cuerpo de agua,43590.666534
+col2,e09,2023,1. Bosque,386706.158039
+col2,e09,2023,2. Vegetación herbácea y arbustiva,395561.190271
+col2,e09,2023,3. Agropecuario,1976212.476547
+col2,e09,2023,4. No Vegetado,47048.090147
+col2,e09,2023,5. Cuerpo de agua,42589.875434
+col2,e09,2024,1. Bosque,408001.288246
+col2,e09,2024,2. Vegetación herbácea y arbustiva,462159.862620
+col2,e09,2024,3. Agropecuario,1887954.307595
+col2,e09,2024,4. No Vegetado,47961.992701
+col2,e09,2024,5. Cuerpo de agua,42040.339280
+col2,e10,1999,1. Bosque,4667906.902950
+col2,e10,1999,2. Vegetación herbácea y arbustiva,642304.105794
+col2,e10,1999,3. Agropecuario,373170.253265
+col2,e10,1999,4. No Vegetado,746177.093875
+col2,e10,1999,5. Cuerpo de agua,621446.601359
+col2,e10,2000,1. Bosque,4752256.104399
+col2,e10,2000,2. Vegetación herbácea y arbustiva,593984.285473
+col2,e10,2000,3. Agropecuario,349348.733644
+col2,e10,2000,4. No Vegetado,752429.825841
+col2,e10,2000,5. Cuerpo de agua,602986.007883
+col2,e10,2001,1. Bosque,4680548.169814
+col2,e10,2001,2. Vegetación herbácea y arbustiva,625106.697279
+col2,e10,2001,3. Agropecuario,338276.974163
+col2,e10,2001,4. No Vegetado,595850.659911
+col2,e10,2001,5. Cuerpo de agua,811222.456076
+col2,e10,2002,1. Bosque,4694981.947930
+col2,e10,2002,2. Vegetación herbácea y arbustiva,551777.837738
+col2,e10,2002,3. Agropecuario,399932.078316
+col2,e10,2002,4. No Vegetado,551761.799933
+col2,e10,2002,5. Cuerpo de agua,852551.293323
+col2,e10,2003,1. Bosque,4802346.340720
+col2,e10,2003,2. Vegetación herbácea y arbustiva,542422.486814
+col2,e10,2003,3. Agropecuario,336795.594448
+col2,e10,2003,4. No Vegetado,545396.308092
+col2,e10,2003,5. Cuerpo de agua,824044.227173
+col2,e10,2004,1. Bosque,4723344.076934
+col2,e10,2004,2. Vegetación herbácea y arbustiva,603157.074923
+col2,e10,2004,3. Agropecuario,318286.539896
+col2,e10,2004,4. No Vegetado,598642.113812
+col2,e10,2004,5. Cuerpo de agua,807575.151677
+col2,e10,2005,1. Bosque,4835405.884364
+col2,e10,2005,2. Vegetación herbácea y arbustiva,566346.199536
+col2,e10,2005,3. Agropecuario,297106.512172
+col2,e10,2005,4. No Vegetado,613927.640992
+col2,e10,2005,5. Cuerpo de agua,738218.720176
+col2,e10,2006,1. Bosque,4767212.401745
+col2,e10,2006,2. Vegetación herbácea y arbustiva,573372.956057
+col2,e10,2006,3. Agropecuario,348540.132700
+col2,e10,2006,4. No Vegetado,619067.784326
+col2,e10,2006,5. Cuerpo de agua,742811.682416
+col2,e10,2007,1. Bosque,4676696.683225
+col2,e10,2007,2. Vegetación herbácea y arbustiva,626072.702373
+col2,e10,2007,3. Agropecuario,348978.401077
+col2,e10,2007,4. No Vegetado,576436.701855
+col2,e10,2007,5. Cuerpo de agua,822820.468715
+col2,e10,2008,1. Bosque,4762408.382922
+col2,e10,2008,2. Vegetación herbácea y arbustiva,608933.507325
+col2,e10,2008,3. Agropecuario,303494.653068
+col2,e10,2008,4. No Vegetado,549416.195241
+col2,e10,2008,5. Cuerpo de agua,826752.218689
+col2,e10,2009,1. Bosque,4665568.638796
+col2,e10,2009,2. Vegetación herbácea y arbustiva,633162.290791
+col2,e10,2009,3. Agropecuario,343542.792222
+col2,e10,2009,4. No Vegetado,570905.312582
+col2,e10,2009,5. Cuerpo de agua,837825.922851
+col2,e10,2010,1. Bosque,4720081.769931
+col2,e10,2010,2. Vegetación herbácea y arbustiva,562677.038488
+col2,e10,2010,3. Agropecuario,374323.895158
+col2,e10,2010,4. No Vegetado,521270.734747
+col2,e10,2010,5. Cuerpo de agua,872651.518921
+col2,e10,2011,1. Bosque,4718481.986261
+col2,e10,2011,2. Vegetación herbácea y arbustiva,544623.984047
+col2,e10,2011,3. Agropecuario,397605.423923
+col2,e10,2011,4. No Vegetado,588538.063341
+col2,e10,2011,5. Cuerpo de agua,801755.499671
+col2,e10,2012,1. Bosque,4675751.213599
+col2,e10,2012,2. Vegetación herbácea y arbustiva,623432.999793
+col2,e10,2012,3. Agropecuario,356059.775307
+col2,e10,2012,4. No Vegetado,606825.337651
+col2,e10,2012,5. Cuerpo de agua,788935.630895
+col2,e10,2013,1. Bosque,4687519.738540
+col2,e10,2013,2. Vegetación herbácea y arbustiva,592552.487503
+col2,e10,2013,3. Agropecuario,355647.525544
+col2,e10,2013,4. No Vegetado,554644.636700
+col2,e10,2013,5. Cuerpo de agua,860640.568955
+col2,e10,2014,1. Bosque,4688714.278398
+col2,e10,2014,2. Vegetación herbácea y arbustiva,619196.749248
+col2,e10,2014,3. Agropecuario,350358.975557
+col2,e10,2014,4. No Vegetado,589506.369988
+col2,e10,2014,5. Cuerpo de agua,803228.584054
+col2,e10,2015,1. Bosque,4778392.463794
+col2,e10,2015,2. Vegetación herbácea y arbustiva,613897.336194
+col2,e10,2015,3. Agropecuario,296500.690651
+col2,e10,2015,4. No Vegetado,640602.847917
+col2,e10,2015,5. Cuerpo de agua,721611.618690
+col2,e10,2016,1. Bosque,4774450.868546
+col2,e10,2016,2. Vegetación herbácea y arbustiva,627121.304558
+col2,e10,2016,3. Agropecuario,300087.073814
+col2,e10,2016,4. No Vegetado,624900.154647
+col2,e10,2016,5. Cuerpo de agua,724445.555677
+col2,e10,2017,1. Bosque,4795458.122182
+col2,e10,2017,2. Vegetación herbácea y arbustiva,556088.188278
+col2,e10,2017,3. Agropecuario,340855.454344
+col2,e10,2017,4. No Vegetado,533339.936103
+col2,e10,2017,5. Cuerpo de agua,825263.256338
+col2,e10,2018,1. Bosque,4792861.013452
+col2,e10,2018,2. Vegetación herbácea y arbustiva,553874.184375
+col2,e10,2018,3. Agropecuario,304554.421700
+col2,e10,2018,4. No Vegetado,512027.046239
+col2,e10,2018,5. Cuerpo de agua,887688.291477
+col2,e10,2019,1. Bosque,4862701.088514
+col2,e10,2019,2. Vegetación herbácea y arbustiva,521860.612868
+col2,e10,2019,3. Agropecuario,311547.769721
+col2,e10,2019,4. No Vegetado,509061.240104
+col2,e10,2019,5. Cuerpo de agua,845834.246036
+col2,e10,2020,1. Bosque,4961644.012274
+col2,e10,2020,2. Vegetación herbácea y arbustiva,464057.897806
+col2,e10,2020,3. Agropecuario,283174.730344
+col2,e10,2020,4. No Vegetado,471956.927740
+col2,e10,2020,5. Cuerpo de agua,870171.389080
+col2,e10,2021,1. Bosque,4910013.250970
+col2,e10,2021,2. Vegetación herbácea y arbustiva,480479.195861
+col2,e10,2021,3. Agropecuario,319260.971685
+col2,e10,2021,4. No Vegetado,471317.326737
+col2,e10,2021,5. Cuerpo de agua,869934.211989
+col2,e10,2022,1. Bosque,4953514.819457
+col2,e10,2022,2. Vegetación herbácea y arbustiva,463955.637005
+col2,e10,2022,3. Agropecuario,286539.231856
+col2,e10,2022,4. No Vegetado,534065.290426
+col2,e10,2022,5. Cuerpo de agua,812929.978498
+col2,e10,2023,1. Bosque,4975106.851174
+col2,e10,2023,2. Vegetación herbácea y arbustiva,486019.591314
+col2,e10,2023,3. Agropecuario,282145.320414
+col2,e10,2023,4. No Vegetado,525212.952328
+col2,e10,2023,5. Cuerpo de agua,782520.242015
+col2,e10,2024,1. Bosque,4971020.366006
+col2,e10,2024,2. Vegetación herbácea y arbustiva,514944.341156
+col2,e10,2024,3. Agropecuario,253818.345506
+col2,e10,2024,4. No Vegetado,578786.127077
+col2,e10,2024,5. Cuerpo de agua,732435.777494
+col2,e11,1999,1. Bosque,1081581.056708
+col2,e11,1999,2. Vegetación herbácea y arbustiva,170919.627191
+col2,e11,1999,3. Agropecuario,1325253.603936
+col2,e11,1999,4. No Vegetado,21014.766462
+col2,e11,1999,5. Cuerpo de agua,203768.174237
+col2,e11,2000,1. Bosque,1078256.332456
+col2,e11,2000,2. Vegetación herbácea y arbustiva,151766.718486
+col2,e11,2000,3. Agropecuario,1347778.985390
+col2,e11,2000,4. No Vegetado,21131.742564
+col2,e11,2000,5. Cuerpo de agua,203603.449645
+col2,e11,2001,1. Bosque,1075675.580509
+col2,e11,2001,2. Vegetación herbácea y arbustiva,145039.572485
+col2,e11,2001,3. Agropecuario,1357792.981211
+col2,e11,2001,4. No Vegetado,20662.013298
+col2,e11,2001,5. Cuerpo de agua,203367.081035
+col2,e11,2002,1. Bosque,1074273.123271
+col2,e11,2002,2. Vegetación herbácea y arbustiva,118629.240547
+col2,e11,2002,3. Agropecuario,1384456.967571
+col2,e11,2002,4. No Vegetado,21322.351950
+col2,e11,2002,5. Cuerpo de agua,203855.545197
+col2,e11,2003,1. Bosque,1035013.655717
+col2,e11,2003,2. Vegetación herbácea y arbustiva,130994.771402
+col2,e11,2003,3. Agropecuario,1410577.512667
+col2,e11,2003,4. No Vegetado,22116.048407
+col2,e11,2003,5. Cuerpo de agua,203835.240344
+col2,e11,2004,1. Bosque,1019259.943844
+col2,e11,2004,2. Vegetación herbácea y arbustiva,143422.897037
+col2,e11,2004,3. Agropecuario,1414616.321084
+col2,e11,2004,4. No Vegetado,21874.268251
+col2,e11,2004,5. Cuerpo de agua,203363.798323
+col2,e11,2005,1. Bosque,988504.470157
+col2,e11,2005,2. Vegetación herbácea y arbustiva,151551.839876
+col2,e11,2005,3. Agropecuario,1438075.787027
+col2,e11,2005,4. No Vegetado,21395.311986
+col2,e11,2005,5. Cuerpo de agua,203009.819490
+col2,e11,2006,1. Bosque,983676.617222
+col2,e11,2006,2. Vegetación herbácea y arbustiva,154166.736193
+col2,e11,2006,3. Agropecuario,1439845.183877
+col2,e11,2006,4. No Vegetado,21832.461599
+col2,e11,2006,5. Cuerpo de agua,203016.229648
+col2,e11,2007,1. Bosque,990366.325092
+col2,e11,2007,2. Vegetación herbácea y arbustiva,157558.882599
+col2,e11,2007,3. Agropecuario,1430782.439227
+col2,e11,2007,4. No Vegetado,21583.251242
+col2,e11,2007,5. Cuerpo de agua,202246.330375
+col2,e11,2008,1. Bosque,946438.864318
+col2,e11,2008,2. Vegetación herbácea y arbustiva,153643.651134
+col2,e11,2008,3. Agropecuario,1477842.634147
+col2,e11,2008,4. No Vegetado,22214.565470
+col2,e11,2008,5. Cuerpo de agua,202397.513467
+col2,e11,2009,1. Bosque,958578.452533
+col2,e11,2009,2. Vegetación herbácea y arbustiva,151823.036638
+col2,e11,2009,3. Agropecuario,1467647.166658
+col2,e11,2009,4. No Vegetado,22074.418896
+col2,e11,2009,5. Cuerpo de agua,202414.153811
+col2,e11,2010,1. Bosque,907612.745836
+col2,e11,2010,2. Vegetación herbácea y arbustiva,146833.386294
+col2,e11,2010,3. Agropecuario,1522868.252494
+col2,e11,2010,4. No Vegetado,22974.090930
+col2,e11,2010,5. Cuerpo de agua,202248.752986
+col2,e11,2011,1. Bosque,925642.447253
+col2,e11,2011,2. Vegetación herbácea y arbustiva,161760.327804
+col2,e11,2011,3. Agropecuario,1489043.742090
+col2,e11,2011,4. No Vegetado,23500.163635
+col2,e11,2011,5. Cuerpo de agua,202590.547760
+col2,e11,2012,1. Bosque,870466.914373
+col2,e11,2012,2. Vegetación herbácea y arbustiva,167226.628567
+col2,e11,2012,3. Agropecuario,1538545.379571
+col2,e11,2012,4. No Vegetado,23628.700141
+col2,e11,2012,5. Cuerpo de agua,202669.605887
+col2,e11,2013,1. Bosque,871633.041079
+col2,e11,2013,2. Vegetación herbácea y arbustiva,176888.146490
+col2,e11,2013,3. Agropecuario,1526953.908722
+col2,e11,2013,4. No Vegetado,23876.494734
+col2,e11,2013,5. Cuerpo de agua,203185.637516
+col2,e11,2014,1. Bosque,909360.895837
+col2,e11,2014,2. Vegetación herbácea y arbustiva,179081.533965
+col2,e11,2014,3. Agropecuario,1487380.588897
+col2,e11,2014,4. No Vegetado,23787.920430
+col2,e11,2014,5. Cuerpo de agua,202926.289408
+col2,e11,2015,1. Bosque,870542.345061
+col2,e11,2015,2. Vegetación herbácea y arbustiva,196089.038012
+col2,e11,2015,3. Agropecuario,1508565.138843
+col2,e11,2015,4. No Vegetado,24289.887102
+col2,e11,2015,5. Cuerpo de agua,203050.819522
+col2,e11,2016,1. Bosque,870274.551188
+col2,e11,2016,2. Vegetación herbácea y arbustiva,196897.672679
+col2,e11,2016,3. Agropecuario,1508023.853061
+col2,e11,2016,4. No Vegetado,24051.178832
+col2,e11,2016,5. Cuerpo de agua,203289.972777
+col2,e11,2017,1. Bosque,870857.340012
+col2,e11,2017,2. Vegetación herbácea y arbustiva,184752.543183
+col2,e11,2017,3. Agropecuario,1518616.013202
+col2,e11,2017,4. No Vegetado,24780.107508
+col2,e11,2017,5. Cuerpo de agua,203531.224628
+col2,e11,2018,1. Bosque,916132.792167
+col2,e11,2018,2. Vegetación herbácea y arbustiva,154090.703811
+col2,e11,2018,3. Agropecuario,1503932.756375
+col2,e11,2018,4. No Vegetado,24830.473050
+col2,e11,2018,5. Cuerpo de agua,203550.503133
+col2,e11,2019,1. Bosque,859965.353144
+col2,e11,2019,2. Vegetación herbácea y arbustiva,165556.802383
+col2,e11,2019,3. Agropecuario,1548630.465039
+col2,e11,2019,4. No Vegetado,25060.844052
+col2,e11,2019,5. Cuerpo de agua,203323.763923
+col2,e11,2020,1. Bosque,927578.271765
+col2,e11,2020,2. Vegetación herbácea y arbustiva,140367.508080
+col2,e11,2020,3. Agropecuario,1505787.086283
+col2,e11,2020,4. No Vegetado,25913.876538
+col2,e11,2020,5. Cuerpo de agua,202890.485871
+col2,e11,2021,1. Bosque,900700.418682
+col2,e11,2021,2. Vegetación herbácea y arbustiva,168551.196333
+col2,e11,2021,3. Agropecuario,1503607.028125
+col2,e11,2021,4. No Vegetado,26503.762710
+col2,e11,2021,5. Cuerpo de agua,203174.822685
+col2,e11,2022,1. Bosque,871778.194702
+col2,e11,2022,2. Vegetación herbácea y arbustiva,153572.656465
+col2,e11,2022,3. Agropecuario,1547192.654633
+col2,e11,2022,4. No Vegetado,26934.657111
+col2,e11,2022,5. Cuerpo de agua,203059.065623
+col2,e11,2023,1. Bosque,870788.747681
+col2,e11,2023,2. Vegetación herbácea y arbustiva,149888.389319
+col2,e11,2023,3. Agropecuario,1550801.840740
+col2,e11,2023,4. No Vegetado,27981.397773
+col2,e11,2023,5. Cuerpo de agua,203076.853023
+col2,e11,2024,1. Bosque,919407.275413
+col2,e11,2024,2. Vegetación herbácea y arbustiva,143796.547017
+col2,e11,2024,3. Agropecuario,1507859.118266
+col2,e11,2024,4. No Vegetado,28274.439085
+col2,e11,2024,5. Cuerpo de agua,203199.848756
+col2,e12,1999,1. Bosque,631773.164271
+col2,e12,1999,2. Vegetación herbácea y arbustiva,125189.663872
+col2,e12,1999,3. Agropecuario,147761.837834
+col2,e12,1999,4. No Vegetado,7415.855963
+col2,e12,1999,5. Cuerpo de agua,20468.061518
+col2,e12,2000,1. Bosque,640097.116898
+col2,e12,2000,2. Vegetación herbácea y arbustiva,117280.111066
+col2,e12,2000,3. Agropecuario,147596.550407
+col2,e12,2000,4. No Vegetado,7049.953956
+col2,e12,2000,5. Cuerpo de agua,20584.851134
+col2,e12,2001,1. Bosque,642280.531631
+col2,e12,2001,2. Vegetación herbácea y arbustiva,121217.727154
+col2,e12,2001,3. Agropecuario,141299.319818
+col2,e12,2001,4. No Vegetado,7195.955577
+col2,e12,2001,5. Cuerpo de agua,20615.049284
+col2,e12,2002,1. Bosque,639412.406826
+col2,e12,2002,2. Vegetación herbácea y arbustiva,103646.606743
+col2,e12,2002,3. Agropecuario,161627.883432
+col2,e12,2002,4. No Vegetado,6995.865629
+col2,e12,2002,5. Cuerpo de agua,20925.820829
+col2,e12,2003,1. Bosque,638748.878849
+col2,e12,2003,2. Vegetación herbácea y arbustiva,116920.642803
+col2,e12,2003,3. Agropecuario,148664.927393
+col2,e12,2003,4. No Vegetado,7260.607380
+col2,e12,2003,5. Cuerpo de agua,21013.527032
+col2,e12,2004,1. Bosque,643580.095999
+col2,e12,2004,2. Vegetación herbácea y arbustiva,116066.660762
+col2,e12,2004,3. Agropecuario,144942.461277
+col2,e12,2004,4. No Vegetado,7453.857734
+col2,e12,2004,5. Cuerpo de agua,20565.507689
+col2,e12,2005,1. Bosque,639360.072698
+col2,e12,2005,2. Vegetación herbácea y arbustiva,117384.055026
+col2,e12,2005,3. Agropecuario,148010.386162
+col2,e12,2005,4. No Vegetado,7492.514954
+col2,e12,2005,5. Cuerpo de agua,20361.554620
+col2,e12,2006,1. Bosque,636401.152487
+col2,e12,2006,2. Vegetación herbácea y arbustiva,120905.201162
+col2,e12,2006,3. Agropecuario,147395.724533
+col2,e12,2006,4. No Vegetado,7576.812420
+col2,e12,2006,5. Cuerpo de agua,20329.692855
+col2,e12,2007,1. Bosque,633162.176541
+col2,e12,2007,2. Vegetación herbácea y arbustiva,122710.166003
+col2,e12,2007,3. Agropecuario,149413.749954
+col2,e12,2007,4. No Vegetado,7446.725016
+col2,e12,2007,5. Cuerpo de agua,19875.765946
+col2,e12,2008,1. Bosque,629080.634558
+col2,e12,2008,2. Vegetación herbácea y arbustiva,126366.655878
+col2,e12,2008,3. Agropecuario,149502.695409
+col2,e12,2008,4. No Vegetado,7402.555831
+col2,e12,2008,5. Cuerpo de agua,20256.041783
+col2,e12,2009,1. Bosque,638447.818740
+col2,e12,2009,2. Vegetación herbácea y arbustiva,123657.174156
+col2,e12,2009,3. Agropecuario,142914.749615
+col2,e12,2009,4. No Vegetado,7309.513123
+col2,e12,2009,5. Cuerpo de agua,20279.327824
+col2,e12,2010,1. Bosque,625666.898773
+col2,e12,2010,2. Vegetación herbácea y arbustiva,124441.999823
+col2,e12,2010,3. Agropecuario,154055.985414
+col2,e12,2010,4. No Vegetado,7826.044169
+col2,e12,2010,5. Cuerpo de agua,20617.655280
+col2,e12,2011,1. Bosque,629320.383361
+col2,e12,2011,2. Vegetación herbácea y arbustiva,125993.786579
+col2,e12,2011,3. Agropecuario,148462.359079
+col2,e12,2011,4. No Vegetado,7893.126194
+col2,e12,2011,5. Cuerpo de agua,20938.928245
+col2,e12,2012,1. Bosque,601860.004883
+col2,e12,2012,2. Vegetación herbácea y arbustiva,128890.660450
+col2,e12,2012,3. Agropecuario,172637.738911
+col2,e12,2012,4. No Vegetado,8019.806137
+col2,e12,2012,5. Cuerpo de agua,21200.373075
+col2,e12,2013,1. Bosque,606447.230683
+col2,e12,2013,2. Vegetación herbácea y arbustiva,135858.067117
+col2,e12,2013,3. Agropecuario,160684.344173
+col2,e12,2013,4. No Vegetado,8100.327647
+col2,e12,2013,5. Cuerpo de agua,21518.613838
+col2,e12,2014,1. Bosque,626478.674635
+col2,e12,2014,2. Vegetación herbácea y arbustiva,136679.780580
+col2,e12,2014,3. Agropecuario,139608.510799
+col2,e12,2014,4. No Vegetado,7989.929908
+col2,e12,2014,5. Cuerpo de agua,21851.687536
+col2,e12,2015,1. Bosque,618817.619964
+col2,e12,2015,2. Vegetación herbácea y arbustiva,140815.237494
+col2,e12,2015,3. Agropecuario,142999.855062
+col2,e12,2015,4. No Vegetado,7962.849902
+col2,e12,2015,5. Cuerpo de agua,22013.021037
+col2,e12,2016,1. Bosque,615128.264513
+col2,e12,2016,2. Vegetación herbácea y arbustiva,142021.834627
+col2,e12,2016,3. Agropecuario,145180.010436
+col2,e12,2016,4. No Vegetado,7797.257566
+col2,e12,2016,5. Cuerpo de agua,22481.216316
+col2,e12,2017,1. Bosque,616584.968708
+col2,e12,2017,2. Vegetación herbácea y arbustiva,138012.803845
+col2,e12,2017,3. Agropecuario,147560.645158
+col2,e12,2017,4. No Vegetado,7628.982379
+col2,e12,2017,5. Cuerpo de agua,22821.183370
+col2,e12,2018,1. Bosque,628161.355773
+col2,e12,2018,2. Vegetación herbácea y arbustiva,133398.435219
+col2,e12,2018,3. Agropecuario,140878.281303
+col2,e12,2018,4. No Vegetado,7515.023800
+col2,e12,2018,5. Cuerpo de agua,22655.487362
+col2,e12,2019,1. Bosque,610978.100403
+col2,e12,2019,2. Vegetación herbácea y arbustiva,133957.136483
+col2,e12,2019,3. Agropecuario,157468.164510
+col2,e12,2019,4. No Vegetado,7941.130648
+col2,e12,2019,5. Cuerpo de agua,22264.051414
+col2,e12,2020,1. Bosque,619772.946911
+col2,e12,2020,2. Vegetación herbácea y arbustiva,133040.193254
+col2,e12,2020,3. Agropecuario,149584.037396
+col2,e12,2020,4. No Vegetado,8153.883131
+col2,e12,2020,5. Cuerpo de agua,22057.522768
+col2,e12,2021,1. Bosque,620495.393328
+col2,e12,2021,2. Vegetación herbácea y arbustiva,132340.809978
+col2,e12,2021,3. Agropecuario,149209.245135
+col2,e12,2021,4. No Vegetado,8537.525393
+col2,e12,2021,5. Cuerpo de agua,22025.609626
+col2,e12,2022,1. Bosque,617876.321922
+col2,e12,2022,2. Vegetación herbácea y arbustiva,133659.571842
+col2,e12,2022,3. Agropecuario,150389.944551
+col2,e12,2022,4. No Vegetado,8659.386826
+col2,e12,2022,5. Cuerpo de agua,22023.358315
+col2,e12,2023,1. Bosque,611859.834827
+col2,e12,2023,2. Vegetación herbácea y arbustiva,132486.189858
+col2,e12,2023,3. Agropecuario,157398.572530
+col2,e12,2023,4. No Vegetado,8808.368481
+col2,e12,2023,5. Cuerpo de agua,22055.617764
+col2,e12,2024,1. Bosque,619030.060971
+col2,e12,2024,2. Vegetación herbácea y arbustiva,136163.600938
+col2,e12,2024,3. Agropecuario,146530.035324
+col2,e12,2024,4. No Vegetado,8875.908596
+col2,e12,2024,5. Cuerpo de agua,22008.977631
+col2,e13,1999,1. Bosque,1410295.547189
+col2,e13,1999,2. Vegetación herbácea y arbustiva,568612.598970
+col2,e13,1999,3. Agropecuario,7363.179994
+col2,e13,1999,4. No Vegetado,60428.070659
+col2,e13,1999,5. Cuerpo de agua,138159.693452
+col2,e13,2000,1. Bosque,1441273.701300
+col2,e13,2000,2. Vegetación herbácea y arbustiva,541433.873055
+col2,e13,2000,3. Agropecuario,19532.051614
+col2,e13,2000,4. No Vegetado,47388.809792
+col2,e13,2000,5. Cuerpo de agua,135230.654503
+col2,e13,2001,1. Bosque,1429207.744388
+col2,e13,2001,2. Vegetación herbácea y arbustiva,559809.133745
+col2,e13,2001,3. Agropecuario,12824.956448
+col2,e13,2001,4. No Vegetado,45250.094122
+col2,e13,2001,5. Cuerpo de agua,137767.161562
+col2,e13,2002,1. Bosque,1459366.641488
+col2,e13,2002,2. Vegetación herbácea y arbustiva,519546.959009
+col2,e13,2002,3. Agropecuario,29976.210961
+col2,e13,2002,4. No Vegetado,38011.109468
+col2,e13,2002,5. Cuerpo de agua,137958.169339
+col2,e13,2003,1. Bosque,1486014.093482
+col2,e13,2003,2. Vegetación herbácea y arbustiva,512513.507330
+col2,e13,2003,3. Agropecuario,11407.282011
+col2,e13,2003,4. No Vegetado,37460.695713
+col2,e13,2003,5. Cuerpo de agua,137463.511730
+col2,e13,2004,1. Bosque,1409519.599886
+col2,e13,2004,2. Vegetación herbácea y arbustiva,585358.944492
+col2,e13,2004,3. Agropecuario,11527.778171
+col2,e13,2004,4. No Vegetado,39690.619669
+col2,e13,2004,5. Cuerpo de agua,138762.148048
+col2,e13,2005,1. Bosque,1426972.537581
+col2,e13,2005,2. Vegetación herbácea y arbustiva,578507.515378
+col2,e13,2005,3. Agropecuario,4343.827929
+col2,e13,2005,4. No Vegetado,36470.355677
+col2,e13,2005,5. Cuerpo de agua,138564.853702
+col2,e13,2006,1. Bosque,1412357.702412
+col2,e13,2006,2. Vegetación herbácea y arbustiva,582687.557779
+col2,e13,2006,3. Agropecuario,13656.382727
+col2,e13,2006,4. No Vegetado,37795.287725
+col2,e13,2006,5. Cuerpo de agua,138362.159623
+col2,e13,2007,1. Bosque,1399332.671464
+col2,e13,2007,2. Vegetación herbácea y arbustiva,602767.205128
+col2,e13,2007,3. Agropecuario,7499.830235
+col2,e13,2007,4. No Vegetado,35548.697559
+col2,e13,2007,5. Cuerpo de agua,139710.685878
+col2,e13,2008,1. Bosque,1400082.339360
+col2,e13,2008,2. Vegetación herbácea y arbustiva,603284.235499
+col2,e13,2008,3. Agropecuario,10724.770244
+col2,e13,2008,4. No Vegetado,30825.417678
+col2,e13,2008,5. Cuerpo de agua,139942.327487
+col2,e13,2009,1. Bosque,1451455.160344
+col2,e13,2009,2. Vegetación herbácea y arbustiva,542380.141727
+col2,e13,2009,3. Agropecuario,20787.036251
+col2,e13,2009,4. No Vegetado,31639.056069
+col2,e13,2009,5. Cuerpo de agua,138597.695876
+col2,e13,2010,1. Bosque,1401397.836707
+col2,e13,2010,2. Vegetación herbácea y arbustiva,595308.504485
+col2,e13,2010,3. Agropecuario,16268.573271
+col2,e13,2010,4. No Vegetado,32451.450838
+col2,e13,2010,5. Cuerpo de agua,139432.724963
+col2,e13,2011,1. Bosque,1413955.096853
+col2,e13,2011,2. Vegetación herbácea y arbustiva,580343.178263
+col2,e13,2011,3. Agropecuario,19014.649009
+col2,e13,2011,4. No Vegetado,32267.634414
+col2,e13,2011,5. Cuerpo de agua,139278.531726
+col2,e13,2012,1. Bosque,1410968.157232
+col2,e13,2012,2. Vegetación herbácea y arbustiva,592575.512844
+col2,e13,2012,3. Agropecuario,10340.789843
+col2,e13,2012,4. No Vegetado,30931.016034
+col2,e13,2012,5. Cuerpo de agua,140043.614312
+col2,e13,2013,1. Bosque,1395052.370291
+col2,e13,2013,2. Vegetación herbácea y arbustiva,598531.195202
+col2,e13,2013,3. Agropecuario,20394.914559
+col2,e13,2013,4. No Vegetado,30583.801248
+col2,e13,2013,5. Cuerpo de agua,140296.808965
+col2,e13,2014,1. Bosque,1418506.859029
+col2,e13,2014,2. Vegetación herbácea y arbustiva,582583.503579
+col2,e13,2014,3. Agropecuario,15755.213547
+col2,e13,2014,4. No Vegetado,27695.127425
+col2,e13,2014,5. Cuerpo de agua,140318.386686
+col2,e13,2015,1. Bosque,1398584.628196
+col2,e13,2015,2. Vegetación herbácea y arbustiva,610496.786971
+col2,e13,2015,3. Agropecuario,6783.844809
+col2,e13,2015,4. No Vegetado,29925.825708
+col2,e13,2015,5. Cuerpo de agua,139068.004581
+col2,e13,2016,1. Bosque,1430976.679047
+col2,e13,2016,2. Vegetación herbácea y arbustiva,578108.890628
+col2,e13,2016,3. Agropecuario,8319.655739
+col2,e13,2016,4. No Vegetado,29292.684427
+col2,e13,2016,5. Cuerpo de agua,138161.180423
+col2,e13,2017,1. Bosque,1438045.356881
+col2,e13,2017,2. Vegetación herbácea y arbustiva,563691.363500
+col2,e13,2017,3. Agropecuario,16412.383940
+col2,e13,2017,4. No Vegetado,27971.666057
+col2,e13,2017,5. Cuerpo de agua,138738.319887
+col2,e13,2018,1. Bosque,1441614.888194
+col2,e13,2018,2. Vegetación herbácea y arbustiva,555023.478594
+col2,e13,2018,3. Agropecuario,19871.610752
+col2,e13,2018,4. No Vegetado,28810.465584
+col2,e13,2018,5. Cuerpo de agua,139538.647142
+col2,e13,2019,1. Bosque,1427235.973555
+col2,e13,2019,2. Vegetación herbácea y arbustiva,574969.118378
+col2,e13,2019,3. Agropecuario,15442.905921
+col2,e13,2019,4. No Vegetado,27958.898701
+col2,e13,2019,5. Cuerpo de agua,139252.193709
+col2,e13,2020,1. Bosque,1416521.831699
+col2,e13,2020,2. Vegetación herbácea y arbustiva,582638.209357
+col2,e13,2020,3. Agropecuario,17305.860993
+col2,e13,2020,4. No Vegetado,27256.182325
+col2,e13,2020,5. Cuerpo de agua,141137.005891
+col2,e13,2021,1. Bosque,1403954.787397
+col2,e13,2021,2. Vegetación herbácea y arbustiva,597051.117820
+col2,e13,2021,3. Agropecuario,16081.306027
+col2,e13,2021,4. No Vegetado,26386.968912
+col2,e13,2021,5. Cuerpo de agua,141384.910110
+col2,e13,2022,1. Bosque,1364046.021168
+col2,e13,2022,2. Vegetación herbácea y arbustiva,619542.590137
+col2,e13,2022,3. Agropecuario,30988.767170
+col2,e13,2022,4. No Vegetado,27404.493697
+col2,e13,2022,5. Cuerpo de agua,142877.218097
+col2,e13,2023,1. Bosque,1390086.712204
+col2,e13,2023,2. Vegetación herbácea y arbustiva,612881.870526
+col2,e13,2023,3. Agropecuario,13506.687306
+col2,e13,2023,4. No Vegetado,27898.010243
+col2,e13,2023,5. Cuerpo de agua,140485.809986
+col2,e13,2024,1. Bosque,1399905.323238
+col2,e13,2024,2. Vegetación herbácea y arbustiva,609380.058338
+col2,e13,2024,3. Agropecuario,6515.091881
+col2,e13,2024,4. No Vegetado,29579.337412
+col2,e13,2024,5. Cuerpo de agua,139479.279398
+col2,e14,1999,1. Bosque,236913.190101
+col2,e14,1999,2. Vegetación herbácea y arbustiva,2079054.967098
+col2,e14,1999,3. Agropecuario,3276.590964
+col2,e14,1999,4. No Vegetado,257202.067496
+col2,e14,1999,5. Cuerpo de agua,262416.790236
+col2,e14,2000,1. Bosque,240018.632942
+col2,e14,2000,2. Vegetación herbácea y arbustiva,2107130.044222
+col2,e14,2000,3. Agropecuario,1957.036100
+col2,e14,2000,4. No Vegetado,225142.330190
+col2,e14,2000,5. Cuerpo de agua,264615.562442
+col2,e14,2001,1. Bosque,241019.812704
+col2,e14,2001,2. Vegetación herbácea y arbustiva,2088736.998653
+col2,e14,2001,3. Agropecuario,2014.105652
+col2,e14,2001,4. No Vegetado,200667.420318
+col2,e14,2001,5. Cuerpo de agua,306425.268571
+col2,e14,2002,1. Bosque,246264.899993
+col2,e14,2002,2. Vegetación herbácea y arbustiva,2090632.282262
+col2,e14,2002,3. Agropecuario,2691.716811
+col2,e14,2002,4. No Vegetado,190630.229748
+col2,e14,2002,5. Cuerpo de agua,308644.477085
+col2,e14,2003,1. Bosque,245460.297798
+col2,e14,2003,2. Vegetación herbácea y arbustiva,2093891.069672
+col2,e14,2003,3. Agropecuario,3124.726767
+col2,e14,2003,4. No Vegetado,189807.177701
+col2,e14,2003,5. Cuerpo de agua,306580.333958
+col2,e14,2004,1. Bosque,243455.359492
+col2,e14,2004,2. Vegetación herbácea y arbustiva,2107315.159160
+col2,e14,2004,3. Agropecuario,3507.898134
+col2,e14,2004,4. No Vegetado,184710.775363
+col2,e14,2004,5. Cuerpo de agua,299874.413750
+col2,e14,2005,1. Bosque,245236.752242
+col2,e14,2005,2. Vegetación herbácea y arbustiva,2112328.433987
+col2,e14,2005,3. Agropecuario,2688.855515
+col2,e14,2005,4. No Vegetado,187129.717015
+col2,e14,2005,5. Cuerpo de agua,291479.847135
+col2,e14,2006,1. Bosque,248043.316780
+col2,e14,2006,2. Vegetación herbácea y arbustiva,2113199.523199
+col2,e14,2006,3. Agropecuario,2668.946846
+col2,e14,2006,4. No Vegetado,182292.246296
+col2,e14,2006,5. Cuerpo de agua,292659.572777
+col2,e14,2007,1. Bosque,245630.410664
+col2,e14,2007,2. Vegetación herbácea y arbustiva,2112492.394687
+col2,e14,2007,3. Agropecuario,3443.994883
+col2,e14,2007,4. No Vegetado,178249.006409
+col2,e14,2007,5. Cuerpo de agua,299047.799255
+col2,e14,2008,1. Bosque,244009.412443
+col2,e14,2008,2. Vegetación herbácea y arbustiva,2112714.003216
+col2,e14,2008,3. Agropecuario,2703.617213
+col2,e14,2008,4. No Vegetado,186604.570276
+col2,e14,2008,5. Cuerpo de agua,292832.002749
+col2,e14,2009,1. Bosque,244106.229462
+col2,e14,2009,2. Vegetación herbácea y arbustiva,2108827.325591
+col2,e14,2009,3. Agropecuario,2961.740850
+col2,e14,2009,4. No Vegetado,179699.859796
+col2,e14,2009,5. Cuerpo de agua,303268.450201
+col2,e14,2010,1. Bosque,247259.685191
+col2,e14,2010,2. Vegetación herbácea y arbustiva,2103346.774714
+col2,e14,2010,3. Agropecuario,3074.696287
+col2,e14,2010,4. No Vegetado,180606.999745
+col2,e14,2010,5. Cuerpo de agua,304575.449960
+col2,e14,2011,1. Bosque,246635.788177
+col2,e14,2011,2. Vegetación herbácea y arbustiva,2103284.415346
+col2,e14,2011,3. Agropecuario,3705.510565
+col2,e14,2011,4. No Vegetado,186727.615250
+col2,e14,2011,5. Cuerpo de agua,298510.276557
+col2,e14,2012,1. Bosque,245703.061392
+col2,e14,2012,2. Vegetación herbácea y arbustiva,2106572.849909
+col2,e14,2012,3. Agropecuario,2254.697744
+col2,e14,2012,4. No Vegetado,187611.475691
+col2,e14,2012,5. Cuerpo de agua,296721.521160
+col2,e14,2013,1. Bosque,240007.237741
+col2,e14,2013,2. Vegetación herbácea y arbustiva,2110922.466481
+col2,e14,2013,3. Agropecuario,2002.070381
+col2,e14,2013,4. No Vegetado,187798.911167
+col2,e14,2013,5. Cuerpo de agua,298132.920128
+col2,e14,2014,1. Bosque,238505.065138
+col2,e14,2014,2. Vegetación herbácea y arbustiva,2113380.615993
+col2,e14,2014,3. Agropecuario,2636.070670
+col2,e14,2014,4. No Vegetado,193426.383730
+col2,e14,2014,5. Cuerpo de agua,290915.470366
+col2,e14,2015,1. Bosque,239061.153994
+col2,e14,2015,2. Vegetación herbácea y arbustiva,2117219.622474
+col2,e14,2015,3. Agropecuario,2361.627910
+col2,e14,2015,4. No Vegetado,194436.502149
+col2,e14,2015,5. Cuerpo de agua,285784.699371
+col2,e14,2016,1. Bosque,238321.075457
+col2,e14,2016,2. Vegetación herbácea y arbustiva,2124934.075576
+col2,e14,2016,3. Agropecuario,2356.610957
+col2,e14,2016,4. No Vegetado,187070.540344
+col2,e14,2016,5. Cuerpo de agua,286181.303563
+col2,e14,2017,1. Bosque,235406.999539
+col2,e14,2017,2. Vegetación herbácea y arbustiva,2115397.837052
+col2,e14,2017,3. Agropecuario,3534.830698
+col2,e14,2017,4. No Vegetado,192421.921637
+col2,e14,2017,5. Cuerpo de agua,292102.016968
+col2,e14,2018,1. Bosque,240137.890144
+col2,e14,2018,2. Vegetación herbácea y arbustiva,2101328.806151
+col2,e14,2018,3. Agropecuario,3238.424332
+col2,e14,2018,4. No Vegetado,197441.582778
+col2,e14,2018,5. Cuerpo de agua,296716.902493
+col2,e14,2019,1. Bosque,246623.610014
+col2,e14,2019,2. Vegetación herbácea y arbustiva,2080373.698980
+col2,e14,2019,3. Agropecuario,5453.838161
+col2,e14,2019,4. No Vegetado,208889.904415
+col2,e14,2019,5. Cuerpo de agua,297522.554328
+col2,e14,2020,1. Bosque,250494.854780
+col2,e14,2020,2. Vegetación herbácea y arbustiva,2072166.869477
+col2,e14,2020,3. Agropecuario,4251.943293
+col2,e14,2020,4. No Vegetado,222373.897173
+col2,e14,2020,5. Cuerpo de agua,289576.041173
+col2,e14,2021,1. Bosque,255139.246430
+col2,e14,2021,2. Vegetación herbácea y arbustiva,2054235.400218
+col2,e14,2021,3. Agropecuario,4671.809264
+col2,e14,2021,4. No Vegetado,230764.154496
+col2,e14,2021,5. Cuerpo de agua,294052.995491
+col2,e14,2022,1. Bosque,255843.629170
+col2,e14,2022,2. Vegetación herbácea y arbustiva,2058449.317473
+col2,e14,2022,3. Agropecuario,4281.466336
+col2,e14,2022,4. No Vegetado,245564.144067
+col2,e14,2022,5. Cuerpo de agua,274725.048850
+col2,e14,2023,1. Bosque,259202.085859
+col2,e14,2023,2. Vegetación herbácea y arbustiva,2044842.085943
+col2,e14,2023,3. Agropecuario,4191.802769
+col2,e14,2023,4. No Vegetado,251739.648819
+col2,e14,2023,5. Cuerpo de agua,278887.982505
+col2,e14,2024,1. Bosque,257425.644938
+col2,e14,2024,2. Vegetación herbácea y arbustiva,2036014.493888
+col2,e14,2024,3. Agropecuario,4748.121746
+col2,e14,2024,4. No Vegetado,270983.989287
+col2,e14,2024,5. Cuerpo de agua,269691.356036
+col2,e15,1999,1. Bosque,3859579.580641
+col2,e15,1999,2. Vegetación herbácea y arbustiva,5196053.815445
+col2,e15,1999,3. Agropecuario,24429.305739
+col2,e15,1999,4. No Vegetado,2272950.117757
+col2,e15,1999,5. Cuerpo de agua,4039368.835583
+col2,e15,2000,1. Bosque,3860217.830297
+col2,e15,2000,2. Vegetación herbácea y arbustiva,5175668.104752
+col2,e15,2000,3. Agropecuario,20717.494837
+col2,e15,2000,4. No Vegetado,2285426.432986
+col2,e15,2000,5. Cuerpo de agua,4050351.792292
+col2,e15,2001,1. Bosque,3990204.809574
+col2,e15,2001,2. Vegetación herbácea y arbustiva,4858090.187543
+col2,e15,2001,3. Agropecuario,15889.244155
+col2,e15,2001,4. No Vegetado,2227597.122296
+col2,e15,2001,5. Cuerpo de agua,4300600.291593
+col2,e15,2002,1. Bosque,4053260.480025
+col2,e15,2002,2. Vegetación herbácea y arbustiva,4724336.428195
+col2,e15,2002,3. Agropecuario,13345.441117
+col2,e15,2002,4. No Vegetado,2251350.517197
+col2,e15,2002,5. Cuerpo de agua,4350088.788628
+col2,e15,2003,1. Bosque,4073262.969289
+col2,e15,2003,2. Vegetación herbácea y arbustiva,4819128.788613
+col2,e15,2003,3. Agropecuario,8886.573406
+col2,e15,2003,4. No Vegetado,2260924.414191
+col2,e15,2003,5. Cuerpo de agua,4230178.909661
+col2,e15,2004,1. Bosque,4073860.529133
+col2,e15,2004,2. Vegetación herbácea y arbustiva,5103838.743656
+col2,e15,2004,3. Agropecuario,13145.297885
+col2,e15,2004,4. No Vegetado,2067467.374290
+col2,e15,2004,5. Cuerpo de agua,4134069.710200
+col2,e15,2005,1. Bosque,4095858.254295
+col2,e15,2005,2. Vegetación herbácea y arbustiva,5194089.858163
+col2,e15,2005,3. Agropecuario,6981.281141
+col2,e15,2005,4. No Vegetado,2011994.721490
+col2,e15,2005,5. Cuerpo de agua,4083457.540073
+col2,e15,2006,1. Bosque,4132866.493814
+col2,e15,2006,2. Vegetación herbácea y arbustiva,5107114.872382
+col2,e15,2006,3. Agropecuario,7565.828859
+col2,e15,2006,4. No Vegetado,1996895.746240
+col2,e15,2006,5. Cuerpo de agua,4147938.713869
+col2,e15,2007,1. Bosque,4064407.526955
+col2,e15,2007,2. Vegetación herbácea y arbustiva,5151744.008896
+col2,e15,2007,3. Agropecuario,14161.042538
+col2,e15,2007,4. No Vegetado,1889355.689725
+col2,e15,2007,5. Cuerpo de agua,4272713.387049
+col2,e15,2008,1. Bosque,4038081.349188
+col2,e15,2008,2. Vegetación herbácea y arbustiva,5037011.783686
+col2,e15,2008,3. Agropecuario,8953.197216
+col2,e15,2008,4. No Vegetado,2074386.487643
+col2,e15,2008,5. Cuerpo de agua,4233948.837431
+col2,e15,2009,1. Bosque,4133166.172769
+col2,e15,2009,2. Vegetación herbácea y arbustiva,4905305.320090
+col2,e15,2009,3. Agropecuario,6790.011239
+col2,e15,2009,4. No Vegetado,2093819.571330
+col2,e15,2009,5. Cuerpo de agua,4253300.579740
+col2,e15,2010,1. Bosque,4099708.913206
+col2,e15,2010,2. Vegetación herbácea y arbustiva,5027442.047041
+col2,e15,2010,3. Agropecuario,7892.696195
+col2,e15,2010,4. No Vegetado,1987567.350791
+col2,e15,2010,5. Cuerpo de agua,4269770.647929
+col2,e15,2011,1. Bosque,4049417.294594
+col2,e15,2011,2. Vegetación herbácea y arbustiva,5030195.706626
+col2,e15,2011,3. Agropecuario,9604.811022
+col2,e15,2011,4. No Vegetado,2063802.789162
+col2,e15,2011,5. Cuerpo de agua,4239361.053756
+col2,e15,2012,1. Bosque,4023135.976886
+col2,e15,2012,2. Vegetación herbácea y arbustiva,5273447.264752
+col2,e15,2012,3. Agropecuario,8555.095215
+col2,e15,2012,4. No Vegetado,1815533.474830
+col2,e15,2012,5. Cuerpo de agua,4271709.843482
+col2,e15,2013,1. Bosque,3923705.977202
+col2,e15,2013,2. Vegetación herbácea y arbustiva,5454435.153620
+col2,e15,2013,3. Agropecuario,8870.476400
+col2,e15,2013,4. No Vegetado,1720211.025088
+col2,e15,2013,5. Cuerpo de agua,4285159.022853
+col2,e15,2014,1. Bosque,3956746.992821
+col2,e15,2014,2. Vegetación herbácea y arbustiva,5507217.460004
+col2,e15,2014,3. Agropecuario,13336.276646
+col2,e15,2014,4. No Vegetado,1672673.498418
+col2,e15,2014,5. Cuerpo de agua,4242407.427277
+col2,e15,2015,1. Bosque,3975336.077895
+col2,e15,2015,2. Vegetación herbácea y arbustiva,5619398.843682
+col2,e15,2015,3. Agropecuario,10101.830235
+col2,e15,2015,4. No Vegetado,1650487.841009
+col2,e15,2015,5. Cuerpo de agua,4137057.062346
+col2,e15,2016,1. Bosque,4025339.215227
+col2,e15,2016,2. Vegetación herbácea y arbustiva,5536951.026425
+col2,e15,2016,3. Agropecuario,11577.987414
+col2,e15,2016,4. No Vegetado,1740514.508648
+col2,e15,2016,5. Cuerpo de agua,4077998.917447
+col2,e15,2017,1. Bosque,4059728.872313
+col2,e15,2017,2. Vegetación herbácea y arbustiva,5529934.314389
+col2,e15,2017,3. Agropecuario,6792.217246
+col2,e15,2017,4. No Vegetado,1759300.399573
+col2,e15,2017,5. Cuerpo de agua,4036625.851640
+col2,e15,2018,1. Bosque,4198386.156424
+col2,e15,2018,2. Vegetación herbácea y arbustiva,5203120.373805
+col2,e15,2018,3. Agropecuario,6403.048503
+col2,e15,2018,4. No Vegetado,1904100.044351
+col2,e15,2018,5. Cuerpo de agua,4080372.032078
+col2,e15,2019,1. Bosque,4316803.093938
+col2,e15,2019,2. Vegetación herbácea y arbustiva,5147505.765117
+col2,e15,2019,3. Agropecuario,6628.243371
+col2,e15,2019,4. No Vegetado,1847313.815869
+col2,e15,2019,5. Cuerpo de agua,4074130.736865
+col2,e15,2020,1. Bosque,4339860.689169
+col2,e15,2020,2. Vegetación herbácea y arbustiva,4878461.986546
+col2,e15,2020,3. Agropecuario,9539.960545
+col2,e15,2020,4. No Vegetado,2165070.302094
+col2,e15,2020,5. Cuerpo de agua,3999448.716809
+col2,e15,2021,1. Bosque,4384928.453157
+col2,e15,2021,2. Vegetación herbácea y arbustiva,5019837.440783
+col2,e15,2021,3. Agropecuario,14461.772059
+col2,e15,2021,4. No Vegetado,2135133.949052
+col2,e15,2021,5. Cuerpo de agua,3838020.040110
+col2,e15,2022,1. Bosque,4434568.503158
+col2,e15,2022,2. Vegetación herbácea y arbustiva,5071813.389153
+col2,e15,2022,3. Agropecuario,10310.265345
+col2,e15,2022,4. No Vegetado,1990258.422430
+col2,e15,2022,5. Cuerpo de agua,3885431.075077
+col2,e15,2023,1. Bosque,4498498.966375
+col2,e15,2023,2. Vegetación herbácea y arbustiva,4795033.600849
+col2,e15,2023,3. Agropecuario,11047.211511
+col2,e15,2023,4. No Vegetado,2211262.422824
+col2,e15,2023,5. Cuerpo de agua,3876539.453606
+col2,e15,2024,1. Bosque,4499239.532891
+col2,e15,2024,2. Vegetación herbácea y arbustiva,4598550.468353
+col2,e15,2024,3. Agropecuario,11294.960100
+col2,e15,2024,4. No Vegetado,2435767.197636
+col2,e15,2024,5. Cuerpo de agua,3847529.496183
 hmm,e01,1996,1. Bosque,1854.949025
 hmm,e01,1996,2. Vegetación herbácea y arbustiva,2858456.322226
 hmm,e01,1996,3. Agropecuario,7.981727

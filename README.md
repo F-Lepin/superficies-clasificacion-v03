@@ -4,7 +4,7 @@ Calcula la superficie en hectáreas por clase y año de las clasificaciones de c
 
 - tablas CSV y XLSX por ecorregión, por región administrativa y nacional;
 - gráficos de series temporales 1996–2025 por grupo de nivel 1 y sus clases;
-- un visor HTML autocontenido para revisar las series por nivel de la leyenda (1, 2 y 3) y compararlas entre métodos;
+- un visor HTML autocontenido para revisar las series por nivel de la leyenda (1, 2 y 3) y compararlas entre métodos y con la colección 2 (1999–2024);
 - un zip con figuras y tablas, para compartir.
 
 Los resultados de la corrida de noviembre de 2026 ya están en [`resultados/`](resultados/). El visor es [`resultados/visor_superficies_1996_2025.html`](resultados/visor_superficies_1996_2025.html): hay que descargarlo y abrirlo con doble clic en el navegador. Funciona sin internet.
@@ -14,6 +14,7 @@ Los resultados de la corrida de noviembre de 2026 ya están en [`resultados/`](r
 | Dato | Origen |
 |---|---|
 | Rásteres de clasificación, 30 GeoTIFF (6,9 GB) | Carpetas de Drive: [reglas](https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6) y [HMM](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf), ambas con las ecorregiones e01–e15. No se guardan en el repositorio; la etapa `descargar` los baja. |
+| Colección 2, 26 GeoTIFF (3,5 GB) | [Carpeta de Drive](https://drive.google.com/drive/folders/1QJHVL_7k9dA_HO00RRij-ZP-8WFtrCvL): un ráster nacional por año, `classification_1999.tif` a `classification_2024.tif`. Solo para comparar en tablas y visor. |
 | Lista de archivos de Drive | [`datos/drive_manifest.json`](datos/drive_manifest.json) |
 | Leyenda de clases | [`datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx`](datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx) |
 | Regiones administrativas | [`datos/regiones/Regional.shp`](datos/regiones/) (16 regiones y la Zona sin demarcar) |
@@ -40,6 +41,16 @@ Luego, para cada banda, se suman las áreas de los píxeles por clase y por regi
 - **Reclasificación:** algunos códigos del ráster no están en la leyenda y se cuentan como otra clase (`[reclasificacion]` en `config.toml`): 29 como 92, superficie rocosa; 94 como 83, área forestal cosechada; y 99 como 82, bofedales.
 - **Control:** en cada archivo, la suma de todas las clases y el nodata tiene que dar el área total del ráster en todas las bandas; si no, la etapa se detiene.
 - **Nacional:** es la suma de ecorregiones. Los píxeles clasificados de ecorregiones distintas no se repiten.
+
+### Colección 2
+
+La colección 2 (`col2` en `config.toml`, tipo `anual`) se cuenta sobre el mismo territorio que la version 03, para que la comparación sea solo de clasificación:
+
+- **Huella de cada ecorregión:** son los píxeles con dato en alguna banda de reglas o de HMM. Se guarda en `trabajo/huellas/` y se reutiliza.
+- **Misma grilla:** los rásteres de la colección 2 tienen la misma resolución y están alineados con los de ecorregión, así que se leen por ventana, sin remuestrear. Si no lo estuvieran, la etapa se detiene.
+- **Mismo cálculo:** área elipsoidal por fila, región por centro del píxel y el mismo control de área. El parcial queda como `trabajo/parciales/col2_eNN.csv`.
+- **Códigos propios:** 59 y 60 se cuentan como 3, bosque (`reclasificacion` dentro de `[metodos.col2]`); después se aplica la reclasificación general.
+- **Solo años y clases en común:** la colección 2 tiene 1999–2024. No separa humedales, agricultura ni silvicultura en subclases (usa 11, 18 y 9), así que se compara en los niveles 1 y 2. En el nivel 3 del visor no aparece.
 
 ## Uso
 
@@ -68,7 +79,7 @@ python -m superficies todo          # todas, en orden
 
 Opciones útiles:
 
-- `--metodo reglas` o `--metodo hmm` limita `descargar` y `calcular` a un método.
+- `--metodo reglas`, `--metodo hmm` o `--metodo col2` limita `descargar` y `calcular` a un método. `col2` necesita los rásteres de reglas o HMM para la huella.
 - `--eco e06` limita `calcular` a una ecorregión; se puede repetir.
 - `--forzar` recalcula aunque el parcial ya exista.
 - `--procesos N` define los rásteres que se procesan en paralelo.
@@ -93,7 +104,7 @@ El script pide 4 CPU, 32 GB y 2 horas. La corrida completa de los 30 rásteres t
 Si los GeoTIFF ya están descargados en otra parte, crea un enlace en vez de copiarlos:
 
 ```bash
-ln -s /ruta/con/carpetas datos/rasters   # debe contener reglas_version_03/ y hmm_version_03/
+ln -s /ruta/con/carpetas datos/rasters   # debe contener reglas_version_03/, hmm_version_03/ y coleccion_02/
 ```
 
 ## Resultados
@@ -107,9 +118,9 @@ ln -s /ruta/con/carpetas datos/rasters   # debe contener reglas_version_03/ y hm
 | `superficie_por_region_nivel1_anio` | lo mismo agrupado en grupos de nivel 1 |
 | `superficie_nacional_por_clase_anio` | método, año, clase, hectáreas (suma de ecorregiones) |
 
-Las tablas traen todas las bandas (1996–2026). Las figuras y el visor usan 1996–2025 (`[graficos]` en `config.toml`).
+Las tablas traen todas las bandas (1996–2026) y, con `metodo = col2`, la colección 2 (1999–2024). Las figuras y el visor usan 1996–2025 (`[graficos]` en `config.toml`); en el visor la colección 2 queda en blanco fuera de 1999–2024.
 
-En `resultados/series_temporales_1996_2025/` hay una carpeta por vista (`ecoregion`, `region`, `nacional`), método y unidad. Dentro, `00_grupos_nivel1.png` muestra los grupos de nivel 1, y cada grupo tiene su gráfico desagregado por clase.
+En `resultados/series_temporales_1996_2025/` hay una carpeta por vista (`ecoregion`, `region`, `nacional`), método y unidad. La colección 2 no tiene figuras (`figuras = false`). Dentro, `00_grupos_nivel1.png` muestra los grupos de nivel 1, y cada grupo tiene su gráfico desagregado por clase.
 
 ## Advertencias
 
@@ -120,12 +131,13 @@ En `resultados/series_temporales_1996_2025/` hay una carpeta por vista (`ecoregi
 ## Estructura
 
 ```
-config.toml              rutas, métodos, regiones, período de gráficos, reclasificación
+config.toml              rutas, métodos y colección 2, regiones, período de gráficos, reclasificación
 environment.yml          entorno conda
 datos/                   leyenda, regiones y lista de archivos de Drive
 superficies/             código (python -m superficies)
   area.py                área elipsoidal del píxel
   calcular.py            lectura de rásteres y suma por región y clase
+  anual.py               colección 2: huella de ecorregiones y suma por región y clase
   tablas.py              tablas CSV y XLSX
   series.py              series compartidas por figuras y visor
   figuras.py, visor.py   gráficos PNG y visor HTML

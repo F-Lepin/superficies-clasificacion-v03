@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 
 import plotly
@@ -34,7 +35,7 @@ def datos_visor(config: Config) -> dict:
             "corto": CORTO[clave],
             "unidades": [{"clave": u.clave, "etiqueta": u.etiqueta, "metodos": u.metodos} for u in vista.unidades],
             "valores": {
-                f"{m}|{u}|{p}": [round(v, 1) for v in valores]
+                f"{m}|{u}|{p}": [None if math.isnan(v) else round(v, 1) for v in valores]
                 for (m, u, p), valores in vista.valores.items()
             },
         }
@@ -49,6 +50,19 @@ def datos_visor(config: Config) -> dict:
         )
     if sin:
         partes_pie.append(f"Los códigos {', '.join(map(str, sin.ids))} no tienen nombre en la leyenda.")
+    for m in metodos:
+        propia = config.metodos[m].reclasificacion
+        if propia:
+            partes_pie.append(
+                f"En {config.metodos[m].nombre_visible}, además: "
+                + ", ".join(f"{o} se contó como {d}" for o, d in propia.items()) + "."
+            )
+    anuales = [config.metodos[m].nombre_visible for m in metodos if config.metodos[m].tipo == "anual"]
+    if anuales:
+        partes_pie.append(
+            f"{' y '.join(anuales)} se contó dentro de la huella de las ecorregiones de los otros métodos, "
+            "sobre la misma grilla."
+        )
     partes_pie.append(
         "La vista nacional suma ecorregiones. Cada píxel se asignó a la región administrativa que cubre su centro."
     )
@@ -57,7 +71,8 @@ def datos_visor(config: Config) -> dict:
         "pie": " ".join(partes_pie),
         "anios": anios,
         "metodos": metodos,
-        "etiquetas_metodo": {m: ("HMM" if m == "hmm" else m.capitalize()) for m in metodos},
+        "etiquetas_metodo": {m: config.metodos[m].nombre_visible for m in metodos},
+        "periodos": {m: list(p) for m, p in datos["periodos"].items() if m in metodos},
         "grupos": [grupo(g) for g in datos["grupos"]],
         "sin_leyenda": grupo(sin) if sin else None,
         "clases": {

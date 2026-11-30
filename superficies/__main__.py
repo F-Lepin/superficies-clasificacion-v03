@@ -10,7 +10,7 @@ import argparse
 import time
 from pathlib import Path
 
-from . import calcular, config, descargar, empaquetar, figuras, tablas, visor
+from . import anual, calcular, config, descargar, empaquetar, figuras, tablas, visor
 
 ETAPAS = ["descargar", "calcular", "tablas", "figuras", "visor", "empaquetar"]
 
@@ -39,6 +39,7 @@ def main() -> None:
             descargar.ejecutar(cfg, args.metodo)
         elif etapa == "calcular":
             calcular.ejecutar(cfg, args.metodo, args.eco, args.forzar, args.procesos)
+            anual.ejecutar(cfg, args.metodo, args.eco, args.forzar, args.procesos)
         elif etapa == "tablas":
             tablas.ejecutar(cfg)
         elif etapa == "figuras":
