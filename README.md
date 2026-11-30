@@ -37,7 +37,7 @@ donde \(a\) es el semieje mayor y \(e\) la excentricidad de WGS84. El resultado 
 Luego, para cada banda, se suman las áreas de los píxeles por clase y por región. Además:
 
 - **Región administrativa:** el shapefile se rasteriza sobre la grilla de cada ráster y cada píxel va a la región que contiene su centro. Lo que no cae en ningún polígono queda como `Fuera de las regiones administrativas` (codregion −1).
-- **Reclasificación:** el código 94 del ráster se cuenta como 83, área forestal cosechada (`[reclasificacion]` en `config.toml`).
+- **Reclasificación:** algunos códigos del ráster no están en la leyenda y se cuentan como otra clase (`[reclasificacion]` en `config.toml`): 29 como 92, superficie rocosa; 94 como 83, área forestal cosechada; y 99 como 82, bofedales.
 - **Control:** en cada archivo, la suma de todas las clases y el nodata tiene que dar el área total del ráster en todas las bandas; si no, la etapa se detiene.
 - **Nacional:** es la suma de ecorregiones. Los píxeles clasificados de ecorregiones distintas no se repiten.
 
@@ -114,7 +114,6 @@ En `resultados/series_temporales_1996_2025/` hay una carpeta por vista (`ecoregi
 ## Advertencias
 
 - **HMM no tiene ecorregión 15.** Aysén, Magallanes y el total nacional de HMM cubren menos territorio que los de reglas. El visor y el `LEEME.txt` de las figuras lo avisan donde aplica.
-- **Códigos 29 y 99:** aparecen en los rásteres y la leyenda no los nombra. Se reportan como `pixel 29 sin leyenda` y `pixel 99 sin leyenda`.
 - **Bandas `y2026`:** están en todos los rásteres y entran en las tablas, no en las figuras.
 - **Límites regionales:** cada píxel de borde va entero a una región. En la Región Metropolitana el peor caso es cerca de 0,09 % de su superficie.
 - **Exactitud temática:** las hectáreas reflejan el mapa tal como está clasificado. Para una superficie ajustada por error, con intervalos de confianza, hace falta una evaluación de exactitud con puntos de referencia (Olofsson et al., 2014).

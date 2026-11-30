@@ -3,8 +3,7 @@ ecoregion/, region/ y nacional/ separan reglas y hmm.
 Las regiones van de norte a sur.
 00_grupos_nivel1.png muestra los grupos de nivel 1 con superficie.
 Los otros archivos desagregan cada grupo en las clases que aparecen en el ráster.
-06_sin_leyenda.png reúne los códigos 29, 99, que la leyenda no nombra.
-Reclasificación aplicada: 94 -> 83.
+Reclasificación aplicada: 29 -> 92, 94 -> 83, 99 -> 82.
 Eje vertical en hectáreas. Mha = millones de hectáreas.
 Región de Aysén del Gral.Ibañez del Campo: hmm no tiene e15, así que cubre menos territorio que el otro método.
 Región de Magallanes y Antártica Chilena: hmm no tiene e15, así que cubre menos territorio que el otro método.

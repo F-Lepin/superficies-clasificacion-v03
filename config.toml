@@ -34,4 +34,6 @@ filas_por_bloque = 512
 
 # Código del ráster = código de la leyenda.
 [reclasificacion]
+29 = 92
 94 = 83
+99 = 82
