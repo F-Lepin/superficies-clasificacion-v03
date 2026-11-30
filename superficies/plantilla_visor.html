@@ -42,7 +42,7 @@
 <body>
 <header>
   <h1 id="titulo"></h1>
-  <p>Hectáreas calculadas con el área real de cada píxel sobre el elipsoide WGS84. Elige la vista, la unidad, el método, el nivel de la leyenda y el grupo; el gráfico y la tabla se actualizan. Cada nivel muestra todas sus clases y se puede filtrar por grupo o clase. En nivel 2, Agricultura suma cultivos temporales y perennes; en nivel 3 se separan. Las clases sin subclases, como Pastizal, aparecen igual en los niveles 2 y 3.</p>
+  <p>Hectáreas calculadas con el área real de cada píxel sobre el elipsoide WGS84. Elige la vista, la unidad, el método y el nivel de la leyenda; el gráfico y la tabla se actualizan. Cada nivel muestra todas sus clases y el selector de clase permite ver solo una. En nivel 2, Agricultura suma cultivos temporales y perennes; en nivel 3 se separan. Las clases sin subclases, como Pastizal, aparecen igual en los niveles 2 y 3.</p>
 </header>
 <main>
   <div class="controls">
@@ -50,7 +50,7 @@
     <div><label for="unit">Unidad</label><select id="unit"></select></div>
     <div><label>Método</label><div class="seg" id="method"></div></div>
     <div><label>Nivel</label><div class="seg" id="level"></div></div>
-    <div><label for="group">Grupo o clase</label><select id="group"></select></div>
+    <div><label for="group">Clase</label><select id="group"></select></div>
   </div>
   <div class="note" id="note"></div>
   <div id="chart"></div>
@@ -66,7 +66,7 @@
 const DATA = __DATA__;
 const COMPARE = "comparar";
 const DASHES = ["solid", "dash", "dot", "dashdot"];
-const state = { view: "eco", unit: null, method: DATA.metodos[0], level: 1, group: "", sub: "" };
+const state = { view: "eco", unit: null, method: DATA.metodos[0], level: 1, pick: "" };
 const fmt = new Intl.NumberFormat("es-CL", { maximumFractionDigits: 0 });
 const $ = (id) => document.getElementById(id);
 const metodoLabel = (m) => (m === COMPARE ? "Comparar" : DATA.etiquetas_metodo[m] || m);
@@ -86,12 +86,15 @@ function segmented(container, options, current, onPick) {
 const currentView = () => DATA.vistas[state.view];
 const currentUnit = () => currentView().unidades.find((u) => u.clave === state.unit);
 const allGroups = () => DATA.grupos.concat(DATA.sin_leyenda ? [DATA.sin_leyenda] : []);
-const currentGroup = () => allGroups().find((g) => g.slug === state.group);
-// Sin grupo elegido, los niveles 2 y 3 muestran todas las clases.
-const selectedGroups = () => (state.group ? [currentGroup()] : allGroups());
-const currentSub = () => (state.sub ? currentGroup().nivel2.find((s) => s.slug === state.sub) : null);
-// Una clase de nivel 2 se puede abrir si tiene subclases presentes, no solo su propio código.
-const hasDetail = (sub) => sub.ids.some((id) => `c${id}` !== sub.slug);
+// Categorías de cada nivel. El nivel 3 es el mayor detalle: las clases sin subclases (p. ej. Pastizal) siguen en él.
+function categories(level) {
+  if (level === 1) return allGroups().map((g) => ({ key: g.slug, name: g.nombre, color: g.color, ids: g.ids }));
+  if (level === 2) {
+    return allGroups().flatMap((g) => g.nivel2).map((s) => ({ key: s.slug, name: s.nombre, color: s.color, ids: s.ids }));
+  }
+  return allGroups().flatMap((g) => g.ids).map((id) => ({ key: `c${id}`, name: DATA.clases[id].nombre, color: DATA.clases[id].color, ids: [id] }));
+}
+const shownCategories = () => categories(state.level).filter((c) => !state.pick || c.key === state.pick);
 
 function valuesFor(method, id) {
   return currentView().valores[`${method}|${state.unit}|${id}`] || DATA.anios.map(() => 0);
@@ -106,20 +109,10 @@ function buildSeries() {
   const wanted = state.method === COMPARE ? DATA.metodos : [state.method];
   const methods = wanted.filter((m) => unit.metodos.includes(m));
   const out = [];
-  const push = (name, color, method, values) => {
-    if (Math.max(...values) > 0) out.push({ name, color, method, values });
-  };
   for (const method of methods) {
-    if (state.level === 1) {
-      for (const group of DATA.grupos) push(group.nombre, group.color, method, sumOf(method, group.ids));
-    } else if (state.level === 2) {
-      for (const sub of selectedGroups().flatMap((g) => g.nivel2)) push(sub.nombre, sub.color, method, sumOf(method, sub.ids));
-    } else {
-      const sub = currentSub();
-      for (const id of sub ? sub.ids : selectedGroups().flatMap((g) => g.ids)) {
-        const name = sub && `c${id}` === sub.slug ? `${DATA.clases[id].nombre} (sin desagregar)` : DATA.clases[id].nombre;
-        push(name, DATA.clases[id].color, method, valuesFor(method, id));
-      }
+    for (const c of shownCategories()) {
+      const values = sumOf(method, c.ids);
+      if (Math.max(...values) > 0) out.push({ name: c.name, color: c.color, method, values });
     }
   }
   return { series: out, missing: wanted.filter((m) => !unit.metodos.includes(m)) };
@@ -132,11 +125,8 @@ function scaleFor(maxValue) {
 }
 
 function groupName() {
-  if (state.level === 1) return "Grupos de nivel 1";
-  if (!state.group) return `Todas las clases de nivel ${state.level}`;
-  if (state.level === 2) return `${currentGroup().nombre}: nivel 2`;
-  const sub = currentSub();
-  return sub ? `${sub.nombre}: nivel 3` : `${currentGroup().nombre}: nivel 3`;
+  if (!state.pick) return `Todas las clases de nivel ${state.level}`;
+  return `${categories(state.level).find((c) => c.key === state.pick).name} (nivel ${state.level})`;
 }
 
 function notes(unit, missing) {
@@ -204,8 +194,7 @@ function render() {
 }
 
 function fileName() {
-  const target = state.level === 1 ? "" : `_${(state.level === 3 && state.sub) || state.group || "todas"}`;
-  return `superficie_${state.view}_${state.unit}_nivel${state.level}${target}_${state.method}`;
+  return `superficie_${state.view}_${state.unit}_nivel${state.level}_${state.pick || "todas"}_${state.method}`;
 }
 
 function renderTable(series, compare) {
@@ -268,8 +257,7 @@ function drawControls() {
   });
   segmented($("level"), [[1, "Nivel 1"], [2, "Nivel 2"], [3, "Nivel 3"]], state.level, (value) => {
     state.level = value;
-    state.group = "";
-    state.sub = "";
+    state.pick = "";
     fillGroups();
     drawControls();
     render();
@@ -279,40 +267,20 @@ function drawControls() {
 function fillGroups() {
   const select = $("group");
   select.innerHTML = "";
-  const add = (parent, value, text) => {
+  const options = [["", `Todas las clases de nivel ${state.level}`]].concat(categories(state.level).map((c) => [c.key, c.name]));
+  for (const [value, text] of options) {
     const option = document.createElement("option");
     option.value = value;
     option.textContent = text;
-    parent.appendChild(option);
-  };
-  if (state.level === 1) {
-    add(select, "", "Todos los grupos");
-    select.disabled = true;
-    return;
+    select.appendChild(option);
   }
-  select.disabled = false;
-  add(select, "|", `Todas las clases de nivel ${state.level}`);
-  for (const group of allGroups()) {
-    if (state.level === 2) {
-      add(select, `${group.slug}|`, group.nombre);
-      continue;
-    }
-    const optgroup = document.createElement("optgroup");
-    optgroup.label = group.nombre;
-    add(optgroup, `${group.slug}|`, `${group.nombre}: nivel 3`);
-    for (const sub of group.nivel2.filter(hasDetail)) add(optgroup, `${group.slug}|${sub.slug}`, sub.nombre);
-    select.appendChild(optgroup);
-  }
-  select.value = `${state.group}|${state.level === 3 ? state.sub : ""}`;
+  select.value = state.pick;
 }
 
 function init() {
   $("titulo").textContent = DATA.titulo;
   $("pie").textContent = DATA.pie;
-  $("group").addEventListener("change", (event) => {
-    [state.group, state.sub] = event.target.value.split("|");
-    render();
-  });
+  $("group").addEventListener("change", (event) => { state.pick = event.target.value; render(); });
   $("unit").addEventListener("change", (event) => { state.unit = event.target.value; render(); });
   fillUnits();
   fillGroups();
