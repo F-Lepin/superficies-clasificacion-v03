@@ -4,7 +4,7 @@ Calcula la superficie en hectáreas por clase y año de las clasificaciones de c
 
 - tablas CSV y XLSX por ecorregión, por región administrativa y nacional;
 - gráficos de series temporales 1996–2025 por grupo de nivel 1 y sus clases;
-- un visor HTML autocontenido para revisar las series y compararlas entre métodos;
+- un visor HTML autocontenido para revisar las series por nivel de la leyenda (1, 2 y 3) y compararlas entre métodos;
 - un zip con figuras y tablas, para compartir.
 
 Los resultados de la corrida de noviembre de 2026 ya están en [`resultados/`](resultados/). El visor es [`resultados/visor_superficies_1996_2025.html`](resultados/visor_superficies_1996_2025.html): hay que descargarlo y abrirlo con doble clic en el navegador. Funciona sin internet.

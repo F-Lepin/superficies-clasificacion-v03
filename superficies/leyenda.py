@@ -12,17 +12,21 @@ class Clase:
     clase: str
     nivel: int | None
     grupo_nivel1: str
+    nivel2: int | None = None
 
 
 def cargar(ruta: Path) -> dict[int, Clase]:
     """Lee la hoja de leyenda: B = nombre en español, D = pixel id, G = nivel.
 
-    El grupo de nivel 1 es la última clase de nivel 1 que aparece arriba de la fila.
+    El grupo de nivel 1 es la última clase de nivel 1 que aparece arriba de la fila;
+    la clase de nivel 2 de una fila de nivel 3 es la última de nivel 2 arriba de ella.
+    `nivel2` es el pixel id de la clase de nivel 2 a la que pertenece (ella misma si es de nivel 2).
     """
     libro = load_workbook(ruta, read_only=True, data_only=True)
     hoja = libro.worksheets[0]
     clases: dict[int, Clase] = {}
     grupo = ""
+    padre: int | None = None
     for fila in hoja.iter_rows(min_col=2, max_col=7, values_only=True):
         nombre, _ingles, pixel, _hex, _nuevo, nivel = fila
         if pixel is None or not str(pixel).strip().isdigit():
@@ -30,8 +34,10 @@ def cargar(ruta: Path) -> dict[int, Clase]:
         nombre = str(nombre or "").strip()
         nivel = int(nivel) if nivel is not None and str(nivel).strip().isdigit() else None
         if nivel == 1:
-            grupo = nombre
-        clases[int(pixel)] = Clase(int(pixel), nombre, nivel, grupo)
+            grupo, padre = nombre, None
+        elif nivel == 2:
+            padre = int(pixel)
+        clases[int(pixel)] = Clase(int(pixel), nombre, nivel, grupo, padre if nivel in (2, 3) else None)
     libro.close()
     return clases
 

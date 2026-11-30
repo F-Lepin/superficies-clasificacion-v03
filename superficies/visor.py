@@ -20,7 +20,13 @@ def datos_visor(config: Config) -> dict:
     metodos = [m for m in config.metodos if any(m in u.metodos for v in datos["vistas"].values() for u in v.unidades)]
 
     def grupo(g):
-        return {"nombre": g.nombre, "slug": g.slug, "color": g.color, "ids": [str(i) for i in g.ids]}
+        return {
+            "nombre": g.nombre,
+            "slug": g.slug,
+            "color": g.color,
+            "ids": [str(i) for i in g.ids],
+            "nivel2": [grupo(s) for s in g.nivel2],
+        }
 
     vistas = {}
     for clave, vista in datos["vistas"].items():

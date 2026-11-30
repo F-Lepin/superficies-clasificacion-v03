@@ -31,6 +31,7 @@ class Grupo:
     slug: str
     color: str
     ids: list[int]
+    nivel2: list[Grupo] = field(default_factory=list)
 
 
 @dataclass
@@ -63,6 +64,19 @@ def _valores(tabla: pd.DataFrame, unidad: str, anios: list[int]) -> dict[tuple[s
     return {(m, str(u), int(p)): fila.tolist() for (m, u, p), fila in ancho.iterrows()}
 
 
+def _nivel2(ids: list[int], clases: dict[int, leyenda.Clase]) -> list[Grupo]:
+    """Agrupa los códigos de un grupo de nivel 1 por su clase de nivel 2, en el orden de la leyenda."""
+    por_padre: dict[int, list[int]] = {}
+    for pixel in ids:
+        clase = clases.get(pixel)
+        padre = clase.nivel2 if clase and clase.nivel2 is not None else pixel
+        por_padre.setdefault(padre, []).append(pixel)
+    return [
+        Grupo(clases[p].clase if p in clases else f"pixel {p}", f"c{p}", COLOR_CLASE.get(p, "#4d4d4d"), hijos)
+        for p, hijos in por_padre.items()
+    ]
+
+
 def cargar(config: Config):
     anios = config.anios_graficos
     clases = leyenda.cargar(config.leyenda)
@@ -83,7 +97,7 @@ def cargar(config: Config):
         ids = [c.pixel_id for c in clases.values() if c.grupo_nivel1 == clase.clase and c.pixel_id in presentes]
         if ids:
             numero = clase.clase.split(".")[0].strip()
-            grupos.append(Grupo(clase.clase, slug(clase.clase), COLOR_GRUPO.get(numero, "#4d4d4d"), ids))
+            grupos.append(Grupo(clase.clase, slug(clase.clase), COLOR_GRUPO.get(numero, "#4d4d4d"), ids, _nivel2(ids, clases)))
     sin_nombre = [p for p in presentes if p not in clases]
     nombres = {p: clases[p].clase for p in presentes if p in clases}
     colores = {p: COLOR_CLASE.get(p, "#4d4d4d") for p in nombres}
@@ -135,7 +149,10 @@ def cargar(config: Config):
 
     sin_leyenda = None
     if sin_nombre:
-        sin_leyenda = Grupo(SIN_LEYENDA, f"{len(grupos) + 1:02d}_sin_leyenda", COLOR_GRUPO["6"], sin_nombre)
+        sin_leyenda = Grupo(
+            SIN_LEYENDA, f"{len(grupos) + 1:02d}_sin_leyenda", COLOR_GRUPO["6"], sin_nombre,
+            [Grupo(nombres[p], f"c{p}", colores[p], [p]) for p in sin_nombre],
+        )
     return {
         "anios": anios,
         "grupos": grupos,
