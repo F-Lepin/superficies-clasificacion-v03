@@ -70,7 +70,9 @@ def datos_visor(config: Config) -> dict:
         "titulo": f"Superficie por clase, {anios[0]}–{anios[-1]}",
         "pie": " ".join(partes_pie),
         "anios": anios,
-        "metodos": metodos,
+        # Los métodos anuales no se eligen solos: se superponen sobre el gráfico de los demás.
+        "metodos": [m for m in metodos if config.metodos[m].tipo != "anual"],
+        "superponer": [m for m in metodos if config.metodos[m].tipo == "anual"],
         "etiquetas_metodo": {m: config.metodos[m].nombre_visible for m in metodos},
         "periodos": {m: list(p) for m, p in datos["periodos"].items() if m in metodos},
         "grupos": [grupo(g) for g in datos["grupos"]],
