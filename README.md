@@ -117,6 +117,8 @@ ln -s /ruta/con/carpetas datos/rasters   # debe contener reglas_version_03/, hmm
 | `superficie_por_region_clase_anio` | método, región, año, clase, hectáreas |
 | `superficie_por_region_nivel1_anio` | lo mismo agrupado en grupos de nivel 1 |
 | `superficie_nacional_por_clase_anio` | método, año, clase, hectáreas (suma de ecorregiones) |
+| `superficie_por_zona_clase_anio` | método, zona, año, clase, hectáreas. Las zonas y sus regiones están en `[zonas]` de `config.toml` |
+| `superficie_por_zona_nivel1_anio` | lo mismo agrupado en grupos de nivel 1 |
 
 Las tablas traen todas las bandas (1996–2026) y, con `metodo = col2`, la colección 2 (1999–2024). Las figuras y el visor usan 1996–2025 (`[graficos]` en `config.toml`); en el visor la colección 2 queda en blanco fuera de 1999–2024.
 

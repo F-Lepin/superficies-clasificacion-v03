@@ -34,6 +34,12 @@ campo_nombre = "Region"
 # Norte a sur.
 orden = [15, 1, 2, 3, 4, 5, 13, 6, 7, 16, 8, 9, 14, 10, 11, 12]
 
+# Agrupaciones de regiones por codregion, en este orden. Solo para tablas.
+[zonas]
+"Zona norte" = [15, 1, 2, 3, 4]
+"Zona centro sur" = [5, 13, 6, 7, 16, 8, 9, 14, 10]
+"Patagonia" = [11, 12]
+
 [graficos]
 # Las tablas guardan todas las bandas del ráster; figuras y visor usan este período.
 inicio = 1996

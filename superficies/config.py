@@ -46,6 +46,7 @@ class Config:
     procesos: int
     filas_por_bloque: int
     reclasificacion: dict[int, int]
+    zonas: dict[str, list[int]] = field(default_factory=dict)
 
     @property
     def parciales(self) -> Path:
@@ -112,4 +113,5 @@ def cargar(ruta: Path | None = None) -> Config:
             int(origen): int(destino)
             for origen, destino in datos.get("reclasificacion", {}).items()
         },
+        zonas={nombre: [int(c) for c in codigos] for nombre, codigos in datos.get("zonas", {}).items()},
     )

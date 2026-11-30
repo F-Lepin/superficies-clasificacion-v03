@@ -16,7 +16,7 @@ from .config import Config
 
 ZONA_FUERA = "Fuera de las regiones administrativas"
 ANCHOS = {
-    "metodo": 12, "ecoregion": 12, "codregion": 12, "region": 48, "anio": 10,
+    "metodo": 12, "ecoregion": 12, "codregion": 12, "region": 48, "zona": 20, "regiones": 70, "anio": 10,
     "pixel_id": 12, "clase": 42, "nivel": 10, "grupo_nivel1": 42, "hectareas": 16,
 }
 ENTEROS = {"anio", "pixel_id", "codregion", "nivel"}
@@ -69,6 +69,9 @@ def ordenar(tabla: pd.DataFrame, config: Config) -> pd.DataFrame:
     claves = [c for c in ("metodo", "ecoregion") if c in tabla]
     if "codregion" in tabla:
         tabla = tabla.assign(_orden=tabla["codregion"].map(lambda c: orden.get(c, len(orden))))
+        claves.append("_orden")
+    elif "zona" in tabla:
+        tabla = tabla.assign(_orden=tabla["zona"].map(list(config.zonas).index))
         claves.append("_orden")
     claves.append("anio")
     claves.append("pixel_id" if "pixel_id" in tabla else "grupo_nivel1")
@@ -133,5 +136,15 @@ def ejecutar(config: Config) -> None:
         "superficie_por_region_clase_anio": region,
         "superficie_por_region_nivel1_anio": nivel1_region,
     }
+    if config.zonas:
+        zona_de = {codigo: zona for zona, codigos in config.zonas.items() for codigo in codigos}
+        con_zona = clasificado.assign(zona=clasificado["codregion"].map(zona_de)).dropna(subset=["zona"])
+        nombres = nombres_regiones(config)
+        regiones = {zona: "; ".join(nombres[c] for c in codigos) for zona, codigos in config.zonas.items()}
+        zona = con_zona.groupby(["metodo", "zona", "anio", *columnas_clase], as_index=False)["hectareas"].sum()
+        nivel1_zona = con_zona.groupby(["metodo", "zona", "anio", "grupo_nivel1"], as_index=False)["hectareas"].sum()
+        for nombre, tabla in (("superficie_por_zona_clase_anio", zona), ("superficie_por_zona_nivel1_anio", nivel1_zona)):
+            tabla.insert(2, "regiones", tabla["zona"].map(regiones))
+            salidas[nombre] = tabla
     for nombre, tabla in salidas.items():
         guardar(ordenar(tabla, config), config.tablas / nombre)
