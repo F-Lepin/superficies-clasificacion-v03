@@ -42,7 +42,7 @@
 <body>
 <header>
   <h1 id="titulo"></h1>
-  <p>Hectáreas calculadas con el área real de cada píxel sobre el elipsoide WGS84. Elige la vista, la unidad, el método y el nivel de la leyenda; el gráfico y la tabla se actualizan. Cada nivel muestra todas sus clases y el selector de clase permite ver solo una. En nivel 2, Agricultura suma cultivos temporales y perennes; en nivel 3 se separan. Las clases sin subclases, como Pastizal, aparecen igual en los niveles 2 y 3.</p>
+  <p>Hectáreas calculadas con el área real de cada píxel sobre el elipsoide WGS84. Elige la vista, la unidad, el método y el nivel de la leyenda; el gráfico y la tabla se actualizan. Cada nivel muestra todas sus clases y el selector de clase permite ver solo una. En nivel 2, Agricultura suma cultivos temporales y perennes; en nivel 3 se separan. El nivel 3 solo tiene las subclases de Humedal, Agricultura y Silvicultura, así que no suma toda la superficie.</p>
 </header>
 <main>
   <div class="controls">
@@ -86,13 +86,13 @@ function segmented(container, options, current, onPick) {
 const currentView = () => DATA.vistas[state.view];
 const currentUnit = () => currentView().unidades.find((u) => u.clave === state.unit);
 const allGroups = () => DATA.grupos.concat(DATA.sin_leyenda ? [DATA.sin_leyenda] : []);
-// Categorías de cada nivel. El nivel 3 es el mayor detalle: las clases sin subclases (p. ej. Pastizal) siguen en él.
+// El nivel 3 tiene solo las subclases de la leyenda, así que no suma toda la superficie.
 function categories(level) {
   if (level === 1) return allGroups().map((g) => ({ key: g.slug, name: g.nombre, color: g.color, ids: g.ids }));
   if (level === 2) {
     return allGroups().flatMap((g) => g.nivel2).map((s) => ({ key: s.slug, name: s.nombre, color: s.color, ids: s.ids }));
   }
-  return allGroups().flatMap((g) => g.ids).map((id) => ({ key: `c${id}`, name: DATA.clases[id].nombre, color: DATA.clases[id].color, ids: [id] }));
+  return allGroups().flatMap((g) => g.ids).filter((id) => DATA.clases[id].nivel === 3).map((id) => ({ key: `c${id}`, name: DATA.clases[id].nombre, color: DATA.clases[id].color, ids: [id] }));
 }
 const shownCategories = () => categories(state.level).filter((c) => !state.pick || c.key === state.pick);
 

@@ -159,6 +159,7 @@ def cargar(config: Config):
         "sin_leyenda": sin_leyenda,
         "nombres": nombres,
         "colores": colores,
+        "niveles": {p: clases[p].nivel if p in clases else None for p in nombres},
         "vistas": {"eco": vista_eco, "region": vista_region, "nacional": vista_nacional},
         "faltantes": faltantes,
     }

@@ -61,7 +61,8 @@ def datos_visor(config: Config) -> dict:
         "grupos": [grupo(g) for g in datos["grupos"]],
         "sin_leyenda": grupo(sin) if sin else None,
         "clases": {
-            str(p): {"nombre": datos["nombres"][p], "color": datos["colores"][p]} for p in datos["nombres"]
+            str(p): {"nombre": datos["nombres"][p], "color": datos["colores"][p], "nivel": datos["niveles"][p]}
+            for p in datos["nombres"]
         },
         "vistas": vistas,
         "faltantes": {f"{v}|{u}": huecos for (v, u), huecos in datos["faltantes"].items()},
