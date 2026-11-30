@@ -1,0 +1,37 @@
+# Rutas relativas a la raíz del repositorio. Se pueden cambiar o pasar otro
+# archivo con --config.
+
+[rutas]
+rasters = "datos/rasters"
+manifiesto = "datos/drive_manifest.json"
+leyenda = "datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx"
+regiones = "datos/regiones/Regional.shp"
+trabajo = "trabajo"
+resultados = "resultados"
+
+[metodos.reglas]
+carpeta = "reglas_version_03"
+drive = "https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6"
+
+[metodos.hmm]
+carpeta = "hmm_version_03"
+drive = "https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf"
+
+[regiones]
+campo_codigo = "codregion"
+campo_nombre = "Region"
+# Norte a sur.
+orden = [15, 1, 2, 3, 4, 5, 13, 6, 7, 16, 8, 9, 14, 10, 11, 12]
+
+[graficos]
+# Las tablas guardan todas las bandas del ráster; figuras y visor usan este período.
+inicio = 1996
+fin = 2025
+
+[calculo]
+procesos = 3
+filas_por_bloque = 512
+
+# Código del ráster = código de la leyenda.
+[reclasificacion]
+94 = 83

@@ -1,0 +1,136 @@
+# Superficie por clase · clasificaciones version 03
+
+Calcula la superficie en hectáreas por clase y año de las clasificaciones de cobertura **version 03** de MapBiomas Chile, con dos métodos: **reglas** y **HMM**. Entrega:
+
+- tablas CSV y XLSX por ecorregión, por región administrativa y nacional;
+- gráficos de series temporales 1996–2025 por grupo de nivel 1 y sus clases;
+- un visor HTML autocontenido para revisar las series y compararlas entre métodos;
+- un zip con figuras y tablas, para compartir.
+
+Los resultados de la corrida de noviembre de 2026 ya están en [`resultados/`](resultados/). El visor es [`resultados/visor_superficies_1996_2025.html`](resultados/visor_superficies_1996_2025.html): hay que descargarlo y abrirlo con doble clic en el navegador. Funciona sin internet.
+
+## Datos de entrada
+
+| Dato | Origen |
+|---|---|
+| Rásteres de clasificación, 29 GeoTIFF (5,8 GB) | Carpetas de Drive: [reglas](https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6) (e01–e15) y [HMM](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf) (e01–e14). No se guardan en el repositorio; la etapa `descargar` los baja. |
+| Lista de archivos de Drive | [`datos/drive_manifest.json`](datos/drive_manifest.json) |
+| Leyenda de clases | [`datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx`](datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx) |
+| Regiones administrativas | [`datos/regiones/Regional.shp`](datos/regiones/) (16 regiones y la Zona sin demarcar) |
+
+Cada ráster corresponde a una ecorregión y trae una banda por año, `y1996` a `y2026`, en EPSG:4326 con píxel de 0,0002695° (unos 30 m). El valor 0 es nodata.
+
+## Cómo se calcula la superficie
+
+El píxel está en grados, así que su área cambia con la latitud: cerca de 0,085 ha en Arica y 0,052 ha en Magallanes. Usar un valor fijo de 30 × 30 m sobreestimaría el sur en más de 70 %.
+
+Todos los píxeles de una fila tienen la misma latitud. Para cada fila se calcula el área exacta del píxel sobre el elipsoide WGS84, entre la latitud superior \(\varphi_1\) y la inferior \(\varphi_2\), con ancho \(\Delta\lambda\) en longitud:
+
+$$
+A = \tfrac{1}{2}\,a^2 (1-e^2)\,\Delta\lambda\,\bigl|\,q(\varphi_2) - q(\varphi_1)\,\bigr|,
+\qquad
+q(\varphi) = \frac{\sin\varphi}{1-e^2\sin^2\varphi} + \frac{1}{2e}\ln\frac{1+e\sin\varphi}{1-e\sin\varphi}
+$$
+
+donde \(a\) es el semieje mayor y \(e\) la excentricidad de WGS84. El resultado coincide con `pyproj.Geod` hasta la décima cifra decimal. El código está en [`superficies/area.py`](superficies/area.py).
+
+Luego, para cada banda, se suman las áreas de los píxeles por clase y por región. Además:
+
+- **Región administrativa:** el shapefile se rasteriza sobre la grilla de cada ráster y cada píxel va a la región que contiene su centro. Lo que no cae en ningún polígono queda como `Fuera de las regiones administrativas` (codregion −1).
+- **Reclasificación:** el código 94 del ráster se cuenta como 83, área forestal cosechada (`[reclasificacion]` en `config.toml`).
+- **Control:** en cada archivo, la suma de todas las clases y el nodata tiene que dar el área total del ráster en todas las bandas; si no, la etapa se detiene.
+- **Nacional:** es la suma de ecorregiones. Los píxeles clasificados de ecorregiones distintas no se repiten.
+
+## Uso
+
+### Entorno
+
+En Leftraru (NLHPC):
+
+```bash
+git clone git@github.com:F-Lepin/superficies-clasificacion-v03.git ~/superficies-clasificacion-v03
+cd ~/superficies-clasificacion-v03
+conda env create -f environment.yml
+conda activate superficies
+```
+
+### Etapas
+
+```bash
+python -m superficies descargar     # baja los GeoTIFF a datos/rasters/ (omite los que ya están)
+python -m superficies calcular      # un resultado parcial por ráster en trabajo/parciales/
+python -m superficies tablas        # resultados/tablas/*.csv y *.xlsx
+python -m superficies figuras       # resultados/series_temporales_1996_2025/
+python -m superficies visor         # resultados/visor_superficies_1996_2025.html
+python -m superficies empaquetar    # resultados/series_temporales_1996_2025.zip
+python -m superficies todo          # todas, en orden
+```
+
+Opciones útiles:
+
+- `--metodo reglas` o `--metodo hmm` limita `descargar` y `calcular` a un método.
+- `--eco e06` limita `calcular` a una ecorregión; se puede repetir.
+- `--forzar` recalcula aunque el parcial ya exista.
+- `--procesos N` define los rásteres que se procesan en paralelo.
+- `--config otro.toml` usa otras rutas o períodos.
+
+`calcular` guarda un parcial por ráster y no repite los que ya existen. Así se puede calcular un método a la vez y después armar las tablas con todo lo calculado.
+
+### En un nodo de cómputo
+
+No corras `calcular` en el nodo de login. Usa SLURM:
+
+```bash
+mkdir -p ~/logs
+sbatch slurm/superficies.sbatch                        # todas las etapas
+ETAPA=calcular METODO=hmm sbatch slurm/superficies.sbatch
+```
+
+El script pide 4 CPU, 32 GB y 2 horas. La corrida completa de los 29 rásteres toma unos 10 minutos en 4 CPU. El log queda en `~/logs/superficies_v03_<job>.out`.
+
+### Rásteres en otra carpeta
+
+Si los GeoTIFF ya están descargados en otra parte, crea un enlace en vez de copiarlos:
+
+```bash
+ln -s /ruta/con/carpetas datos/rasters   # debe contener reglas_version_03/ y hmm_version_03/
+```
+
+## Resultados
+
+| Archivo en `resultados/tablas/` | Contenido |
+|---|---|
+| `superficie_por_clase_anio` | método, ecorregión, año, clase, hectáreas. Incluye el nodata (pixel 0). |
+| `superficie_nivel1_anio` | lo mismo agrupado en grupos de nivel 1 |
+| `superficie_por_region_ecoregion_clase_anio` | método, ecorregión, región, año, clase, hectáreas |
+| `superficie_por_region_clase_anio` | método, región, año, clase, hectáreas |
+| `superficie_por_region_nivel1_anio` | lo mismo agrupado en grupos de nivel 1 |
+| `superficie_nacional_por_clase_anio` | método, año, clase, hectáreas (suma de ecorregiones) |
+
+Las tablas traen todas las bandas (1996–2026). Las figuras y el visor usan 1996–2025 (`[graficos]` en `config.toml`).
+
+En `resultados/series_temporales_1996_2025/` hay una carpeta por vista (`ecoregion`, `region`, `nacional`), método y unidad. Dentro, `00_grupos_nivel1.png` muestra los grupos de nivel 1, y cada grupo tiene su gráfico desagregado por clase.
+
+## Advertencias
+
+- **HMM no tiene ecorregión 15.** Aysén, Magallanes y el total nacional de HMM cubren menos territorio que los de reglas. El visor y el `LEEME.txt` de las figuras lo avisan donde aplica.
+- **Códigos 29 y 99:** aparecen en los rásteres y la leyenda no los nombra. Se reportan como `pixel 29 sin leyenda` y `pixel 99 sin leyenda`.
+- **Bandas `y2026`:** están en todos los rásteres y entran en las tablas, no en las figuras.
+- **Límites regionales:** cada píxel de borde va entero a una región. En la Región Metropolitana el peor caso es cerca de 0,09 % de su superficie.
+- **Exactitud temática:** las hectáreas reflejan el mapa tal como está clasificado. Para una superficie ajustada por error, con intervalos de confianza, hace falta una evaluación de exactitud con puntos de referencia (Olofsson et al., 2014).
+
+## Estructura
+
+```
+config.toml              rutas, métodos, regiones, período de gráficos, reclasificación
+environment.yml          entorno conda
+datos/                   leyenda, regiones y lista de archivos de Drive
+superficies/             código (python -m superficies)
+  area.py                área elipsoidal del píxel
+  calcular.py            lectura de rásteres y suma por región y clase
+  tablas.py              tablas CSV y XLSX
+  series.py              series compartidas por figuras y visor
+  figuras.py, visor.py   gráficos PNG y visor HTML
+slurm/superficies.sbatch corrida en nodo de cómputo
+resultados/              tablas, figuras, visor y zip de la última corrida
+```
