@@ -9,9 +9,12 @@ regiones = "datos/regiones/Regional.shp"
 trabajo = "trabajo"
 resultados = "resultados"
 
+# Reglas: V5 (desde diciembre de 2026). La version 03 está en la carpeta de Drive
+# https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6 (carpeta reglas_version_03)
+# y sus resultados en la etiqueta git v03-reglas-v03.
 [metodos.reglas]
-carpeta = "reglas_version_03"
-drive = "https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6"
+carpeta = "reglas_v5"
+drive = "https://drive.google.com/drive/folders/1QLwEc_lqUQBBbBbT1SVmgOr8BTHZiyol"
 
 [metodos.hmm]
 carpeta = "hmm_version_03"

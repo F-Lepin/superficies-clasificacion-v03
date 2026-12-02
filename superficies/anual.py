@@ -34,7 +34,9 @@ def calcular_huella(rutas: list[Path], destino: Path, filas: int) -> np.ndarray:
     huella = np.zeros((alto, ancho), dtype=bool)
     for ruta in rutas:
         with rasterio.open(ruta) as src:
-            if src.transform != perfil["transform"] or (src.height, src.width) != (alto, ancho):
+            # Los GeoTIFF de distintos orígenes difieren en ~1e-14° por redondeo; un píxel mide ~2,7e-4°.
+            mismo_origen = all(abs(a - b) < 1e-9 for a, b in zip(src.transform[:6], perfil["transform"][:6]))
+            if not mismo_origen or (src.height, src.width) != (alto, ancho):
                 raise RuntimeError(f"{ruta.name} no tiene la grilla de {rutas[0].name}")
             for banda in range(1, src.count + 1):
                 for fila0 in range(0, alto, filas):

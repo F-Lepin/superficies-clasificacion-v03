@@ -1,19 +1,20 @@
-# Superficie por clase · clasificaciones version 03
+# Superficie por clase · clasificaciones de MapBiomas Chile
 
-Calcula la superficie en hectáreas por clase y año de las clasificaciones de cobertura **version 03** de MapBiomas Chile, con dos métodos: **reglas** y **HMM**. Entrega:
+Calcula la superficie en hectáreas por clase y año de las clasificaciones de cobertura de MapBiomas Chile, con dos métodos: **reglas (V5)** y **HMM (version 03)**. La colección 2 se agrega solo para comparar. Entrega:
 
 - tablas CSV y XLSX por ecorregión, por región administrativa y nacional;
 - gráficos de series temporales 1996–2025 por grupo de nivel 1 y sus clases;
 - un visor HTML autocontenido para revisar las series por nivel de la leyenda (1, 2 y 3) y compararlas entre métodos y con la colección 2 (1999–2024);
 - un zip con figuras y tablas, para compartir.
 
-Los resultados de la corrida de noviembre de 2026 ya están en [`resultados/`](resultados/). El visor es [`resultados/visor_superficies_1996_2025.html`](resultados/visor_superficies_1996_2025.html): hay que descargarlo y abrirlo con doble clic en el navegador. Funciona sin internet.
+Los resultados de la última corrida (reglas V5, diciembre de 2026) ya están en [`resultados/`](resultados/). El visor es [`resultados/visor_superficies_1996_2025.html`](resultados/visor_superficies_1996_2025.html): hay que descargarlo y abrirlo con doble clic en el navegador. Funciona sin internet.
 
 ## Datos de entrada
 
 | Dato | Origen |
 |---|---|
-| Rásteres de clasificación, 30 GeoTIFF (6,9 GB) | Carpetas de Drive: [reglas](https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6) y [HMM](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf), ambas con las ecorregiones e01–e15. No se guardan en el repositorio; la etapa `descargar` los baja. |
+| Rásteres de clasificación, 29 GeoTIFF | Carpetas de Drive: [reglas V5](https://drive.google.com/drive/folders/1QLwEc_lqUQBBbBbT1SVmgOr8BTHZiyol) (e01–e14) y [HMM version 03](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf) (e01–e15). No se guardan en el repositorio; la etapa `descargar` los baja. |
+| Reglas version 03 (anterior) | [Carpeta de Drive](https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6). Sus resultados quedaron en la etiqueta git `v03-reglas-v03`; para volver a calcularla, cambia `carpeta` y `drive` en `[metodos.reglas]` de `config.toml`. |
 | Colección 2, 26 GeoTIFF (3,5 GB) | [Carpeta de Drive](https://drive.google.com/drive/folders/1QJHVL_7k9dA_HO00RRij-ZP-8WFtrCvL): un ráster nacional por año, `classification_1999.tif` a `classification_2024.tif`. Solo para comparar en tablas y visor. |
 | Lista de archivos de Drive | [`datos/drive_manifest.json`](datos/drive_manifest.json) |
 | Leyenda de clases | [`datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx`](datos/leyenda/leyenda_mapbiomas_chile_2026.xlsx) |
@@ -44,7 +45,7 @@ Luego, para cada banda, se suman las áreas de los píxeles por clase y por regi
 
 ### Colección 2
 
-La colección 2 (`col2` en `config.toml`, tipo `anual`) se cuenta sobre el mismo territorio que la version 03, para que la comparación sea solo de clasificación:
+La colección 2 (`col2` en `config.toml`, tipo `anual`) se cuenta sobre el mismo territorio que reglas y HMM, para que la comparación sea solo de clasificación:
 
 - **Huella de cada ecorregión:** son los píxeles con dato en alguna banda de reglas o de HMM. Se guarda en `trabajo/huellas/` y se reutiliza.
 - **Misma grilla:** los rásteres de la colección 2 tienen la misma resolución y están alineados con los de ecorregión, así que se leen por ventana, sin remuestrear. Si no lo estuvieran, la etapa se detiene.
@@ -104,7 +105,7 @@ El script pide 4 CPU, 32 GB y 2 horas. La corrida completa de los 30 rásteres t
 Si los GeoTIFF ya están descargados en otra parte, crea un enlace en vez de copiarlos:
 
 ```bash
-ln -s /ruta/con/carpetas datos/rasters   # debe contener reglas_version_03/, hmm_version_03/ y coleccion_02/
+ln -s /ruta/con/carpetas datos/rasters   # debe contener reglas_v5/, hmm_version_03/ y coleccion_02/
 ```
 
 ## Resultados
