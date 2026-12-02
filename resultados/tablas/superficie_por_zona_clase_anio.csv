@@ -4235,592 +4235,592 @@ reglas,Zona centro sur,Región de Valparaíso; Región Metropolitana de Santiago
 reglas,Zona centro sur,Región de Valparaíso; Región Metropolitana de Santiago; Región del Libertador Bernardo O'Higgins; Región del Maule; Región de Ñuble; Región del Bío-Bío; Región de La Araucanía; Región de Los Ríos; Región de Los Lagos,2026,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,795.900697
 reglas,Zona centro sur,Región de Valparaíso; Región Metropolitana de Santiago; Región del Libertador Bernardo O'Higgins; Región del Maule; Región de Ñuble; Región del Bío-Bío; Región de La Araucanía; Región de Los Ríos; Región de Los Lagos,2026,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,363623.145348
 reglas,Zona centro sur,Región de Valparaíso; Región Metropolitana de Santiago; Región del Libertador Bernardo O'Higgins; Región del Maule; Región de Ñuble; Región del Bío-Bío; Región de La Araucanía; Región de Los Ríos; Región de Los Lagos,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,355503.842222
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,3,1.1 Bosque,2,1. Bosque,3408003.305005
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,638878.832499
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,15,3.1 Pastura,2,3. Agropecuario,35657.102348
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,345939.564946
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,3,1.1 Bosque,2,1. Bosque,7560243.883909
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1504030.530950
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,15,3.1 Pastura,2,3. Agropecuario,35679.961139
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,360080.580898
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,19,3.2.1 Cultivos temporales,3,3. Agropecuario,2529.425849
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,21,3.3 Mosaico agropecuario,2,3. Agropecuario,2.319393
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,48.118167
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,24,4.4. Infraestructura,2,4. No Vegetado,7254.512988
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,699085.097258
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,174821.780408
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,229213.249433
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1090.301474
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,24,4.4. Infraestructura,2,4. No Vegetado,15080.025052
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1229378.250515
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,749069.586138
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,2182834.234246
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,36,3.2.2 Cultivos perennes,3,3. Agropecuario,7.307508
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1242816.337532
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1044611.997035
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,67,1.2 Bosque achaparrado,2,1. Bosque,86606.316306
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75739.576764
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2193529.792970
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3120917.306856
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,67,1.2 Bosque achaparrado,2,1. Bosque,215714.374951
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,918475.124565
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,79,3.4.1 Coníferas,3,3. Agropecuario,707.731682
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,5.801966
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,237193.035303
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,3,1.1 Bosque,2,1. Bosque,3407959.593228
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,638889.921662
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,15,3.1 Pastura,2,3. Agropecuario,35657.102348
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,345939.949381
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,1747211.447611
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,3,1.1 Bosque,2,1. Bosque,7556049.890210
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1503113.973607
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,15,3.1 Pastura,2,3. Agropecuario,35679.961139
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,360080.600485
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,19,3.2.1 Cultivos temporales,3,3. Agropecuario,2529.425849
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,21,3.3 Mosaico agropecuario,2,3. Agropecuario,2.319393
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,48.118167
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,24,4.4. Infraestructura,2,4. No Vegetado,7254.512988
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,698114.546615
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,174821.780408
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,229213.249433
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1090.248875
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,24,4.4. Infraestructura,2,4. No Vegetado,15080.025052
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1227889.178117
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,749069.586138
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,2182834.234246
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,36,3.2.2 Cultivos perennes,3,3. Agropecuario,7.307508
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1243769.357631
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1044617.990934
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,67,1.2 Bosque achaparrado,2,1. Bosque,86606.316306
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75739.576764
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2193570.233161
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3117094.724677
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,67,1.2 Bosque achaparrado,2,1. Bosque,215699.188950
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,918397.967764
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,79,3.4.1 Coníferas,3,3. Agropecuario,751.226512
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,6.706734
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,237193.035303
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,3,1.1 Bosque,2,1. Bosque,3407028.123909
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,638395.187348
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,15,3.1 Pastura,2,3. Agropecuario,35657.227671
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,346192.532934
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,1746857.856497
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,3,1.1 Bosque,2,1. Bosque,7536718.804328
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1498001.371668
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,15,3.1 Pastura,2,3. Agropecuario,35680.086462
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,360333.153208
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,19,3.2.1 Cultivos temporales,3,3. Agropecuario,2529.425849
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,21,3.3 Mosaico agropecuario,2,3. Agropecuario,2.319393
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,109.527013
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,24,4.4. Infraestructura,2,4. No Vegetado,7311.614053
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,601305.665507
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,174821.780408
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,229213.249433
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1140.504814
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,24,4.4. Infraestructura,2,4. No Vegetado,15263.751539
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1122219.065442
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,749069.586138
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,2182834.234246
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,36,3.2.2 Cultivos perennes,3,3. Agropecuario,7.307508
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1340031.262106
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1046144.110006
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,67,1.2 Bosque achaparrado,2,1. Bosque,86487.295007
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75736.021594
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2286075.452642
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3104786.291526
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,67,1.2 Bosque achaparrado,2,1. Bosque,215004.900627
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,918079.728571
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,79,3.4.1 Coníferas,3,3. Agropecuario,923.810309
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,6.643738
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,237189.162969
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,3,1.1 Bosque,2,1. Bosque,3404855.395049
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,636457.750855
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,15,3.1 Pastura,2,3. Agropecuario,39171.652662
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,355538.038773
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,1745048.571057
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,3,1.1 Bosque,2,1. Bosque,7487115.562793
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1487880.806135
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,15,3.1 Pastura,2,3. Agropecuario,39194.511453
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,369817.845923
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,19,3.2.1 Cultivos temporales,3,3. Agropecuario,3267.473944
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,21,3.3 Mosaico agropecuario,2,3. Agropecuario,5.291534
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,160.786894
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,24,4.4. Infraestructura,2,4. No Vegetado,7376.092178
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,600261.943407
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,176446.637053
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,229213.249433
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1169.807751
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,24,4.4. Infraestructura,2,4. No Vegetado,15436.677974
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1100051.620924
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,757313.934519
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,2182449.700992
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,36,3.2.2 Cultivos perennes,3,3. Agropecuario,2.167577
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1331755.585381
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1045244.494885
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,67,1.2 Bosque achaparrado,2,1. Bosque,86446.935446
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75409.517188
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2292907.810007
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3103475.063921
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,67,1.2 Bosque achaparrado,2,1. Bosque,213789.578526
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,847023.083148
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,79,3.4.1 Coníferas,3,3. Agropecuario,923.873832
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,6.643738
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,237250.005643
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,3,1.1 Bosque,2,1. Bosque,3469911.774772
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,632271.038188
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,15,3.1 Pastura,2,3. Agropecuario,43696.710579
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,367183.559334
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,1731881.066052
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,3,1.1 Bosque,2,1. Bosque,7779978.543137
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1552973.373099
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,15,3.1 Pastura,2,3. Agropecuario,43720.193715
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,381538.198899
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4203.873692
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.757684
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,251.413724
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,24,4.4. Infraestructura,2,4. No Vegetado,7401.504301
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,582298.237812
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,175529.797599
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,230003.812297
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1262.355251
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,24,4.4. Infraestructura,2,4. No Vegetado,15539.386132
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1152668.399778
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,757321.938880
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,2219363.584292
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,36,3.2.2 Cultivos perennes,3,3. Agropecuario,0.185792
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1347650.610599
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1057619.755921
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,67,1.2 Bosque achaparrado,2,1. Bosque,87377.423127
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,72969.576444
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2365044.486208
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3291060.469036
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,67,1.2 Bosque achaparrado,2,1. Bosque,219154.715814
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,829593.297110
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,79,3.4.1 Coníferas,3,3. Agropecuario,759.308834
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,200.437266
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,247631.642278
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,3,1.1 Bosque,2,1. Bosque,3510937.616028
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,636432.133999
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,15,3.1 Pastura,2,3. Agropecuario,47548.613995
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,398612.656284
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,1883387.281673
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,3,1.1 Bosque,2,1. Bosque,7956907.843975
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1594799.357761
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,15,3.1 Pastura,2,3. Agropecuario,47572.097131
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,413140.531110
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,19,3.2.1 Cultivos temporales,3,3. Agropecuario,3832.646984
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,21,3.3 Mosaico agropecuario,2,3. Agropecuario,5.262497
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,230.780921
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,24,4.4. Infraestructura,2,4. No Vegetado,7430.117172
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,578095.578281
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,177118.810685
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,222627.565442
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1219.703690
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,24,4.4. Infraestructura,2,4. No Vegetado,15638.615277
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1179919.391278
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,760141.493337
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,2230552.894321
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,36,3.2.2 Cultivos perennes,3,3. Agropecuario,7.493287
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1337964.747329
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1060754.503167
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,67,1.2 Bosque achaparrado,2,1. Bosque,87159.052178
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,67876.989898
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2361470.723803
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3411364.485645
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,67,1.2 Bosque achaparrado,2,1. Bosque,222920.674759
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,756964.046778
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,79,3.4.1 Coníferas,3,3. Agropecuario,844.726852
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,138.959877
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,252209.028932
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,3,1.1 Bosque,2,1. Bosque,3515298.649604
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,642648.941109
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,15,3.1 Pastura,2,3. Agropecuario,47256.751157
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,432410.922540
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,1893022.347945
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,3,1.1 Bosque,2,1. Bosque,7972339.984761
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1606243.292127
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,15,3.1 Pastura,2,3. Agropecuario,47280.234293
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,447786.501246
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4093.976258
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,21,3.3 Mosaico agropecuario,2,3. Agropecuario,4.652872
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,228.035802
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,24,4.4. Infraestructura,2,4. No Vegetado,7456.245574
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,566502.025723
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,177334.745949
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,232268.874227
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1205.893099
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,24,4.4. Infraestructura,2,4. No Vegetado,15730.509971
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1177467.638604
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,764169.878622
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,2244390.917252
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,36,3.2.2 Cultivos perennes,3,3. Agropecuario,7.493287
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1314308.934101
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1058002.874139
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,67,1.2 Bosque achaparrado,2,1. Bosque,86816.854586
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,55605.050323
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2305678.818360
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3400025.312506
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,67,1.2 Bosque achaparrado,2,1. Bosque,223183.669120
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,846161.291127
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,79,3.4.1 Coníferas,3,3. Agropecuario,799.586090
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,213.726300
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,250786.966368
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,3,1.1 Bosque,2,1. Bosque,3514117.505166
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,639282.310635
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,15,3.1 Pastura,2,3. Agropecuario,47458.220532
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,454132.219199
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,1873088.747142
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,3,1.1 Bosque,2,1. Bosque,7998872.811522
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1612018.419762
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,15,3.1 Pastura,2,3. Agropecuario,47481.703668
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,469783.971689
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4842.357088
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,21,3.3 Mosaico agropecuario,2,3. Agropecuario,8.161151
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,237.965983
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,24,4.4. Infraestructura,2,4. No Vegetado,7496.690157
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,558055.383194
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,179480.383001
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,235621.732101
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1190.818540
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,24,4.4. Infraestructura,2,4. No Vegetado,15801.279173
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1164566.417131
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,785181.695052
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,2201868.644609
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,36,3.2.2 Cultivos perennes,3,3. Agropecuario,7.555199
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1305250.184790
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1054431.788101
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,67,1.2 Bosque achaparrado,2,1. Bosque,86650.233995
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,53616.211893
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2300615.883313
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3387504.779776
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,67,1.2 Bosque achaparrado,2,1. Bosque,224569.325143
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,901484.801272
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,79,3.4.1 Coníferas,3,3. Agropecuario,686.289561
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,373.692247
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,250260.691783
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,3,1.1 Bosque,2,1. Bosque,3512938.935671
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,631836.989886
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,15,3.1 Pastura,2,3. Agropecuario,50120.521870
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,481218.871188
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,1886124.498987
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,3,1.1 Bosque,2,1. Bosque,8032169.377355
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1616927.200269
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,15,3.1 Pastura,2,3. Agropecuario,50144.005006
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,496977.883222
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4841.816604
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,21,3.3 Mosaico agropecuario,2,3. Agropecuario,3.876683
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,269.795405
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,24,4.4. Infraestructura,2,4. No Vegetado,7536.564411
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,554545.602595
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,178066.286093
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,240286.749699
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1219.832728
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,24,4.4. Infraestructura,2,4. No Vegetado,15875.220251
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1171007.053741
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,779640.100052
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,2199230.357135
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,36,3.2.2 Cultivos perennes,3,3. Agropecuario,4.273139
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1287822.282182
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1051549.359206
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,67,1.2 Bosque achaparrado,2,1. Bosque,86545.155804
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,54566.454265
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2300437.787707
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3426158.389361
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,67,1.2 Bosque achaparrado,2,1. Bosque,224849.113179
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,892664.760913
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,79,3.4.1 Coníferas,3,3. Agropecuario,703.572920
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,399.978679
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,248830.816659
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,3,1.1 Bosque,2,1. Bosque,3514496.641093
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,632989.306364
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,15,3.1 Pastura,2,3. Agropecuario,51332.986267
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,494174.274444
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,1892139.159735
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,3,1.1 Bosque,2,1. Bosque,8025089.549803
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1621732.007270
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,15,3.1 Pastura,2,3. Agropecuario,51356.469403
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,510197.685868
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,19,3.2.1 Cultivos temporales,3,3. Agropecuario,5364.638342
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,21,3.3 Mosaico agropecuario,2,3. Agropecuario,6.933936
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,264.979809
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,24,4.4. Infraestructura,2,4. No Vegetado,7557.955597
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,553049.359052
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,179841.318386
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,236807.760395
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1215.752600
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,24,4.4. Infraestructura,2,4. No Vegetado,15948.340489
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1173424.606105
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,785450.539782
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,2184107.437616
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,36,3.2.2 Cultivos perennes,3,3. Agropecuario,4.273139
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1281157.432055
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1048890.381107
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,67,1.2 Bosque achaparrado,2,1. Bosque,86478.222773
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,47101.202519
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2323905.127922
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3379782.091635
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,67,1.2 Bosque achaparrado,2,1. Bosque,224961.369723
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,945357.156751
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,79,3.4.1 Coníferas,3,3. Agropecuario,590.191943
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,561.202621
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,249938.660913
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,3,1.1 Bosque,2,1. Bosque,3509615.716254
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,602983.055726
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,15,3.1 Pastura,2,3. Agropecuario,49215.284292
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,569472.769413
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,1911034.988207
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,3,1.1 Bosque,2,1. Bosque,8040457.313683
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1582656.881774
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,15,3.1 Pastura,2,3. Agropecuario,49238.767428
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,586201.515161
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,19,3.2.1 Cultivos temporales,3,3. Agropecuario,9265.005347
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,21,3.3 Mosaico agropecuario,2,3. Agropecuario,29.310227
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,270.840765
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,24,4.4. Infraestructura,2,4. No Vegetado,7580.536414
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,550984.415756
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,181742.665737
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,239150.285337
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1208.054116
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,24,4.4. Infraestructura,2,4. No Vegetado,16011.064915
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1161837.411980
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,780601.408409
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,2165976.027425
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,36,3.2.2 Cultivos perennes,3,3. Agropecuario,4.830436
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1239660.720403
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1043198.057225
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,67,1.2 Bosque achaparrado,2,1. Bosque,86394.588314
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,47270.698802
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2295623.385690
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3455506.837431
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,67,1.2 Bosque achaparrado,2,1. Bosque,224236.572075
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,802172.559012
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,79,3.4.1 Coníferas,3,3. Agropecuario,801.482683
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,436.906467
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,251004.166276
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,3,1.1 Bosque,2,1. Bosque,3506396.878804
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,610278.213033
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,15,3.1 Pastura,2,3. Agropecuario,50120.428482
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,569730.293705
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,1914941.764332
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,3,1.1 Bosque,2,1. Bosque,8042082.484815
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1590846.957568
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,15,3.1 Pastura,2,3. Agropecuario,50143.911618
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,586985.651148
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,19,3.2.1 Cultivos temporales,3,3. Agropecuario,9961.954444
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,21,3.3 Mosaico agropecuario,2,3. Agropecuario,12.503813
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,319.820431
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,24,4.4. Infraestructura,2,4. No Vegetado,7605.282436
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,552487.370449
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,183019.152856
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,238848.459201
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1250.850785
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,24,4.4. Infraestructura,2,4. No Vegetado,16102.906609
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1180452.472359
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,782642.158895
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,2166467.168796
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,36,3.2.2 Cultivos perennes,3,3. Agropecuario,4.644648
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1234232.779679
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1040551.867749
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,67,1.2 Bosque achaparrado,2,1. Bosque,86339.034744
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,46023.403089
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2312923.491321
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3473988.030906
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,67,1.2 Bosque achaparrado,2,1. Bosque,223860.571223
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,767542.862351
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,79,3.4.1 Coníferas,3,3. Agropecuario,948.401261
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,458.196787
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,251198.799095
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,3,1.1 Bosque,2,1. Bosque,3504403.794641
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,605095.748522
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,15,3.1 Pastura,2,3. Agropecuario,49081.815570
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,622444.393625
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,1929611.540047
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,3,1.1 Bosque,2,1. Bosque,8020020.538848
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1574583.057704
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,15,3.1 Pastura,2,3. Agropecuario,49105.298706
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,640405.867634
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,19,3.2.1 Cultivos temporales,3,3. Agropecuario,13469.653129
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,21,3.3 Mosaico agropecuario,2,3. Agropecuario,16.805278
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,344.852307
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,24,4.4. Infraestructura,2,4. No Vegetado,7639.336761
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,556423.616287
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,181307.843469
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,231628.475427
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1275.934198
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,24,4.4. Infraestructura,2,4. No Vegetado,16188.502582
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1176473.922005
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,781098.049815
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,2154031.294605
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,36,3.2.2 Cultivos perennes,3,3. Agropecuario,5.140049
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1196113.064774
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1031028.550749
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,67,1.2 Bosque achaparrado,2,1. Bosque,86321.794151
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,46617.666504
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2267216.654616
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3448206.304239
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,67,1.2 Bosque achaparrado,2,1. Bosque,223294.626797
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,781518.909154
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,79,3.4.1 Coníferas,3,3. Agropecuario,1117.330816
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,436.541538
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,254060.276945
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,3,1.1 Bosque,2,1. Bosque,3502240.020223
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,610824.259849
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,15,3.1 Pastura,2,3. Agropecuario,55273.021850
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,634526.980745
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,1936682.782428
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,3,1.1 Bosque,2,1. Bosque,7996668.243301
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1575430.910422
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,15,3.1 Pastura,2,3. Agropecuario,55296.448224
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,652671.674346
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,19,3.2.1 Cultivos temporales,3,3. Agropecuario,8657.715993
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,21,3.3 Mosaico agropecuario,2,3. Agropecuario,7.426641
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,294.352789
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,24,4.4. Infraestructura,2,4. No Vegetado,7665.452955
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,552784.919483
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,180377.394289
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,232964.608433
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1212.837321
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,24,4.4. Infraestructura,2,4. No Vegetado,16255.045096
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1157077.913821
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,779223.827309
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,2148571.627722
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,36,3.2.2 Cultivos perennes,3,3. Agropecuario,4.954240
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1191995.833576
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1027626.765278
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,67,1.2 Bosque achaparrado,2,1. Bosque,86263.896912
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,41690.478235
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2267344.281201
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3443679.357917
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,67,1.2 Bosque achaparrado,2,1. Bosque,222735.830623
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,748237.344992
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,79,3.4.1 Coníferas,3,3. Agropecuario,1629.217518
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,404.983297
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,251666.932669
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,3,1.1 Bosque,2,1. Bosque,3501494.614623
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,610382.658768
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,15,3.1 Pastura,2,3. Agropecuario,49316.563417
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,656531.950619
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,1928979.318456
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,3,1.1 Bosque,2,1. Bosque,7999049.683860
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1575726.199428
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,15,3.1 Pastura,2,3. Agropecuario,49341.451803
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,674940.119037
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,19,3.2.1 Cultivos temporales,3,3. Agropecuario,15900.095381
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,21,3.3 Mosaico agropecuario,2,3. Agropecuario,5.917280
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,320.963666
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,24,4.4. Infraestructura,2,4. No Vegetado,7703.770381
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,550670.112656
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,178906.485923
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,233730.064980
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1244.920511
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,24,4.4. Infraestructura,2,4. No Vegetado,16333.212202
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1175210.022496
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,775707.690944
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,2144540.890369
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,36,3.2.2 Cultivos perennes,3,3. Agropecuario,3.963388
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1175145.232895
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1027063.705132
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,67,1.2 Bosque achaparrado,2,1. Bosque,86280.803350
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,39734.264970
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2254424.094290
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3449050.347088
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,67,1.2 Bosque achaparrado,2,1. Bosque,222959.555154
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,765065.083601
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,79,3.4.1 Coníferas,3,3. Agropecuario,3061.972109
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,427.828268
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,251638.472757
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,3,1.1 Bosque,2,1. Bosque,3502468.461331
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,611880.478451
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,15,3.1 Pastura,2,3. Agropecuario,52225.366301
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,707982.296023
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,1932906.136747
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,3,1.1 Bosque,2,1. Bosque,8029878.568587
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1584194.139765
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,15,3.1 Pastura,2,3. Agropecuario,52250.310774
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,726858.051539
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,19,3.2.1 Cultivos temporales,3,3. Agropecuario,14007.469719
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,21,3.3 Mosaico agropecuario,2,3. Agropecuario,9.095846
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,352.885196
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,24,4.4. Infraestructura,2,4. No Vegetado,7739.758825
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,547850.726983
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,179180.898500
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,234224.166273
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1288.378511
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,24,4.4. Infraestructura,2,4. No Vegetado,16392.519023
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1172359.233896
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,775067.694754
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,2141595.291355
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,36,3.2.2 Cultivos perennes,3,3. Agropecuario,4.334933
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1124087.327765
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1024316.338664
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,67,1.2 Bosque achaparrado,2,1. Bosque,86250.595950
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,38892.867413
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2210837.469904
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3486226.606327
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,67,1.2 Bosque achaparrado,2,1. Bosque,222950.200149
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,719586.892467
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,79,3.4.1 Coníferas,3,3. Agropecuario,3581.337002
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,419.654273
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,251171.139077
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,3,1.1 Bosque,2,1. Bosque,3503089.325760
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,625077.873267
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,15,3.1 Pastura,2,3. Agropecuario,56984.227162
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,714383.487396
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,1938295.389731
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,3,1.1 Bosque,2,1. Bosque,8051942.003288
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1609352.673384
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,15,3.1 Pastura,2,3. Agropecuario,57009.227472
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,739088.837883
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,19,3.2.1 Cultivos temporales,3,3. Agropecuario,10109.088339
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,21,3.3 Mosaico agropecuario,2,3. Agropecuario,6.147672
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,396.059665
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,24,4.4. Infraestructura,2,4. No Vegetado,7772.811250
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,545512.383279
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,177220.930173
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,230700.219896
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1326.341079
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,24,4.4. Infraestructura,2,4. No Vegetado,16466.124783
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1170123.212135
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,766889.611426
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,2129738.600214
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,36,3.2.2 Cultivos perennes,3,3. Agropecuario,6.873801
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1118927.511780
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1021865.360674
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,67,1.2 Bosque achaparrado,2,1. Bosque,86204.752327
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,30847.659538
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2233449.705210
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3548172.998043
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,67,1.2 Bosque achaparrado,2,1. Bosque,222773.342395
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,588510.030900
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,79,3.4.1 Coníferas,3,3. Agropecuario,4618.521503
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,500.947460
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,252475.325239
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,3,1.1 Bosque,2,1. Bosque,3500460.299186
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,622872.146326
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,15,3.1 Pastura,2,3. Agropecuario,57784.473000
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,777693.031156
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,1943065.155097
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,3,1.1 Bosque,2,1. Bosque,8066182.145129
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1613783.005477
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,15,3.1 Pastura,2,3. Agropecuario,57809.473310
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,803165.877741
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,19,3.2.1 Cultivos temporales,3,3. Agropecuario,9137.116047
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,21,3.3 Mosaico agropecuario,2,3. Agropecuario,4.265483
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,441.396133
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,24,4.4. Infraestructura,2,4. No Vegetado,7797.161820
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,536129.729863
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,175876.111090
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,227420.114543
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,36,3.2.2 Cultivos perennes,3,3. Agropecuario,152.009967
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1073294.379690
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1020400.967235
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,67,1.2 Bosque achaparrado,2,1. Bosque,86176.734794
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31969.124591
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1364.725670
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,24,4.4. Infraestructura,2,4. No Vegetado,16537.640796
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1175886.512269
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,764116.016576
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,2116145.361202
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,36,3.2.2 Cultivos perennes,3,3. Agropecuario,154.331467
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2192882.236994
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3566621.200494
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,67,1.2 Bosque achaparrado,2,1. Bosque,223031.310521
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,590665.667784
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,79,3.4.1 Coníferas,3,3. Agropecuario,5156.524643
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,448.849066
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,253548.273977
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,3,1.1 Bosque,2,1. Bosque,3499388.929979
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,678738.940764
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,15,3.1 Pastura,2,3. Agropecuario,59143.435861
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,723569.789416
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,1952675.045727
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,3,1.1 Bosque,2,1. Bosque,8138463.423026
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1673438.573356
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,15,3.1 Pastura,2,3. Agropecuario,59224.012896
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,764817.213756
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,19,3.2.1 Cultivos temporales,3,3. Agropecuario,8256.681952
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,21,3.3 Mosaico agropecuario,2,3. Agropecuario,7.158816
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,464.539411
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,24,4.4. Infraestructura,2,4. No Vegetado,7811.983971
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,542991.859735
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,174418.319556
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,226588.001701
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,36,3.2.2 Cultivos perennes,3,3. Agropecuario,141.597352
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1071712.103743
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1019772.533499
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,67,1.2 Bosque achaparrado,2,1. Bosque,86183.252088
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,27439.918753
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1396.788428
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,24,4.4. Infraestructura,2,4. No Vegetado,16608.603761
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1189875.602776
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,762282.826308
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,2101911.811216
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,36,3.2.2 Cultivos perennes,3,3. Agropecuario,146.623145
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2196778.592444
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3677300.061407
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,67,1.2 Bosque achaparrado,2,1. Bosque,223207.465264
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,436082.510514
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,79,3.4.1 Coníferas,3,3. Agropecuario,5622.101592
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,477.268945
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,253617.398203
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,3,1.1 Bosque,2,1. Bosque,3499459.509680
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,608562.641355
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,15,3.1 Pastura,2,3. Agropecuario,61527.353379
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,823282.946674
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,1957059.939758
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,3,1.1 Bosque,2,1. Bosque,8156441.122046
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1608872.375587
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,15,3.1 Pastura,2,3. Agropecuario,61640.302477
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,860872.211100
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,19,3.2.1 Cultivos temporales,3,3. Agropecuario,7603.842984
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,21,3.3 Mosaico agropecuario,2,3. Agropecuario,2.704625
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,529.072043
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,24,4.4. Infraestructura,2,4. No Vegetado,7849.542333
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,540387.417881
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,173786.972206
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,217416.344355
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,36,3.2.2 Cultivos perennes,3,3. Agropecuario,144.761457
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1051242.467436
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1018364.773029
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,67,1.2 Bosque achaparrado,2,1. Bosque,86175.600494
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31517.517290
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1462.272882
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,24,4.4. Infraestructura,2,4. No Vegetado,16727.888277
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1210773.134415
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,758442.477840
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,2083292.550717
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,36,3.2.2 Cultivos perennes,3,3. Agropecuario,151.131259
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2184402.617215
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3669978.052442
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,67,1.2 Bosque achaparrado,2,1. Bosque,223477.098176
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,439127.671924
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,79,3.4.1 Coníferas,3,3. Agropecuario,6036.701257
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,450.767013
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,255752.904234
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,3,1.1 Bosque,2,1. Bosque,3498791.899918
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,628154.060728
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,15,3.1 Pastura,2,3. Agropecuario,63447.572488
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,808735.214925
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,1963042.878028
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,3,1.1 Bosque,2,1. Bosque,8161217.984401
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1606649.551211
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,15,3.1 Pastura,2,3. Agropecuario,63719.019532
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,897237.430110
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,19,3.2.1 Cultivos temporales,3,3. Agropecuario,6823.030835
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,21,3.3 Mosaico agropecuario,2,3. Agropecuario,4.830939
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,522.835577
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,24,4.4. Infraestructura,2,4. No Vegetado,7877.637146
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,556303.754315
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,173542.204744
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,204416.732402
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,36,3.2.2 Cultivos perennes,3,3. Agropecuario,179.229581
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1046394.865398
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1016544.764410
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,67,1.2 Bosque achaparrado,2,1. Bosque,86161.081788
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,27012.965137
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,21,3.3 Mosaico agropecuario,2,3. Agropecuario,6.732549
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1460.890957
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,24,4.4. Infraestructura,2,4. No Vegetado,16849.299230
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1236999.471462
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,762443.177298
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,2052153.016164
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,36,3.2.2 Cultivos perennes,3,3. Agropecuario,190.062414
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2163706.912763
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3682566.979171
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,67,1.2 Bosque achaparrado,2,1. Bosque,223537.468210
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,413773.546998
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,79,3.4.1 Coníferas,3,3. Agropecuario,6123.287785
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,623.572752
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,258427.444743
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,3,1.1 Bosque,2,1. Bosque,3498142.855032
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,644065.212031
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,15,3.1 Pastura,2,3. Agropecuario,65621.102062
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,786032.520424
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,1967687.628738
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,3,1.1 Bosque,2,1. Bosque,8166414.632897
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1646873.458405
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,15,3.1 Pastura,2,3. Agropecuario,65986.744879
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,835787.682940
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,19,3.2.1 Cultivos temporales,3,3. Agropecuario,6405.184439
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,21,3.3 Mosaico agropecuario,2,3. Agropecuario,2.137732
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,524.302659
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,24,4.4. Infraestructura,2,4. No Vegetado,7907.082247
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,569367.994293
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,173016.631903
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,191252.802987
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,36,3.2.2 Cultivos perennes,3,3. Agropecuario,240.748275
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1044176.216248
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1016154.969387
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,67,1.2 Bosque achaparrado,2,1. Bosque,86150.703178
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,33337.356046
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,21,3.3 Mosaico agropecuario,2,3. Agropecuario,4.713550
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1460.010827
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,24,4.4. Infraestructura,2,4. No Vegetado,16928.109130
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1281618.496360
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,757399.584425
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,2004520.545143
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,36,3.2.2 Cultivos perennes,3,3. Agropecuario,254.208082
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2179750.304608
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3668099.243379
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,67,1.2 Bosque achaparrado,2,1. Bosque,223583.052277
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,445469.959796
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,79,3.4.1 Coníferas,3,3. Agropecuario,5878.796639
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,813.000541
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,260133.117637
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,3,1.1 Bosque,2,1. Bosque,3494258.647196
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,644001.887582
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,15,3.1 Pastura,2,3. Agropecuario,66263.246702
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,792809.044455
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,1971146.083012
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,3,1.1 Bosque,2,1. Bosque,8165946.483474
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1648263.036926
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,15,3.1 Pastura,2,3. Agropecuario,66642.142853
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,848457.861972
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,19,3.2.1 Cultivos temporales,3,3. Agropecuario,6210.238205
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.884963
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,515.402317
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,24,4.4. Infraestructura,2,4. No Vegetado,7947.518072
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,575565.653255
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,172011.427534
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,187620.586114
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,36,3.2.2 Cultivos perennes,3,3. Agropecuario,241.448752
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1041041.073560
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1015352.600677
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,67,1.2 Bosque achaparrado,2,1. Bosque,86147.377000
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31663.222428
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,21,3.3 Mosaico agropecuario,2,3. Agropecuario,6.787699
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1455.556263
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,24,4.4. Infraestructura,2,4. No Vegetado,17042.115013
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1303756.626221
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,749388.870509
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,1986774.557386
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,36,3.2.2 Cultivos perennes,3,3. Agropecuario,257.371390
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2177399.437969
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3651067.577998
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,67,1.2 Bosque achaparrado,2,1. Bosque,223957.258380
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,474141.092048
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,79,3.4.1 Coníferas,3,3. Agropecuario,6095.089650
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,848.616890
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,260439.809630
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,3,1.1 Bosque,2,1. Bosque,3491807.783239
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,625703.321433
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,15,3.1 Pastura,2,3. Agropecuario,67460.246629
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,812717.494718
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,1972793.582896
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,3,1.1 Bosque,2,1. Bosque,8166183.998474
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1613688.875847
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,15,3.1 Pastura,2,3. Agropecuario,67870.338065
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,921817.846012
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,19,3.2.1 Cultivos temporales,3,3. Agropecuario,5874.908957
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,21,3.3 Mosaico agropecuario,2,3. Agropecuario,6.287723
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,566.273844
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,24,4.4. Infraestructura,2,4. No Vegetado,7970.537754
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,576855.673198
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,172530.582057
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,189281.468493
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,36,3.2.2 Cultivos perennes,3,3. Agropecuario,257.643970
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1038911.153101
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1014561.224609
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,67,1.2 Bosque achaparrado,2,1. Bosque,86149.312809
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31199.794212
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,21,3.3 Mosaico agropecuario,2,3. Agropecuario,9.598656
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1506.424390
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,24,4.4. Infraestructura,2,4. No Vegetado,17148.185590
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1314056.127262
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,745589.081896
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,2001046.557921
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,36,3.2.2 Cultivos perennes,3,3. Agropecuario,275.583536
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2151690.939333
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3640918.800043
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,67,1.2 Bosque achaparrado,2,1. Bosque,224024.254722
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,477271.330292
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,79,3.4.1 Coníferas,3,3. Agropecuario,7407.097732
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,684.825722
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,259318.397163
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,3,1.1 Bosque,2,1. Bosque,3489645.589215
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,646839.258189
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,15,3.1 Pastura,2,3. Agropecuario,67988.781662
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,791438.056620
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,1966537.298307
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,3,1.1 Bosque,2,1. Bosque,8169733.881806
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1641644.797112
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,15,3.1 Pastura,2,3. Agropecuario,68462.795785
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,903194.801779
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,19,3.2.1 Cultivos temporales,3,3. Agropecuario,5718.730067
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,21,3.3 Mosaico agropecuario,2,3. Agropecuario,10.481470
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,570.413376
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,24,4.4. Infraestructura,2,4. No Vegetado,7992.600536
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,588008.779277
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,172959.193332
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,182436.669021
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,36,3.2.2 Cultivos perennes,3,3. Agropecuario,286.466708
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1039609.076991
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1013524.061007
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,67,1.2 Bosque achaparrado,2,1. Bosque,86147.419175
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,26929.095018
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,21,3.3 Mosaico agropecuario,2,3. Agropecuario,12.198795
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1505.464128
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,24,4.4. Infraestructura,2,4. No Vegetado,17284.947182
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1341160.074796
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,743792.157733
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,1981331.001390
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,36,3.2.2 Cultivos perennes,3,3. Agropecuario,316.637051
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2147585.156814
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3663409.587917
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,67,1.2 Bosque achaparrado,2,1. Bosque,224082.750075
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,437184.229555
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,79,3.4.1 Coníferas,3,3. Agropecuario,9629.023526
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,661.830505
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,258798.739968
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,3,1.1 Bosque,2,1. Bosque,3487829.644088
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,684749.078178
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,15,3.1 Pastura,2,3. Agropecuario,70582.687970
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,756438.577871
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,1961426.262172
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,3,1.1 Bosque,2,1. Bosque,8176118.408073
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1673594.331627
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,15,3.1 Pastura,2,3. Agropecuario,71219.404203
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,868426.276701
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,19,3.2.1 Cultivos temporales,3,3. Agropecuario,5102.712139
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,21,3.3 Mosaico agropecuario,2,3. Agropecuario,6.255805
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,583.619760
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,24,4.4. Infraestructura,2,4. No Vegetado,8028.466598
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,593201.696588
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,172341.971853
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,178680.422652
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,36,3.2.2 Cultivos perennes,3,3. Agropecuario,312.677497
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1039728.758797
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1012329.452030
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,67,1.2 Bosque achaparrado,2,1. Bosque,86146.106693
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,20778.923127
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,21,3.3 Mosaico agropecuario,2,3. Agropecuario,9.988893
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1516.165490
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,24,4.4. Infraestructura,2,4. No Vegetado,17414.147649
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1376280.769688
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,745808.626553
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,1951903.728172
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,36,3.2.2 Cultivos perennes,3,3. Agropecuario,350.373614
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2158507.685442
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3658421.131985
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,67,1.2 Bosque achaparrado,2,1. Bosque,224302.107563
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,432758.061195
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,79,3.4.1 Coníferas,3,3. Agropecuario,11673.296049
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,757.341997
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,259305.186945
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,3,1.1 Bosque,2,1. Bosque,3485326.657666
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,692882.753059
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,15,3.1 Pastura,2,3. Agropecuario,70774.768513
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,747272.381284
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,1964057.001256
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,3,1.1 Bosque,2,1. Bosque,8164043.888166
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1680987.905861
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,15,3.1 Pastura,2,3. Agropecuario,71555.250523
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,861890.817734
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4968.157051
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,21,3.3 Mosaico agropecuario,2,3. Agropecuario,6.354434
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,591.370159
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,24,4.4. Infraestructura,2,4. No Vegetado,8106.249603
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,602785.935027
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,170696.003498
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,174070.821436
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,36,3.2.2 Cultivos perennes,3,3. Agropecuario,370.387789
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1037390.544136
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1011809.439896
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,67,1.2 Bosque achaparrado,2,1. Bosque,86145.166378
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,21617.378406
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,21,3.3 Mosaico agropecuario,2,3. Agropecuario,10.162581
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1514.548654
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,24,4.4. Infraestructura,2,4. No Vegetado,17575.814806
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1399521.124082
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,738592.682237
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,1930900.021852
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,36,3.2.2 Cultivos perennes,3,3. Agropecuario,409.745500
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2151587.023653
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3664755.338841
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,67,1.2 Bosque achaparrado,2,1. Bosque,224168.623117
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,421943.295994
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,79,3.4.1 Coníferas,3,3. Agropecuario,13009.730748
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,713.636050
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,260319.061737
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,3,1.1 Bosque,2,1. Bosque,3483390.461583
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,668053.093337
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,15,3.1 Pastura,2,3. Agropecuario,71179.870207
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,767201.727616
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,1968725.189724
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,3,1.1 Bosque,2,1. Bosque,8170505.694454
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1657378.741943
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,15,3.1 Pastura,2,3. Agropecuario,72141.446433
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,881816.870701
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,19,3.2.1 Cultivos temporales,3,3. Agropecuario,5023.278450
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,21,3.3 Mosaico agropecuario,2,3. Agropecuario,5.947448
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,579.187347
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,24,4.4. Infraestructura,2,4. No Vegetado,8132.690526
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,605542.192107
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,170311.797128
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,170463.743644
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,36,3.2.2 Cultivos perennes,3,3. Agropecuario,370.210784
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1037097.661908
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1010946.990185
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,67,1.2 Bosque achaparrado,2,1. Bosque,86175.169557
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,27418.155894
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,21,3.3 Mosaico agropecuario,2,3. Agropecuario,8.839688
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1499.793864
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,24,4.4. Infraestructura,2,4. No Vegetado,17661.785475
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1410877.472270
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,739262.738675
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,1922705.293392
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,36,3.2.2 Cultivos perennes,3,3. Agropecuario,410.062423
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2149656.227981
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3690197.760096
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,67,1.2 Bosque achaparrado,2,1. Bosque,224148.081433
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,390677.675158
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,79,3.4.1 Coníferas,3,3. Agropecuario,15387.554344
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,722.151174
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,260694.577969
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,3,1.1 Bosque,2,1. Bosque,3480856.469225
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,631049.301105
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,15,3.1 Pastura,2,3. Agropecuario,72248.971548
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,806884.997203
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,1968844.148211
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,3,1.1 Bosque,2,1. Bosque,8151553.175685
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1620526.821071
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,15,3.1 Pastura,2,3. Agropecuario,73426.783722
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,918001.035200
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4732.308360
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,21,3.3 Mosaico agropecuario,2,3. Agropecuario,3.735920
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,607.829279
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,24,4.4. Infraestructura,2,4. No Vegetado,8170.289782
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,599738.583153
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,170798.308528
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,168596.243805
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,36,3.2.2 Cultivos perennes,3,3. Agropecuario,372.039759
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1039221.430231
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1010307.911294
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,67,1.2 Bosque achaparrado,2,1. Bosque,86157.118077
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,28659.527138
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,21,3.3 Mosaico agropecuario,2,3. Agropecuario,5.453245
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1525.993864
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,24,4.4. Infraestructura,2,4. No Vegetado,17785.582016
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1393820.577771
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,740522.319701
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,1918398.216540
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,36,3.2.2 Cultivos perennes,3,3. Agropecuario,412.198572
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2148410.796832
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3712415.715647
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,67,1.2 Bosque achaparrado,2,1. Bosque,223346.910236
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,351483.091731
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,79,3.4.1 Coníferas,3,3. Agropecuario,18565.118876
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,734.255355
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,260740.392432
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,3,1.1 Bosque,2,1. Bosque,3476141.845021
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,660590.772951
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,15,3.1 Pastura,2,3. Agropecuario,73912.753021
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,775281.187910
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,1966293.129112
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,3,1.1 Bosque,2,1. Bosque,8084883.360552
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1647675.164595
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,15,3.1 Pastura,2,3. Agropecuario,75170.135931
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,854986.109292
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4450.455101
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,21,3.3 Mosaico agropecuario,2,3. Agropecuario,3.610623
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,584.255821
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,24,4.4. Infraestructura,2,4. No Vegetado,8170.289782
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,598416.485275
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,170955.467335
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,167705.475039
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,36,3.2.2 Cultivos perennes,3,3. Agropecuario,332.117015
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1040278.677427
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1010310.515186
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,67,1.2 Bosque achaparrado,2,1. Bosque,86121.878749
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,28950.769024
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,21,3.3 Mosaico agropecuario,2,3. Agropecuario,5.327948
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1489.166465
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,24,4.4. Infraestructura,2,4. No Vegetado,17785.582016
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1372382.881351
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,736979.989477
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,1899515.975160
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,36,3.2.2 Cultivos perennes,3,3. Agropecuario,372.275828
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,2157488.238070
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3653730.383827
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,67,1.2 Bosque achaparrado,2,1. Bosque,222023.716580
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,366318.297302
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,79,3.4.1 Coníferas,3,3. Agropecuario,21709.060173
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,1500.361977
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,260059.700338
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,3,1.1 Bosque,2,1. Bosque,3373544.128287
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,640111.847400
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,15,3.1 Pastura,2,3. Agropecuario,73898.915408
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,765673.229340
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,1951670.648585
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,3,1.1 Bosque,2,1. Bosque,7168726.986248
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,1421417.020970
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,15,3.1 Pastura,2,3. Agropecuario,75153.041576
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,842602.136117
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,19,3.2.1 Cultivos temporales,3,3. Agropecuario,4438.678779
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,21,3.3 Mosaico agropecuario,2,3. Agropecuario,3.610623
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,462.126352
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,24,4.4. Infraestructura,2,4. No Vegetado,8170.289782
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,591769.871364
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,170955.467335
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,167705.475039
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,36,3.2.2 Cultivos perennes,3,3. Agropecuario,332.117015
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1037946.691641
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1002806.901370
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,67,1.2 Bosque achaparrado,2,1. Bosque,85757.459692
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,28643.527927
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,21,3.3 Mosaico agropecuario,2,3. Agropecuario,5.327948
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,1260.050317
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,24,4.4. Infraestructura,2,4. No Vegetado,17785.582016
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1188051.828889
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,736979.989477
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,1899515.975160
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,36,3.2.2 Cultivos perennes,3,3. Agropecuario,372.275828
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,1957850.956484
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,3072030.674149
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,67,1.2 Bosque achaparrado,2,1. Bosque,202890.764035
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,360769.065552
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,79,3.4.1 Coníferas,3,3. Agropecuario,23023.723939
 reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,618.486577
-reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,255459.456802
+reglas,Patagonia,Región de Aysén del Gral.Ibañez del Campo; Región de Magallanes y Antártica Chilena,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,1688187.231546

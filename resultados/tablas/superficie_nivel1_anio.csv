@@ -6202,3 +6202,158 @@ reglas,e14,2026,2. Vegetación herbácea y arbustiva,2089382.215745
 reglas,e14,2026,3. Agropecuario,1510.632772
 reglas,e14,2026,4. No Vegetado,344638.054384
 reglas,e14,2026,5. Cuerpo de agua,124991.221822
+reglas,e15,1996,1. Bosque,4423057.970559
+reglas,e15,1996,2. Vegetación herbácea y arbustiva,4798037.882818
+reglas,e15,1996,3. Agropecuario,22.858791
+reglas,e15,1996,4. No Vegetado,2090564.677227
+reglas,e15,1996,5. Cuerpo de agua,2552664.098757
+reglas,e15,1997,1. Bosque,4417931.302308
+reglas,e15,1997,2. Vegetación herbácea y arbustiva,4791739.221246
+reglas,e15,1997,3. Agropecuario,22.858791
+reglas,e15,1997,4. No Vegetado,2089654.000492
+reglas,e15,1997,5. Cuerpo de agua,2552664.098757
+reglas,e15,1998,1. Bosque,4396589.680695
+reglas,e15,1998,2. Vegetación herbácea y arbustiva,4767113.128216
+reglas,e15,1998,3. Agropecuario,22.858791
+reglas,e15,1998,4. No Vegetado,2078744.059216
+reglas,e15,1998,5. Cuerpo de agua,2552664.098757
+reglas,e15,1999,1. Bosque,4344727.500632
+reglas,e15,1999,2. Vegetación herbácea y arbustiva,4701982.437145
+reglas,e15,1999,3. Agropecuario,22.858791
+reglas,e15,1999,4. No Vegetado,2044139.350179
+reglas,e15,1999,5. Cuerpo de agua,2559286.001510
+reglas,e15,2000,1. Bosque,4590920.116760
+reglas,e15,2000,2. Vegetación herbácea y arbustiva,4992409.793847
+reglas,e15,2000,3. Agropecuario,23.483136
+reglas,e15,2000,4. No Vegetado,2259709.117089
+reglas,e15,2000,5. Cuerpo de agua,2596089.733880
+reglas,e15,2001,1. Bosque,4740042.167640
+reglas,e15,2001,2. Vegetación herbácea y arbustiva,5092204.733753
+reglas,e15,2001,3. Agropecuario,23.483136
+reglas,e15,2001,4. No Vegetado,2297951.628679
+reglas,e15,2001,5. Cuerpo de agua,2615911.089745
+reglas,e15,2002,1. Bosque,4757042.371321
+reglas,e15,2002,2. Vegetación herbácea y arbustiva,5163811.193514
+reglas,e15,2002,3. Agropecuario,23.483136
+reglas,e15,2002,4. No Vegetado,2289379.813486
+reglas,e15,2002,5. Cuerpo de agua,2623924.872737
+reglas,e15,2003,1. Bosque,4789223.490386
+reglas,e15,2003,2. Vegetación herbácea y arbustiva,5226907.948114
+reglas,e15,2003,3. Agropecuario,23.483136
+reglas,e15,2003,4. No Vegetado,2298565.524355
+reglas,e15,2003,5. Cuerpo de agua,2597360.781432
+reglas,e15,2004,1. Bosque,4827754.719036
+reglas,e15,2004,2. Vegetación herbácea y arbustiva,5290059.364884
+reglas,e15,2004,3. Agropecuario,23.483136
+reglas,e15,2004,4. No Vegetado,2316172.005365
+reglas,e15,2004,5. Cuerpo de agua,2585798.780681
+reglas,e15,2005,1. Bosque,4820502.327266
+reglas,e15,2005,2. Vegetación herbácea y arbustiva,5341025.718894
+reglas,e15,2005,3. Agropecuario,23.483136
+reglas,e15,2005,4. No Vegetado,2337947.544805
+reglas,e15,2005,5. Cuerpo de agua,2578342.344256
+reglas,e15,2006,1. Bosque,4843311.388872
+reglas,e15,2006,2. Vegetación herbácea y arbustiva,5279305.680550
+reglas,e15,2006,3. Agropecuario,23.483136
+reglas,e15,2006,4. No Vegetado,2331037.143001
+reglas,e15,2006,5. Cuerpo de agua,2550964.332450
+reglas,e15,2007,1. Bosque,4847447.902355
+reglas,e15,2007,2. Vegetación herbácea y arbustiva,5290956.230881
+reglas,e15,2007,3. Agropecuario,23.483136
+reglas,e15,2007,4. No Vegetado,2362628.516411
+reglas,e15,2007,5. Cuerpo de agua,2552537.832122
+reglas,e15,2008,1. Bosque,4825351.023739
+reglas,e15,2008,2. Vegetación herbácea y arbustiva,5269524.029727
+reglas,e15,2008,3. Agropecuario,23.483136
+reglas,e15,2008,4. No Vegetado,2358892.674102
+reglas,e15,2008,5. Cuerpo de agua,2547493.952603
+reglas,e15,2009,1. Bosque,4802413.052519
+reglas,e15,2009,2. Vegetación herbácea y arbustiva,5239109.919983
+reglas,e15,2009,3. Agropecuario,23.426374
+reglas,e15,2009,4. No Vegetado,2337606.028220
+reglas,e15,2009,5. Cuerpo de agua,2539553.093253
+reglas,e15,2010,1. Bosque,4805220.783913
+reglas,e15,2010,2. Vegetación herbácea y arbustiva,5269332.723130
+reglas,e15,2010,3. Agropecuario,24.888386
+reglas,e15,2010,4. No Vegetado,2362031.969358
+reglas,e15,2010,5. Cuerpo de agua,2532579.114721
+reglas,e15,2011,1. Bosque,4836085.687974
+reglas,e15,2011,2. Vegetación herbácea y arbustiva,5279887.432176
+reglas,e15,2011,3. Agropecuario,24.944473
+reglas,e15,2011,4. No Vegetado,2368081.999964
+reglas,e15,2011,5. Cuerpo de agua,2528028.069638
+reglas,e15,2012,1. Bosque,4857793.555456
+reglas,e15,2012,2. Vegetación herbácea y arbustiva,5267024.957085
+reglas,e15,2012,3. Agropecuario,25.000310
+reglas,e15,2012,4. No Vegetado,2371779.675790
+reglas,e15,2012,5. Cuerpo de agua,2513067.678922
+reglas,e15,2013,1. Bosque,4875667.784595
+reglas,e15,2013,2. Vegetación herbácea y arbustiva,5300755.896587
+reglas,e15,2013,3. Agropecuario,27.321810
+reglas,e15,2013,4. No Vegetado,2395620.547605
+reglas,e15,2013,5. Cuerpo de agua,2501288.998163
+reglas,e15,2014,1. Bosque,4951190.479097
+reglas,e15,2014,2. Vegetación herbácea y arbustiva,5286673.323744
+reglas,e15,2014,3. Agropecuario,85.602828
+reglas,e15,2014,4. No Vegetado,2407194.298782
+reglas,e15,2014,5. Cuerpo de agua,2487300.432218
+reglas,e15,2015,1. Bosque,4969915.108291
+reglas,e15,2015,2. Vegetación herbácea y arbustiva,5289806.188304
+reglas,e15,2015,3. Agropecuario,119.318900
+reglas,e15,2015,4. No Vegetado,2434674.056868
+reglas,e15,2015,5. Cuerpo de agua,2474591.757467
+reglas,e15,2016,1. Bosque,4975762.157733
+reglas,e15,2016,2. Vegetación herbácea y arbustiva,5296840.875810
+reglas,e15,2016,3. Agropecuario,284.181487
+reglas,e15,2016,4. No Vegetado,2447132.196440
+reglas,e15,2016,5. Cuerpo de agua,2460732.176526
+reglas,e15,2017,1. Bosque,4982422.143859
+reglas,e15,2017,2. Vegetación herbácea y arbustiva,5312235.860193
+reglas,e15,2017,3. Agropecuario,381.678442
+reglas,e15,2017,4. No Vegetado,2480663.050922
+reglas,e15,2017,5. Cuerpo de agua,2421566.395021
+reglas,e15,2018,1. Bosque,4987490.219760
+reglas,e15,2018,2. Vegetación herbácea y arbustiva,5335454.234597
+reglas,e15,2018,3. Agropecuario,399.721525
+reglas,e15,2018,4. No Vegetado,2498327.111121
+reglas,e15,2018,5. Cuerpo de agua,2400136.594117
+reglas,e15,2019,1. Bosque,4990935.158003
+reglas,e15,2019,2. Vegetación herbácea y arbustiva,5343666.422175
+reglas,e15,2019,3. Agropecuario,431.341935
+reglas,e15,2019,4. No Vegetado,2502451.530410
+reglas,e15,2019,5. Cuerpo de agua,2408328.641384
+reglas,e15,2020,1. Bosque,4996528.538381
+reglas,e15,2020,2. Vegetación herbácea y arbustiva,5336081.723329
+reglas,e15,2020,3. Agropecuario,505.901791
+reglas,e15,2020,4. No Vegetado,2513941.669199
+reglas,e15,2020,5. Cuerpo de agua,2393246.107491
+reglas,e15,2021,1. Bosque,5005059.614431
+reglas,e15,2021,2. Vegetación herbácea y arbustiva,5339125.691438
+reglas,e15,2021,3. Agropecuario,678.145438
+reglas,e15,2021,4. No Vegetado,2546119.362474
+reglas,e15,2021,5. Cuerpo de agua,2370242.819331
+reglas,e15,2022,1. Bosque,4995084.279742
+reglas,e15,2022,2. Vegetación herbácea y arbustiva,5331518.865413
+reglas,e15,2022,3. Agropecuario,823.647868
+reglas,e15,2022,4. No Vegetado,2563546.821331
+reglas,e15,2022,5. Cuerpo de agua,2348166.435917
+reglas,e15,2023,1. Bosque,5003345.071055
+reglas,e15,2023,2. Vegetación herbácea y arbustiva,5319963.154398
+reglas,e15,2023,3. Agropecuario,1004.320105
+reglas,e15,2023,4. No Vegetado,2571931.788630
+reglas,e15,2023,5. Cuerpo de agua,2344666.858726
+reglas,e15,2024,1. Bosque,4985050.200344
+reglas,e15,2024,2. Vegetación herbácea y arbustiva,5295181.884862
+reglas,e15,2024,3. Agropecuario,1219.688312
+reglas,e15,2024,4. No Vegetado,2557963.628912
+reglas,e15,2024,5. Cuerpo de agua,2343016.755445
+reglas,e15,2025,1. Bosque,4918307.895707
+reglas,e15,2025,2. Vegetación herbácea y arbustiva,5223148.650551
+reglas,e15,2025,3. Agropecuario,1299.259048
+reglas,e15,2025,4. No Vegetado,2523667.137389
+reglas,e15,2025,5. Cuerpo de agua,2320912.258037
+reglas,e15,2026,1. Bosque,4017744.302562
+reglas,e15,2026,2. Vegetación herbácea y arbustiva,4207350.812007
+reglas,e15,2026,3. Agropecuario,1296.002306
+reglas,e15,2026,4. No Vegetado,2071533.061208
+reglas,e15,2026,5. Cuerpo de agua,2320912.258037

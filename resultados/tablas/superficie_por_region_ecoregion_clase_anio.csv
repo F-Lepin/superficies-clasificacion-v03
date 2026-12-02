@@ -74866,3 +74866,1394 @@ reglas,e14,-1,Fuera de las regiones administrativas,2026,63,2.3 Estepa,2,2. Vege
 reglas,e14,-1,Fuera de las regiones administrativas,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,278.370602
 reglas,e14,-1,Fuera de las regiones administrativas,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,109.864101
 reglas,e14,-1,Fuera de las regiones administrativas,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,1662.997994
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,3,1.1 Bosque,2,1. Bosque,1188197.689571
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,218443.647218
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,933.311655
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,378.628251
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,24,4.4. Infraestructura,2,4. No Vegetado,2483.202073
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,203632.232326
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,235799.679029
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,882229.897820
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,178001.731137
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,454710.433440
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,67,1.2 Bosque achaparrado,2,1. Bosque,49843.274565
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,91149.051475
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,605077.012189
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,3,1.1 Bosque,2,1. Bosque,1188197.689571
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,218443.647218
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,933.311655
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,378.628251
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,24,4.4. Infraestructura,2,4. No Vegetado,2483.202073
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,203632.232326
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,235799.679029
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,882229.897820
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,178001.731137
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,454710.433440
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,67,1.2 Bosque achaparrado,2,1. Bosque,49843.274565
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,91149.051475
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,605077.012189
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,3,1.1 Bosque,2,1. Bosque,1189248.402572
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,218872.671568
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,933.373087
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,376.630387
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,24,4.4. Infraestructura,2,4. No Vegetado,2483.202073
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,201539.267400
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,235799.679029
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,882229.897820
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,178178.921429
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,455203.498761
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,67,1.2 Bosque achaparrado,2,1. Bosque,49807.504174
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,91128.363349
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,605067.064684
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,3,1.1 Bosque,2,1. Bosque,1190402.732325
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,219446.530558
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,945.306084
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,370.074830
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,24,4.4. Infraestructura,2,4. No Vegetado,2485.290807
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,200731.425617
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,235141.710391
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,882229.897820
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,178338.211043
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,456600.418804
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,67,1.2 Bosque achaparrado,2,1. Bosque,49775.332365
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,88958.358852
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,604934.279780
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,3,1.1 Bosque,2,1. Bosque,1205839.201022
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,224710.883126
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,954.025348
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,368.263061
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,24,4.4. Infraestructura,2,4. No Vegetado,2486.273846
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,203949.388411
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,235692.534883
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,889830.263196
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,182747.929669
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,460249.978951
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,67,1.2 Bosque achaparrado,2,1. Bosque,50871.309312
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,87028.009731
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,628488.428468
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,3,1.1 Bosque,2,1. Bosque,1215198.997385
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226561.834154
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1043.018590
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,358.733998
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,24,4.4. Infraestructura,2,4. No Vegetado,2487.408567
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,210671.634031
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,236867.024599
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,872673.911752
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,182106.846802
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,475562.227259
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,67,1.2 Bosque achaparrado,2,1. Bosque,50869.818034
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,65834.362387
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,634620.524103
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,3,1.1 Bosque,2,1. Bosque,1213940.040883
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,227036.719038
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1367.935952
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,354.101097
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,24,4.4. Infraestructura,2,4. No Vegetado,2488.076690
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,207927.585486
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,236187.422011
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,876854.170276
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,180811.607232
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,476228.687428
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,67,1.2 Bosque achaparrado,2,1. Bosque,50860.304417
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,69631.633710
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,629479.100762
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,3,1.1 Bosque,2,1. Bosque,1204946.810436
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226789.610901
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1544.484151
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,348.500621
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,24,4.4. Infraestructura,2,4. No Vegetado,2488.443388
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,207849.919453
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239704.318676
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,868609.582546
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,179506.835277
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,457005.692324
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,67,1.2 Bosque achaparrado,2,1. Bosque,50853.082420
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,101498.930875
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,632930.081087
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,3,1.1 Bosque,2,1. Bosque,1204808.317079
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226791.403263
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1588.445624
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,351.542925
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,24,4.4. Infraestructura,2,4. No Vegetado,2491.132607
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,206893.973965
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,238665.732280
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,865930.228912
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,177995.359744
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,455578.144795
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,67,1.2 Bosque achaparrado,2,1. Bosque,50691.545055
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,105909.364870
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,634978.049259
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,3,1.1 Bosque,2,1. Bosque,1201497.786571
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226788.167750
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1681.644962
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,352.103135
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,24,4.4. Infraestructura,2,4. No Vegetado,2494.661731
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,207908.793983
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239543.316279
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,859360.133686
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,182066.591345
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,456186.448202
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,67,1.2 Bosque achaparrado,2,1. Bosque,50676.402127
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,106137.374210
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,639562.945165
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,3,1.1 Bosque,2,1. Bosque,1199646.958532
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,224588.035632
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1917.200490
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,348.836944
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,24,4.4. Infraestructura,2,4. No Vegetado,2500.132641
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,211288.380758
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239541.586379
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,848486.908359
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,178692.350786
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,453444.774408
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,67,1.2 Bosque achaparrado,2,1. Bosque,50600.984283
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,118133.540353
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,642745.476228
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,3,1.1 Bosque,2,1. Bosque,1202040.210865
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,224645.635988
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2038.560979
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,346.085556
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,24,4.4. Infraestructura,2,4. No Vegetado,2509.430729
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,210689.673840
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239756.180489
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,847751.991866
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,180811.761803
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,460101.360450
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,67,1.2 Bosque achaparrado,2,1. Bosque,50518.340111
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,109278.747572
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,643084.877897
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,3,1.1 Bosque,2,1. Bosque,1200756.547467
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,223427.955498
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2254.662591
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,348.455314
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,24,4.4. Infraestructura,2,4. No Vegetado,2512.579091
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,211329.176963
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,240377.353339
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,843313.317858
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,178828.056511
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,453064.591287
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,67,1.2 Bosque achaparrado,2,1. Bosque,50489.531664
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,122387.196088
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,644625.478792
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,3,1.1 Bosque,2,1. Bosque,1203652.795698
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,224931.499032
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2410.009952
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,344.162178
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,24,4.4. Infraestructura,2,4. No Vegetado,2516.111725
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,207444.468502
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239839.953779
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,845263.489816
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,182343.755224
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,462459.462660
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,67,1.2 Bosque achaparrado,2,1. Bosque,50426.811107
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,107432.869778
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,643964.170924
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,3,1.1 Bosque,2,1. Bosque,1198248.850387
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,223430.711159
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2302.845613
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,344.101411
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,24,4.4. Infraestructura,2,4. No Vegetado,2518.184270
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,206554.090266
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,240846.296983
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,841383.667964
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,181167.612137
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,454592.399609
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,67,1.2 Bosque achaparrado,2,1. Bosque,50365.769806
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,127867.823006
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,644140.486014
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,3,1.1 Bosque,2,1. Bosque,1200235.181252
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,223838.931144
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2313.770507
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,348.531582
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,24,4.4. Infraestructura,2,4. No Vegetado,2521.601418
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,202253.802960
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,240360.533253
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,843514.783890
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,182152.864848
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,459035.047902
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,67,1.2 Bosque achaparrado,2,1. Bosque,50321.309193
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,121456.634046
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,645485.169957
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,3,1.1 Bosque,2,1. Bosque,1202935.991607
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,224351.716709
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2363.639253
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,352.333258
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,24,4.4. Infraestructura,2,4. No Vegetado,2529.250033
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,205452.598022
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,240172.526826
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,839144.344702
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,182917.152971
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,463099.364358
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,67,1.2 Bosque achaparrado,2,1. Bosque,50314.528752
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,114184.638062
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,646896.397805
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,3,1.1 Bosque,2,1. Bosque,1202856.931026
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,224515.235905
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,15,3.1 Pastura,2,3. Agropecuario,2.394844
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2457.206096
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,354.523680
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,24,4.4. Infraestructura,2,4. No Vegetado,2535.375877
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,208978.784851
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,240432.283720
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,833390.525630
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,36,3.2.2 Cultivos perennes,3,3. Agropecuario,2.321500
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,182999.891803
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,463197.174285
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,67,1.2 Bosque achaparrado,2,1. Bosque,50313.057486
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,113731.032009
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,648135.756382
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,3,1.1 Bosque,2,1. Bosque,1211208.434638
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226752.532912
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,15,3.1 Pastura,2,3. Agropecuario,6.656346
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,2939.295657
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,359.474687
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,24,4.4. Infraestructura,2,4. No Vegetado,2542.666564
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,213718.792772
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239825.375168
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,826853.434169
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,36,3.2.2 Cultivos perennes,3,3. Agropecuario,5.025793
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,183898.209222
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,469654.064559
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,67,1.2 Bosque achaparrado,2,1. Bosque,50311.414462
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,96028.738944
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,649849.499032
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,3,1.1 Bosque,2,1. Bosque,1215965.028633
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226543.655445
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,15,3.1 Pastura,2,3. Agropecuario,12.119983
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,4171.264781
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,359.565651
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,24,4.4. Infraestructura,2,4. No Vegetado,2551.092045
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,217270.343391
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,238932.946512
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,822239.725618
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,36,3.2.2 Cultivos perennes,3,3. Agropecuario,6.369802
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184138.889097
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,477905.353764
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,67,1.2 Bosque achaparrado,2,1. Bosque,50307.858379
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,82750.752756
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,650718.882008
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,3,1.1 Bosque,2,1. Bosque,1217961.140046
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,225942.248744
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,15,3.1 Pastura,2,3. Agropecuario,13.921877
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,7111.742619
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.901610
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,359.879365
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,24,4.4. Infraestructura,2,4. No Vegetado,2554.568845
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,227113.245440
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,240657.282653
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,808776.550634
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,36,3.2.2 Cultivos perennes,3,3. Agropecuario,10.832833
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184354.261396
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,487134.265052
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,67,1.2 Bosque achaparrado,2,1. Bosque,50304.556808
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,68975.892140
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,652693.183611
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,3,1.1 Bosque,2,1. Bosque,1217510.872943
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,227068.567908
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,15,3.1 Pastura,2,3. Agropecuario,20.219724
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,5599.205759
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,21,3.3 Mosaico agropecuario,2,3. Agropecuario,2.575818
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,359.248914
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,24,4.4. Infraestructura,2,4. No Vegetado,2556.648938
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,242199.400220
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239488.195389
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,791858.978863
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,36,3.2.2 Cultivos perennes,3,3. Agropecuario,13.459807
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184309.117697
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,478792.507182
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,67,1.2 Bosque achaparrado,2,1. Bosque,50301.755189
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,79554.465642
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,653705.987368
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,3,1.1 Bosque,2,1. Bosque,1216088.127028
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,227506.820193
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,15,3.1 Pastura,2,3. Agropecuario,21.026836
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,5589.174418
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,21,3.3 Mosaico agropecuario,2,3. Agropecuario,4.902736
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,358.814101
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,24,4.4. Infraestructura,2,4. No Vegetado,2561.818689
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,246669.892662
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,238611.762929
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,787549.232788
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,36,3.2.2 Cultivos perennes,3,3. Agropecuario,15.922638
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184519.719428
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,474729.815267
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,67,1.2 Bosque achaparrado,2,1. Bosque,50300.354988
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,84990.539253
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,653693.413141
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,3,1.1 Bosque,2,1. Bosque,1215475.064984
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226441.035309
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,15,3.1 Pastura,2,3. Agropecuario,21.768238
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,8194.252460
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,21,3.3 Mosaico agropecuario,2,3. Agropecuario,3.310933
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,358.775949
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,24,4.4. Infraestructura,2,4. No Vegetado,2565.541347
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,245986.361563
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,237792.645318
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,792947.260000
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,36,3.2.2 Cultivos perennes,3,3. Agropecuario,17.939566
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184203.760474
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,470843.473980
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,67,1.2 Bosque achaparrado,2,1. Bosque,50299.684057
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,88625.893628
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,649663.675080
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,3,1.1 Bosque,2,1. Bosque,1218736.567649
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226874.261104
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,15,3.1 Pastura,2,3. Agropecuario,23.993514
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,8383.578431
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.717325
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,356.227445
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,24,4.4. Infraestructura,2,4. No Vegetado,2569.649299
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,252953.325727
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,237266.057152
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,788615.335672
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,36,3.2.2 Cultivos perennes,3,3. Agropecuario,30.170343
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184396.129303
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,479428.533575
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,67,1.2 Bosque achaparrado,2,1. Bosque,50298.164903
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,76149.714867
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,646587.928283
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,3,1.1 Bosque,2,1. Bosque,1220078.226771
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226836.351113
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,15,3.1 Pastura,2,3. Agropecuario,27.868602
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,8936.390894
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,21,3.3 Mosaico agropecuario,2,3. Agropecuario,3.733088
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,352.469401
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,24,4.4. Infraestructura,2,4. No Vegetado,2571.614358
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,255812.596616
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,239341.749151
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,782490.341706
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,36,3.2.2 Cultivos perennes,3,3. Agropecuario,37.696117
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184434.176766
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,482495.085406
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,67,1.2 Bosque achaparrado,2,1. Bosque,50297.794331
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,71106.572441
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,647573.162199
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,3,1.1 Bosque,2,1. Bosque,1218567.603427
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226954.677789
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,15,3.1 Pastura,2,3. Agropecuario,30.142265
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,9036.103309
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,21,3.3 Mosaico agropecuario,2,3. Agropecuario,2.205983
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,349.081945
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,24,4.4. Infraestructura,2,4. No Vegetado,2576.566080
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,263799.097971
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,237653.175629
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,773210.529073
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,36,3.2.2 Cultivos perennes,3,3. Agropecuario,39.357711
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184416.395295
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,481799.459446
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,67,1.2 Bosque achaparrado,2,1. Bosque,50297.676850
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,73042.071455
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,650527.372862
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,3,1.1 Bosque,2,1. Bosque,1221073.817483
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,226976.245805
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,15,3.1 Pastura,2,3. Agropecuario,30.819954
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,9098.796212
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.717325
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,349.274380
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,24,4.4. Infraestructura,2,4. No Vegetado,2579.793901
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,266659.518500
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,238443.614320
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,769371.202872
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,36,3.2.2 Cultivos perennes,3,3. Agropecuario,39.851639
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184819.008335
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,489792.551167
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,67,1.2 Bosque achaparrado,2,1. Bosque,50296.645344
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,61906.423810
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,651098.796652
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,3,1.1 Bosque,2,1. Bosque,1221843.300958
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,227024.892164
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,15,3.1 Pastura,2,3. Agropecuario,39.478575
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,9236.541876
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.717325
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,349.993335
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,24,4.4. Infraestructura,2,4. No Vegetado,2585.293634
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,269480.700496
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,238822.293146
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,765759.234381
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,36,3.2.2 Cultivos perennes,3,3. Agropecuario,40.158813
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,184812.618744
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,493451.199705
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,67,1.2 Bosque achaparrado,2,1. Bosque,50296.282140
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,57413.865369
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,650936.875359
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,3,1.1 Bosque,2,1. Bosque,1220903.438000
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,227362.723818
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,15,3.1 Pastura,2,3. Agropecuario,41.391330
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,8362.981540
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.717325
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,350.049044
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,24,4.4. Infraestructura,2,4. No Vegetado,2585.293634
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,273627.152097
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,238469.687018
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,761967.519856
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,36,3.2.2 Cultivos perennes,3,3. Agropecuario,40.158813
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,185412.624679
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,490882.407032
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,67,1.2 Bosque achaparrado,2,1. Bosque,50296.159944
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,60801.419267
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,650490.911676
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,3,1.1 Bosque,2,1. Bosque,1210898.320240
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,225911.918612
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,15,3.1 Pastura,2,3. Agropecuario,41.391330
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,8329.723566
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.717325
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,317.449424
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,24,4.4. Infraestructura,2,4. No Vegetado,2585.293634
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,271207.181835
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,238469.687018
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,761967.519856
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,36,3.2.2 Cultivos perennes,3,3. Agropecuario,40.158813
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,181291.093049
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,484476.266441
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,67,1.2 Bosque achaparrado,2,1. Bosque,50081.780381
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,60440.832290
+reglas,e15,11,Región de Aysén del Gral.Ibañez del Campo,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,637664.146125
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,3,1.1 Bosque,2,1. Bosque,2964042.889333
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,646708.051233
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,15,3.1 Pastura,2,3. Agropecuario,20.463947
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,13207.704297
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,663.555056
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,24,4.4. Infraestructura,2,4. No Vegetado,5342.309991
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,326660.920931
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,338448.126701
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,1071391.086993
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,772711.724301
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1621594.876381
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,67,1.2 Bosque achaparrado,2,1. Bosque,79264.784080
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,751586.496326
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,904941.400119
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,3,1.1 Bosque,2,1. Bosque,2959892.607411
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,645780.404727
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,15,3.1 Pastura,2,3. Agropecuario,20.463947
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,13207.339449
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,663.502457
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,24,4.4. Infraestructura,2,4. No Vegetado,5342.309991
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,326142.399176
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,338448.126701
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,1071391.086993
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,771799.144393
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1617766.300303
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,67,1.2 Bosque achaparrado,2,1. Bosque,79249.598079
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,751509.339525
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,904587.809005
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,3,1.1 Bosque,2,1. Bosque,2940442.277847
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,640733.512752
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,15,3.1 Pastura,2,3. Agropecuario,20.463947
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,13207.247187
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,654.347414
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,24,4.4. Infraestructura,2,4. No Vegetado,5468.935413
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,319374.132535
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,338448.126701
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,1071391.086993
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,767865.269107
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1603438.682759
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,67,1.2 Bosque achaparrado,2,1. Bosque,78710.101446
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,751215.343628
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,902792.343404
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,3,1.1 Bosque,2,1. Bosque,2891857.435419
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,631976.524722
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,15,3.1 Pastura,2,3. Agropecuario,20.463947
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,13334.501066
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,638.946027
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,24,4.4. Infraestructura,2,4. No Vegetado,5575.294989
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,299058.251900
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,345725.587075
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,1071006.553739
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,782814.013583
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1601630.150232
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,67,1.2 Bosque achaparrado,2,1. Bosque,77567.310715
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,682655.207108
+reglas,e15,12,Región de Magallanes y Antártica Chilena,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,889696.780629
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,3,1.1 Bosque,2,1. Bosque,3104227.567343
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,695991.451785
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,13400.614217
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,642.678466
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,24,4.4. Infraestructura,2,4. No Vegetado,5651.607985
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,366420.773555
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,346099.606398
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,1099529.508799
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,834645.945940
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1773190.734164
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,67,1.2 Bosque achaparrado,2,1. Bosque,80905.983375
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,669595.710935
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,1007267.210927
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,3,1.1 Bosque,2,1. Bosque,3230771.230562
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,731805.389608
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,13484.856236
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,630.188771
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,24,4.4. Infraestructura,2,4. No Vegetado,5721.089538
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,391152.178966
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,346155.658053
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,1135251.417127
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,841399.129672
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1875047.755219
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,67,1.2 Bosque achaparrado,2,1. Bosque,84891.804547
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,623252.694493
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,1006192.794910
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,3,1.1 Bosque,2,1. Bosque,3243101.294274
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,736557.631980
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,14007.642754
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,623.756200
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,24,4.4. Infraestructura,2,4. No Vegetado,5786.187707
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,403038.027395
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,350647.710662
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,1135267.872749
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,810558.277027
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1865793.750939
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,67,1.2 Bosque achaparrado,2,1. Bosque,85506.510117
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,720924.607094
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,992822.680012
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,3,1.1 Bosque,2,1. Bosque,3279808.495920
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,745946.498226
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,14107.268339
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,604.351936
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,24,4.4. Infraestructura,2,4. No Vegetado,5816.145628
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,398661.114484
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,365996.993375
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,1097637.329962
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,815858.863246
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1876067.299351
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,67,1.2 Bosque achaparrado,2,1. Bosque,87066.008728
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,746369.658504
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,1002933.726117
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,3,1.1 Bosque,2,1. Bosque,3314422.124605
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,758298.807120
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,14170.566410
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,598.494398
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,24,4.4. Infraestructura,2,4. No Vegetado,5847.523233
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,409567.477181
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,362908.081679
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,1093013.378524
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,834620.145781
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1919030.885360
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,67,1.2 Bosque achaparrado,2,1. Bosque,87612.412320
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,732188.941778
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,1008330.293817
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,3,1.1 Bosque,2,1. Bosque,3309095.122139
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,761954.533156
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,14341.766462
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,598.669656
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,24,4.4. Infraestructura,2,4. No Vegetado,5895.723161
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,412466.453070
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,366065.905117
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,1087939.543535
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,860681.104522
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1874705.262326
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,67,1.2 Bosque achaparrado,2,1. Bosque,87806.744823
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,792118.580022
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,1021533.382129
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,3,1.1 Bosque,2,1. Bosque,3331194.638897
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,755085.790416
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,14811.545258
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,588.376407
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,24,4.4. Infraestructura,2,4. No Vegetado,5930.395860
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,399564.615466
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,359317.156293
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,1078338.833729
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,877270.314501
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1958864.005798
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,67,1.2 Bosque achaparrado,2,1. Bosque,87240.999478
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,636768.319857
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,1021192.121828
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,3,1.1 Bosque,2,1. Bosque,3333645.395146
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,755923.108547
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,15216.796464
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,584.944798
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,24,4.4. Infraestructura,2,4. No Vegetado,5988.193444
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,417275.428070
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,359866.825550
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,1079866.717729
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,897878.949839
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1973334.802707
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,67,1.2 Bosque achaparrado,2,1. Bosque,87003.196368
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,612240.711690
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,1035327.863055
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,3,1.1 Bosque,2,1. Bosque,3314860.196740
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,746059.353684
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,15,3.1 Pastura,2,3. Agropecuario,21.088292
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,15706.811418
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,582.626577
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,24,4.4. Infraestructura,2,4. No Vegetado,6036.586730
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,408721.128755
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,359412.853007
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,1079089.501320
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,892275.533331
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1964113.162203
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,67,1.2 Bosque achaparrado,2,1. Bosque,86483.300982
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,612514.046562
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,1037997.026691
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,3,1.1 Bosque,2,1. Bosque,3290775.427380
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,739675.151541
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,15,3.1 Pastura,2,3. Agropecuario,21.031530
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,15734.683649
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,574.322354
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,24,4.4. Infraestructura,2,4. No Vegetado,6073.480416
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,396848.525836
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,359006.479241
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,1070343.529473
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,893004.692401
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1953593.129979
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,67,1.2 Bosque achaparrado,2,1. Bosque,86045.122604
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,599113.996979
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,1033348.214863
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,3,1.1 Bosque,2,1. Bosque,3299306.218850
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,741912.829501
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,15,3.1 Pastura,2,3. Agropecuario,22.493542
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,16105.322805
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,579.855434
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,24,4.4. Infraestructura,2,4. No Vegetado,6111.257551
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,417985.819574
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,355954.908038
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,1069427.157425
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,898111.249258
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1967394.242347
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,67,1.2 Bosque achaparrado,2,1. Bosque,86312.981998
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,597462.995625
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,1037127.177976
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,3,1.1 Bosque,2,1. Bosque,3327174.926004
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,748474.730170
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,15,3.1 Pastura,2,3. Agropecuario,22.549629
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,16561.985009
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,586.961733
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,24,4.4. Infraestructura,2,4. No Vegetado,6131.158780
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,422254.703953
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,355526.263001
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,1063856.341192
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,904597.277291
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2002875.219761
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,67,1.2 Bosque achaparrado,2,1. Bosque,86378.295006
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,559237.391008
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,1041639.080697
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,3,1.1 Bosque,2,1. Bosque,3345916.685921
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,759923.083408
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,15,3.1 Pastura,2,3. Agropecuario,22.605466
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,22341.711234
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,577.948156
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,24,4.4. Infraestructura,2,4. No Vegetado,6164.063500
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,419158.230834
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,349496.154427
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,1059894.035616
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,931605.040459
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2063208.273011
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,67,1.2 Bosque achaparrado,2,1. Bosque,86254.061316
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,443477.733300
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,1043693.432053
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,3,1.1 Bosque,2,1. Bosque,3362864.914917
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,766395.623246
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,15,3.1 Pastura,2,3. Agropecuario,22.605466
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,23015.640489
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,568.805857
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,24,4.4. Infraestructura,2,4. No Vegetado,6205.103099
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,430777.997555
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,347807.621766
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,1055334.721029
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,936587.965501
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2083023.058974
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,67,1.2 Bosque achaparrado,2,1. Bosque,86541.518241
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,444965.511184
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,1050991.015368
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,3,1.1 Bosque,2,1. Bosque,3427866.058409
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,767947.099680
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,15,3.1 Pastura,2,3. Agropecuario,73.920689
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,38308.128683
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,572.774330
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,24,4.4. Infraestructura,2,4. No Vegetado,6253.953226
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,433164.950269
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,348039.131584
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,1048470.375346
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,941168.279479
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2187873.463349
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,67,1.2 Bosque achaparrado,2,1. Bosque,86712.798714
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,312613.852817
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,1053593.042523
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,3,1.1 Bosque,2,1. Bosque,3441016.583733
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,773766.078787
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,15,3.1 Pastura,2,3. Agropecuario,100.829115
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,33417.999645
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,573.635188
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,24,4.4. Infraestructura,2,4. No Vegetado,6327.253899
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,453115.373143
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,345722.559122
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,1043636.480744
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,949021.260682
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2173707.925649
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,67,1.2 Bosque achaparrado,2,1. Bosque,86993.639303
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,324859.401878
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,1056571.091786
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,3,1.1 Bosque,2,1. Bosque,3444464.944437
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,752553.241739
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,15,3.1 Pastura,2,3. Agropecuario,257.525167
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,81390.472566
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,578.176015
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,24,4.4. Infraestructura,2,4. No Vegetado,6417.093239
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,453582.471707
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,348243.689901
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,1038959.733128
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,932957.785969
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2178887.949709
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,67,1.2 Bosque achaparrado,2,1. Bosque,87071.829614
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,317784.689721
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,1056567.000384
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,3,1.1 Bosque,2,1. Bosque,3450760.904922
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,775739.678466
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,15,3.1 Pastura,2,3. Agropecuario,345.423093
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,44155.956757
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,576.459254
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,24,4.4. Infraestructura,2,4. No Vegetado,6464.377945
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,470051.101847
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,344894.757133
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,1021408.763293
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,951264.970663
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2173151.766810
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,67,1.2 Bosque achaparrado,2,1. Bosque,87130.593910
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,332578.138108
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,1057306.978007
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,3,1.1 Bosque,2,1. Bosque,3455599.709250
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,776754.329151
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,15,3.1 Pastura,2,3. Agropecuario,357.869315
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,50059.643099
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,581.339845
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,24,4.4. Infraestructura,2,4. No Vegetado,6532.778252
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,481521.080304
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,338765.680046
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,1011604.738484
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,951838.644981
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2160985.162054
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,67,1.2 Bosque achaparrado,2,1. Bosque,87509.526392
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,357487.330367
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,1058660.360125
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,3,1.1 Bosque,2,1. Bosque,3458901.150251
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,761544.519105
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,15,3.1 Pastura,2,3. Agropecuario,388.323198
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,100906.098834
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,581.374597
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,24,4.4. Infraestructura,2,4. No Vegetado,6612.106489
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,491214.092501
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,335265.854521
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,1018817.829428
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,928576.025758
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2155514.101454
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,67,1.2 Bosque achaparrado,2,1. Bosque,87575.257856
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,357445.642452
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,1057555.226064
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,3,1.1 Bosque,2,1. Bosque,3461351.724942
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,767931.277819
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,15,3.1 Pastura,2,3. Agropecuario,450.020609
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,103373.166728
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,578.823307
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,24,4.4. Infraestructura,2,4. No Vegetado,6722.697347
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,500197.969792
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,333566.907249
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,1010278.996697
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,923579.950520
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2170456.993335
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,67,1.2 Bosque achaparrado,2,1. Bosque,87637.165997
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,334105.419670
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,1056039.593921
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,3,1.1 Bosque,2,1. Bosque,3468210.537214
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,762008.902336
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,15,3.1 Pastura,2,3. Agropecuario,608.847631
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,103051.307936
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,580.076329
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,24,4.4. Infraestructura,2,4. No Vegetado,6814.066693
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,527266.476484
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,334124.905549
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,990732.963814
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,934344.749879
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2163596.594549
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,67,1.2 Bosque achaparrado,2,1. Bosque,87858.206539
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,340872.565627
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,1057178.652112
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,3,1.1 Bosque,2,1. Bosque,3460149.627073
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,761150.475013
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,15,3.1 Pastura,2,3. Agropecuario,750.339745
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,105582.333141
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.602164
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,574.096550
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,24,4.4. Infraestructura,2,4. No Vegetado,6892.999123
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,532936.091084
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,330243.503110
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,983618.671343
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,929780.084222
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2171146.439499
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,67,1.2 Bosque achaparrado,2,1. Bosque,87725.779889
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,327283.846133
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,1057878.755125
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,3,1.1 Bosque,2,1. Bosque,3466041.415388
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,762349.402801
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,15,3.1 Pastura,2,3. Agropecuario,930.756272
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,105516.346873
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,21,3.3 Mosaico agropecuario,2,3. Agropecuario,1.174915
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,571.332137
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,24,4.4. Infraestructura,2,4. No Vegetado,6949.301048
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,538675.761663
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,330507.327227
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,982870.346876
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,927739.557738
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2189458.218744
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,67,1.2 Bosque achaparrado,2,1. Bosque,87676.266532
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,301353.095454
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,1057050.773590
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,3,1.1 Bosque,2,1. Bosque,3448853.405502
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,762452.627802
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,15,3.1 Pastura,2,3. Agropecuario,1138.333599
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,101879.496121
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,568.171250
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,24,4.4. Infraestructura,2,4. No Vegetado,7029.998600
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,524601.294122
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,330901.718027
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,984042.738354
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,924376.747857
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2208656.604648
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,67,1.2 Bosque achaparrado,2,1. Bosque,86893.510019
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,265409.699224
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,1054615.861321
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,3,1.1 Bosque,2,1. Bosque,3387838.077531
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,759721.667826
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,15,3.1 Pastura,2,3. Agropecuario,1215.991580
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,71341.939842
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,554.861600
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,24,4.4. Infraestructura,2,4. No Vegetado,7029.998600
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,500339.243979
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,327554.835124
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,969842.980265
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,931796.935964
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,2152537.461609
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,67,1.2 Bosque achaparrado,2,1. Bosque,85605.677887
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,276566.109011
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,1041120.036571
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,3,1.1 Bosque,2,1. Bosque,2584284.537721
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,555393.254958
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,15,3.1 Pastura,2,3. Agropecuario,1212.734838
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,68599.183211
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,480.474541
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,24,4.4. Infraestructura,2,4. No Vegetado,7029.998600
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,325074.775690
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,327554.835124
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,969842.980265
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,738613.171794
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,1584747.506338
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,67,1.2 Bosque achaparrado,2,1. Bosque,67051.523962
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,271684.705335
+reglas,e15,12,Región de Magallanes y Antártica Chilena,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,795063.628619
+reglas,e15,0,Zona sin demarcar,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,0,Zona sin demarcar,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,0.348944
+reglas,e15,0,Zona sin demarcar,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,0.348996
+reglas,e15,0,Zona sin demarcar,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,1.046889
+reglas,e15,-1,Fuera de las regiones administrativas,1996,3,1.1 Bosque,2,1. Bosque,141366.908817
+reglas,e15,-1,Fuera de las regiones administrativas,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4588.805792
+reglas,e15,-1,Fuera de las regiones administrativas,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,451.624270
+reglas,e15,-1,Fuera de las regiones administrativas,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,950.206012
+reglas,e15,-1,Fuera de las regiones administrativas,1996,24,4.4. Infraestructura,2,4. No Vegetado,42.658366
+reglas,e15,-1,Fuera de las regiones administrativas,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1417.119676
+reglas,e15,-1,Fuera de las regiones administrativas,1996,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23794.619792
+reglas,e15,-1,Fuera de las regiones administrativas,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,1000.339426
+reglas,e15,-1,Fuera de las regiones administrativas,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5296.200878
+reglas,e15,-1,Fuera de las regiones administrativas,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,27877.112580
+reglas,e15,-1,Fuera de las regiones administrativas,1996,67,1.2 Bosque achaparrado,2,1. Bosque,342.424193
+reglas,e15,-1,Fuera de las regiones administrativas,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,10777.111835
+reglas,e15,-1,Fuera de las regiones administrativas,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,38974.036404
+reglas,e15,-1,Fuera de las regiones administrativas,1997,3,1.1 Bosque,2,1. Bosque,140406.767443
+reglas,e15,-1,Fuera de las regiones administrativas,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4500.244833
+reglas,e15,-1,Fuera de las regiones administrativas,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,451.624270
+reglas,e15,-1,Fuera de las regiones administrativas,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,949.778679
+reglas,e15,-1,Fuera de las regiones administrativas,1997,24,4.4. Infraestructura,2,4. No Vegetado,42.658366
+reglas,e15,-1,Fuera de las regiones administrativas,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1414.191828
+reglas,e15,-1,Fuera de las regiones administrativas,1997,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23794.619792
+reglas,e15,-1,Fuera de las regiones administrativas,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,1000.339426
+reglas,e15,-1,Fuera de las regiones administrativas,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5266.410534
+reglas,e15,-1,Fuera de las regiones administrativas,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,27466.638445
+reglas,e15,-1,Fuera de las regiones administrativas,1997,67,1.2 Bosque achaparrado,2,1. Bosque,341.365239
+reglas,e15,-1,Fuera de las regiones administrativas,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,10753.599842
+reglas,e15,-1,Fuera de las regiones administrativas,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,38938.880318
+reglas,e15,-1,Fuera de las regiones administrativas,1998,3,1.1 Bosque,2,1. Bosque,138044.971607
+reglas,e15,-1,Fuera de las regiones administrativas,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4237.644362
+reglas,e15,-1,Fuera de las regiones administrativas,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,451.624270
+reglas,e15,-1,Fuera de las regiones administrativas,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,946.555894
+reglas,e15,-1,Fuera de las regiones administrativas,1998,24,4.4. Infraestructura,2,4. No Vegetado,43.948470
+reglas,e15,-1,Fuera de las regiones administrativas,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1289.310085
+reglas,e15,-1,Fuera de las regiones administrativas,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23794.619792
+reglas,e15,-1,Fuera de las regiones administrativas,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,1000.339426
+reglas,e15,-1,Fuera de las regiones administrativas,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5050.514628
+reglas,e15,-1,Fuera de las regiones administrativas,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,25861.215831
+reglas,e15,-1,Fuera de las regiones administrativas,1998,67,1.2 Bosque achaparrado,2,1. Bosque,336.423049
+reglas,e15,-1,Fuera de las regiones administrativas,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,10735.245498
+reglas,e15,-1,Fuera de las regiones administrativas,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,38706.925624
+reglas,e15,-1,Fuera de las regiones administrativas,1999,3,1.1 Bosque,2,1. Bosque,134804.187211
+reglas,e15,-1,Fuera de las regiones administrativas,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4102.946520
+reglas,e15,-1,Fuera de las regiones administrativas,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,447.987982
+reglas,e15,-1,Fuera de las regiones administrativas,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,929.907029
+reglas,e15,-1,Fuera de las regiones administrativas,1999,24,4.4. Infraestructura,2,4. No Vegetado,44.220226
+reglas,e15,-1,Fuera de las regiones administrativas,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1223.871728
+reglas,e15,-1,Fuera de las regiones administrativas,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24162.267680
+reglas,e15,-1,Fuera de las regiones administrativas,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,1019.635809
+reglas,e15,-1,Fuera de las regiones administrativas,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4814.597401
+reglas,e15,-1,Fuera de las regiones administrativas,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,25220.078252
+reglas,e15,-1,Fuera de las regiones administrativas,1999,67,1.2 Bosque achaparrado,2,1. Bosque,320.502597
+reglas,e15,-1,Fuera de las regiones administrativas,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,10697.604938
+reglas,e15,-1,Fuera de las regiones administrativas,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,38449.610784
+reglas,e15,-1,Fuera de las regiones administrativas,2000,3,1.1 Bosque,2,1. Bosque,148713.484107
+reglas,e15,-1,Fuera de las regiones administrativas,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4577.927800
+reglas,e15,-1,Fuera de las regiones administrativas,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,451.329833
+reglas,e15,-1,Fuera de las regiones administrativas,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,925.833693
+reglas,e15,-1,Fuera de las regiones administrativas,2000,24,4.4. Infraestructura,2,4. No Vegetado,44.328007
+reglas,e15,-1,Fuera de las regiones administrativas,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1793.004940
+reglas,e15,-1,Fuera de las regiones administrativas,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24135.254540
+reglas,e15,-1,Fuera de las regiones administrativas,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,802.217068
+reglas,e15,-1,Fuera de las regiones administrativas,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5188.469939
+reglas,e15,-1,Fuera de las regiones administrativas,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,28929.347410
+reglas,e15,-1,Fuera de las regiones administrativas,2000,67,1.2 Bosque achaparrado,2,1. Bosque,362.571601
+reglas,e15,-1,Fuera de las regiones administrativas,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,10747.434999
+reglas,e15,-1,Fuera de las regiones administrativas,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,41669.929897
+reglas,e15,-1,Fuera de las regiones administrativas,2001,3,1.1 Bosque,2,1. Bosque,157925.830319
+reglas,e15,-1,Fuera de las regiones administrativas,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5364.761654
+reglas,e15,-1,Fuera de las regiones administrativas,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,453.428035
+reglas,e15,-1,Fuera de las regiones administrativas,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,913.985285
+reglas,e15,-1,Fuera de las regiones administrativas,2001,24,4.4. Infraestructura,2,4. No Vegetado,44.328007
+reglas,e15,-1,Fuera de las regiones administrativas,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2047.423496
+reglas,e15,-1,Fuera de las regiones administrativas,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24223.931128
+reglas,e15,-1,Fuera de las regiones administrativas,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,738.798090
+reglas,e15,-1,Fuera de las regiones administrativas,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,6458.591411
+reglas,e15,-1,Fuera de las regiones administrativas,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,32956.509399
+reglas,e15,-1,Fuera de las regiones administrativas,2001,67,1.2 Bosque achaparrado,2,1. Bosque,384.486793
+reglas,e15,-1,Fuera de las regiones administrativas,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,10873.328834
+reglas,e15,-1,Fuera de las regiones administrativas,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,43109.943174
+reglas,e15,-1,Fuera de las regiones administrativas,2002,3,1.1 Bosque,2,1. Bosque,163236.832709
+reglas,e15,-1,Fuera de las regiones administrativas,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5862.160557
+reglas,e15,-1,Fuera de las regiones administrativas,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,459.863364
+reglas,e15,-1,Fuera de las regiones administrativas,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,912.603384
+reglas,e15,-1,Fuera de las regiones administrativas,2002,24,4.4. Infraestructura,2,4. No Vegetado,44.709487
+reglas,e15,-1,Fuera de las regiones administrativas,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2197.128707
+reglas,e15,-1,Fuera de las regiones administrativas,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24268.862293
+reglas,e15,-1,Fuera de las regiones administrativas,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,698.485750
+reglas,e15,-1,Fuera de las regiones administrativas,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7009.757176
+reglas,e15,-1,Fuera de las regiones administrativas,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,36169.045118
+reglas,e15,-1,Fuera de las regiones administrativas,2002,67,1.2 Bosque achaparrado,2,1. Bosque,397.388921
+reglas,e15,-1,Fuera de las regiones administrativas,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,11391.874145
+reglas,e15,-1,Fuera de las regiones administrativas,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,43704.460726
+reglas,e15,-1,Fuera de las regiones administrativas,2003,3,1.1 Bosque,2,1. Bosque,166138.871036
+reglas,e15,-1,Fuera de las regiones administrativas,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5993.893213
+reglas,e15,-1,Fuera de las regiones administrativas,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,467.455238
+reglas,e15,-1,Fuera de las regiones administrativas,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,894.093870
+reglas,e15,-1,Fuera de las regiones administrativas,2003,24,4.4. Infraestructura,2,4. No Vegetado,44.821149
+reglas,e15,-1,Fuera de las regiones administrativas,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2175.313519
+reglas,e15,-1,Fuera de las regiones administrativas,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24727.730601
+reglas,e15,-1,Fuera de las regiones administrativas,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,684.477276
+reglas,e15,-1,Fuera de las regiones administrativas,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7126.892038
+reglas,e15,-1,Fuera de las regiones administrativas,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,36967.263803
+reglas,e15,-1,Fuera de las regiones administrativas,2003,67,1.2 Bosque achaparrado,2,1. Bosque,410.221846
+reglas,e15,-1,Fuera de las regiones administrativas,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,11657.302628
+reglas,e15,-1,Fuera de las regiones administrativas,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,43817.617270
+reglas,e15,-1,Fuera de las regiones administrativas,2004,3,1.1 Bosque,2,1. Bosque,169804.613805
+reglas,e15,-1,Fuera de las regiones administrativas,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6151.558216
+reglas,e15,-1,Fuera de las regiones administrativas,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,486.868252
+reglas,e15,-1,Fuera de las regiones administrativas,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,891.863820
+reglas,e15,-1,Fuera de las regiones administrativas,2004,24,4.4. Infraestructura,2,4. No Vegetado,44.821149
+reglas,e15,-1,Fuera de las regiones administrativas,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2163.801064
+reglas,e15,-1,Fuera de las regiones administrativas,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24544.165647
+reglas,e15,-1,Fuera de las regiones administrativas,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,736.844643
+reglas,e15,-1,Fuera de las regiones administrativas,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7383.219484
+reglas,e15,-1,Fuera de las regiones administrativas,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,38196.014845
+reglas,e15,-1,Fuera de las regiones administrativas,2004,67,1.2 Bosque achaparrado,2,1. Bosque,415.706172
+reglas,e15,-1,Fuera de las regiones administrativas,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,11669.639342
+reglas,e15,-1,Fuera de las regiones administrativas,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,44011.636114
+reglas,e15,-1,Fuera de las regiones administrativas,2005,3,1.1 Bosque,2,1. Bosque,171008.004014
+reglas,e15,-1,Fuera de las regiones administrativas,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6221.069981
+reglas,e15,-1,Fuera de las regiones administrativas,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,489.748199
+reglas,e15,-1,Fuera de las regiones administrativas,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,889.635124
+reglas,e15,-1,Fuera de las regiones administrativas,2005,24,4.4. Infraestructura,2,4. No Vegetado,44.821149
+reglas,e15,-1,Fuera de las regiones administrativas,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2029.520202
+reglas,e15,-1,Fuera de las regiones administrativas,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24579.507302
+reglas,e15,-1,Fuera de las regiones administrativas,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,853.589341
+reglas,e15,-1,Fuera de las regiones administrativas,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7465.181365
+reglas,e15,-1,Fuera de las regiones administrativas,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,38509.681569
+reglas,e15,-1,Fuera de las regiones administrativas,2005,67,1.2 Bosque achaparrado,2,1. Bosque,418.267592
+reglas,e15,-1,Fuera de las regiones administrativas,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,11678.564823
+reglas,e15,-1,Fuera de las regiones administrativas,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,44169.440467
+reglas,e15,-1,Fuera de las regiones administrativas,2006,3,1.1 Bosque,2,1. Bosque,174210.892392
+reglas,e15,-1,Fuera de las regiones administrativas,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6242.109314
+reglas,e15,-1,Fuera de las regiones administrativas,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,504.332438
+reglas,e15,-1,Fuera de las regiones administrativas,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,887.141289
+reglas,e15,-1,Fuera de las regiones administrativas,2006,24,4.4. Infraestructura,2,4. No Vegetado,44.876980
+reglas,e15,-1,Fuera de las regiones administrativas,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1862.246263
+reglas,e15,-1,Fuera de las regiones administrativas,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24415.895288
+reglas,e15,-1,Fuera de las regiones administrativas,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,863.603406
+reglas,e15,-1,Fuera de las regiones administrativas,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7454.713029
+reglas,e15,-1,Fuera de las regiones administrativas,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,40965.632915
+reglas,e15,-1,Fuera de las regiones administrativas,2006,67,1.2 Bosque achaparrado,2,1. Bosque,416.915290
+reglas,e15,-1,Fuera de las regiones administrativas,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4563.015355
+reglas,e15,-1,Fuera de las regiones administrativas,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,44083.146504
+reglas,e15,-1,Fuera de las regiones administrativas,2007,3,1.1 Bosque,2,1. Bosque,173822.643043
+reglas,e15,-1,Fuera de las regiones administrativas,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6215.225494
+reglas,e15,-1,Fuera de las regiones administrativas,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,510.381139
+reglas,e15,-1,Fuera de las regiones administrativas,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,886.216748
+reglas,e15,-1,Fuera de las regiones administrativas,2007,24,4.4. Infraestructura,2,4. No Vegetado,44.876980
+reglas,e15,-1,Fuera de las regiones administrativas,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1865.638667
+reglas,e15,-1,Fuera de las regiones administrativas,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24416.190824
+reglas,e15,-1,Fuera de las regiones administrativas,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,879.576668
+reglas,e15,-1,Fuera de las regiones administrativas,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7467.684594
+reglas,e15,-1,Fuera de las regiones administrativas,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,40951.123314
+reglas,e15,-1,Fuera de las regiones administrativas,2007,67,1.2 Bosque achaparrado,2,1. Bosque,418.116822
+reglas,e15,-1,Fuera de las regiones administrativas,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4341.380301
+reglas,e15,-1,Fuera de las regiones administrativas,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,44023.890794
+reglas,e15,-1,Fuera de las regiones administrativas,2008,3,1.1 Bosque,2,1. Bosque,172343.615419
+reglas,e15,-1,Fuera de las regiones administrativas,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6164.399828
+reglas,e15,-1,Fuera de las regiones administrativas,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,512.739532
+reglas,e15,-1,Fuera de las regiones administrativas,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,890.320449
+reglas,e15,-1,Fuera de las regiones administrativas,2008,24,4.4. Infraestructura,2,4. No Vegetado,44.876980
+reglas,e15,-1,Fuera de las regiones administrativas,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1839.050918
+reglas,e15,-1,Fuera de las regiones administrativas,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24428.674659
+reglas,e15,-1,Fuera de las regiones administrativas,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,871.903424
+reglas,e15,-1,Fuera de las regiones administrativas,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7422.932617
+reglas,e15,-1,Fuera de las regiones administrativas,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,40382.786979
+reglas,e15,-1,Fuera de las regiones administrativas,2008,67,1.2 Bosque achaparrado,2,1. Bosque,417.831467
+reglas,e15,-1,Fuera de las regiones administrativas,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4409.801598
+reglas,e15,-1,Fuera de las regiones administrativas,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,43963.971009
+reglas,e15,-1,Fuera de las regiones administrativas,2009,3,1.1 Bosque,2,1. Bosque,171097.321082
+reglas,e15,-1,Fuera de las regiones administrativas,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6111.558246
+reglas,e15,-1,Fuera de las regiones administrativas,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,513.410975
+reglas,e15,-1,Fuera de las regiones administrativas,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,874.830417
+reglas,e15,-1,Fuera de las regiones administrativas,2009,24,4.4. Infraestructura,2,4. No Vegetado,44.876980
+reglas,e15,-1,Fuera de las regiones administrativas,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1806.128465
+reglas,e15,-1,Fuera de las regiones administrativas,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24254.571550
+reglas,e15,-1,Fuera de las regiones administrativas,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,844.720398
+reglas,e15,-1,Fuera de las regiones administrativas,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7369.718994
+reglas,e15,-1,Fuera de las regiones administrativas,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,40007.282040
+reglas,e15,-1,Fuera de las regiones administrativas,2009,67,1.2 Bosque achaparrado,2,1. Bosque,415.574648
+reglas,e15,-1,Fuera de las regiones administrativas,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4408.698533
+reglas,e15,-1,Fuera de las regiones administrativas,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,43765.339727
+reglas,e15,-1,Fuera de las regiones administrativas,2010,3,1.1 Bosque,2,1. Bosque,170576.641162
+reglas,e15,-1,Fuera de las regiones administrativas,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6170.445005
+reglas,e15,-1,Fuera de las regiones administrativas,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,515.119671
+reglas,e15,-1,Fuera de las regiones administrativas,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,875.687318
+reglas,e15,-1,Fuera de las regiones administrativas,2010,24,4.4. Infraestructura,2,4. No Vegetado,44.876980
+reglas,e15,-1,Fuera de las regiones administrativas,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1977.377942
+reglas,e15,-1,Fuera de las regiones administrativas,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,24113.026381
+reglas,e15,-1,Fuera de las regiones administrativas,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,853.708934
+reglas,e15,-1,Fuera de las regiones administrativas,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7655.520972
+reglas,e15,-1,Fuera de las regiones administrativas,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,40214.419218
+reglas,e15,-1,Fuera de las regiones administrativas,2010,67,1.2 Bosque achaparrado,2,1. Bosque,410.321710
+reglas,e15,-1,Fuera de las regiones administrativas,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4429.187204
+reglas,e15,-1,Fuera de las regiones administrativas,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,43771.658789
+reglas,e15,-1,Fuera de las regiones administrativas,2011,3,1.1 Bosque,2,1. Bosque,171569.695438
+reglas,e15,-1,Fuera de las regiones administrativas,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6163.769685
+reglas,e15,-1,Fuera de las regiones administrativas,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,518.701437
+reglas,e15,-1,Fuera de las regiones administrativas,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,888.269753
+reglas,e15,-1,Fuera de las regiones administrativas,2011,24,4.4. Infraestructura,2,4. No Vegetado,45.490973
+reglas,e15,-1,Fuera de las regiones administrativas,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2072.318693
+reglas,e15,-1,Fuera de las regiones administrativas,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23910.367080
+reglas,e15,-1,Fuera de las regiones administrativas,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,859.432226
+reglas,e15,-1,Fuera de las regiones administrativas,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7689.193283
+reglas,e15,-1,Fuera de las regiones administrativas,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,40517.366253
+reglas,e15,-1,Fuera de las regiones administrativas,2011,67,1.2 Bosque achaparrado,2,1. Bosque,406.281081
+reglas,e15,-1,Fuera de las regiones administrativas,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4454.549832
+reglas,e15,-1,Fuera de las regiones administrativas,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,43853.513632
+reglas,e15,-1,Fuera de las regiones administrativas,2012,3,1.1 Bosque,2,1. Bosque,171980.334958
+reglas,e15,-1,Fuera de las regiones administrativas,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6141.496205
+reglas,e15,-1,Fuera de las regiones administrativas,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,521.880256
+reglas,e15,-1,Fuera de las regiones administrativas,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,956.681235
+reglas,e15,-1,Fuera de las regiones administrativas,2012,24,4.4. Infraestructura,2,4. No Vegetado,45.825878
+reglas,e15,-1,Fuera de las regiones administrativas,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2116.633547
+reglas,e15,-1,Fuera de las regiones administrativas,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23491.884574
+reglas,e15,-1,Fuera de las regiones administrativas,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,868.383781
+reglas,e15,-1,Fuera de las regiones administrativas,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7692.070814
+reglas,e15,-1,Fuera de las regiones administrativas,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,40719.440727
+reglas,e15,-1,Fuera de las regiones administrativas,2012,67,1.2 Bosque achaparrado,2,1. Bosque,391.952902
+reglas,e15,-1,Fuera de las regiones administrativas,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4477.716318
+reglas,e15,-1,Fuera de las regiones administrativas,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,43834.885636
+reglas,e15,-1,Fuera de las regiones administrativas,2013,3,1.1 Bosque,2,1. Bosque,172699.626841
+reglas,e15,-1,Fuera de las regiones administrativas,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6156.537059
+reglas,e15,-1,Fuera de las regiones administrativas,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,522.409347
+reglas,e15,-1,Fuera de las regiones administrativas,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,941.257764
+reglas,e15,-1,Fuera de las regiones administrativas,2013,24,4.4. Infraestructura,2,4. No Vegetado,45.879893
+reglas,e15,-1,Fuera de las regiones administrativas,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2041.754622
+reglas,e15,-1,Fuera de las regiones administrativas,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23423.327492
+reglas,e15,-1,Fuera de las regiones administrativas,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,900.169530
+reglas,e15,-1,Fuera de las regiones administrativas,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7684.910985
+reglas,e15,-1,Fuera de las regiones administrativas,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,41029.486954
+reglas,e15,-1,Fuera de las regiones administrativas,2013,67,1.2 Bosque achaparrado,2,1. Bosque,391.736084
+reglas,e15,-1,Fuera de las regiones administrativas,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,4474.212750
+reglas,e15,-1,Fuera de las regiones administrativas,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,44042.896824
+reglas,e15,-1,Fuera de las regiones administrativas,2014,3,1.1 Bosque,2,1. Bosque,174697.354108
+reglas,e15,-1,Fuera de las regiones administrativas,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6111.126951
+reglas,e15,-1,Fuera de las regiones administrativas,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,544.656462
+reglas,e15,-1,Fuera de las regiones administrativas,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,959.683916
+reglas,e15,-1,Fuera de las regiones administrativas,2014,24,4.4. Infraestructura,2,4. No Vegetado,46.100173
+reglas,e15,-1,Fuera de las regiones administrativas,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2080.722685
+reglas,e15,-1,Fuera de las regiones administrativas,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23199.245506
+reglas,e15,-1,Fuera de las regiones administrativas,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,912.521449
+reglas,e15,-1,Fuera de las regiones administrativas,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7667.559545
+reglas,e15,-1,Fuera de las regiones administrativas,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,41626.466053
+reglas,e15,-1,Fuera de las regiones administrativas,2014,67,1.2 Bosque achaparrado,2,1. Bosque,394.418766
+reglas,e15,-1,Fuera de las regiones administrativas,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3539.849431
+reglas,e15,-1,Fuera de las regiones administrativas,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,44051.242772
+reglas,e15,-1,Fuera de las regiones administrativas,2015,3,1.1 Bosque,2,1. Bosque,175237.449488
+reglas,e15,-1,Fuera de las regiones administrativas,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6112.155842
+reglas,e15,-1,Fuera de las regiones administrativas,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,571.845849
+reglas,e15,-1,Fuera de las regiones administrativas,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,922.439125
+reglas,e15,-1,Fuera de las regiones administrativas,2015,24,4.4. Infraestructura,2,4. No Vegetado,47.215443
+reglas,e15,-1,Fuera de las regiones administrativas,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2136.876280
+reglas,e15,-1,Fuera de las regiones administrativas,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23139.716376
+reglas,e15,-1,Fuera de las regiones administrativas,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,919.980099
+reglas,e15,-1,Fuera de las regiones administrativas,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7677.327942
+reglas,e15,-1,Fuera de las regiones administrativas,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,41755.929010
+reglas,e15,-1,Fuera de las regiones administrativas,2015,67,1.2 Bosque achaparrado,2,1. Bosque,394.548755
+reglas,e15,-1,Fuera de las regiones administrativas,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3406.347177
+reglas,e15,-1,Fuera de las regiones administrativas,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,44078.893076
+reglas,e15,-1,Fuera de las regiones administrativas,2016,3,1.1 Bosque,2,1. Bosque,175552.763877
+reglas,e15,-1,Fuera de las regiones administrativas,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6156.086290
+reglas,e15,-1,Fuera de las regiones administrativas,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,605.916662
+reglas,e15,-1,Fuera de las regiones administrativas,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,964.788322
+reglas,e15,-1,Fuera de las regiones administrativas,2016,24,4.4. Infraestructura,2,4. No Vegetado,47.327077
+reglas,e15,-1,Fuera de las regiones administrativas,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2146.641217
+reglas,e15,-1,Fuera de las regiones administrativas,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23189.120717
+reglas,e15,-1,Fuera de las regiones administrativas,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,905.450497
+reglas,e15,-1,Fuera de las regiones administrativas,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7700.746217
+reglas,e15,-1,Fuera de las regiones administrativas,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,41814.484504
+reglas,e15,-1,Fuera de las regiones administrativas,2016,67,1.2 Bosque achaparrado,2,1. Bosque,406.922951
+reglas,e15,-1,Fuera de las regiones administrativas,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3471.092482
+reglas,e15,-1,Fuera de las regiones administrativas,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,44106.425385
+reglas,e15,-1,Fuera de las regiones administrativas,2017,3,1.1 Bosque,2,1. Bosque,176309.998058
+reglas,e15,-1,Fuera de las regiones administrativas,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6199.216724
+reglas,e15,-1,Fuera de las regiones administrativas,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,594.323976
+reglas,e15,-1,Fuera de las regiones administrativas,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,962.472748
+reglas,e15,-1,Fuera de las regiones administrativas,2017,24,4.4. Infraestructura,2,4. No Vegetado,47.488795
+reglas,e15,-1,Fuera de las regiones administrativas,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2309.809010
+reglas,e15,-1,Fuera de las regiones administrativas,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,23014.706349
+reglas,e15,-1,Fuera de las regiones administrativas,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,900.644998
+reglas,e15,-1,Fuera de las regiones administrativas,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7758.425146
+reglas,e15,-1,Fuera de las regiones administrativas,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,41893.809838
+reglas,e15,-1,Fuera de las regiones administrativas,2017,67,1.2 Bosque achaparrado,2,1. Bosque,408.018837
+reglas,e15,-1,Fuera de las regiones administrativas,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3575.709517
+reglas,e15,-1,Fuera de las regiones administrativas,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,44121.682043
+reglas,e15,-1,Fuera de las regiones administrativas,2018,3,1.1 Bosque,2,1. Bosque,177580.441588
+reglas,e15,-1,Fuera de las regiones administrativas,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6325.439807
+reglas,e15,-1,Fuera de las regiones administrativas,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,619.302948
+reglas,e15,-1,Fuera de las regiones administrativas,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,952.601650
+reglas,e15,-1,Fuera de las regiones administrativas,2018,24,4.4. Infraestructura,2,4. No Vegetado,47.540624
+reglas,e15,-1,Fuera de las regiones administrativas,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2476.956556
+reglas,e15,-1,Fuera de las regiones administrativas,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22709.816713
+reglas,e15,-1,Fuera de las regiones administrativas,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,895.014161
+reglas,e15,-1,Fuera de las regiones administrativas,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7856.005747
+reglas,e15,-1,Fuera de las regiones administrativas,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,42478.057592
+reglas,e15,-1,Fuera de las regiones administrativas,2018,67,1.2 Bosque achaparrado,2,1. Bosque,412.060514
+reglas,e15,-1,Fuera de las regiones administrativas,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3714.250292
+reglas,e15,-1,Fuera de las regiones administrativas,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,44269.119339
+reglas,e15,-1,Fuera de las regiones administrativas,2019,3,1.1 Bosque,2,1. Bosque,178261.764107
+reglas,e15,-1,Fuera de las regiones administrativas,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6417.770457
+reglas,e15,-1,Fuera de las regiones administrativas,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,667.480863
+reglas,e15,-1,Fuera de las regiones administrativas,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,963.021153
+reglas,e15,-1,Fuera de las regiones administrativas,2019,24,4.4. Infraestructura,2,4. No Vegetado,47.644284
+reglas,e15,-1,Fuera de las regiones administrativas,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2609.347300
+reglas,e15,-1,Fuera de las regiones administrativas,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22602.568130
+reglas,e15,-1,Fuera de las regiones administrativas,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,902.134991
+reglas,e15,-1,Fuera de las regiones administrativas,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7868.772786
+reglas,e15,-1,Fuera de las regiones administrativas,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,42589.023470
+reglas,e15,-1,Fuera de las regiones administrativas,2019,67,1.2 Bosque achaparrado,2,1. Bosque,422.236748
+reglas,e15,-1,Fuera de las regiones administrativas,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3828.571145
+reglas,e15,-1,Fuera de las regiones administrativas,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,44292.968250
+reglas,e15,-1,Fuera de las regiones administrativas,2020,3,1.1 Bosque,2,1. Bosque,178082.729733
+reglas,e15,-1,Fuera de las regiones administrativas,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6417.974962
+reglas,e15,-1,Fuera de las regiones administrativas,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,681.450319
+reglas,e15,-1,Fuera de las regiones administrativas,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,956.077665
+reglas,e15,-1,Fuera de las regiones administrativas,2020,24,4.4. Infraestructura,2,4. No Vegetado,47.919900
+reglas,e15,-1,Fuera de las regiones administrativas,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2648.910521
+reglas,e15,-1,Fuera de las regiones administrativas,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22603.783304
+reglas,e15,-1,Fuera de las regiones administrativas,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,914.678421
+reglas,e15,-1,Fuera de las regiones administrativas,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7868.777998
+reglas,e15,-1,Fuera de las regiones administrativas,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,42603.353299
+reglas,e15,-1,Fuera de las regiones administrativas,2020,67,1.2 Bosque achaparrado,2,1. Bosque,422.185157
+reglas,e15,-1,Fuera de las regiones administrativas,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3831.141399
+reglas,e15,-1,Fuera de las regiones administrativas,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,44281.150159
+reglas,e15,-1,Fuera de las regiones administrativas,2021,3,1.1 Bosque,2,1. Bosque,178192.664419
+reglas,e15,-1,Fuera de las regiones administrativas,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6410.868512
+reglas,e15,-1,Fuera de las regiones administrativas,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,703.185522
+reglas,e15,-1,Fuera de las regiones administrativas,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,972.311214
+reglas,e15,-1,Fuera de las regiones administrativas,2021,24,4.4. Infraestructura,2,4. No Vegetado,47.973791
+reglas,e15,-1,Fuera de las regiones administrativas,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2677.460430
+reglas,e15,-1,Fuera de las regiones administrativas,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22636.496189
+reglas,e15,-1,Fuera de las regiones administrativas,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,916.013926
+reglas,e15,-1,Fuera de las regiones administrativas,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7874.430755
+reglas,e15,-1,Fuera de las regiones administrativas,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,42633.010520
+reglas,e15,-1,Fuera de las regiones administrativas,2021,67,1.2 Bosque achaparrado,2,1. Bosque,422.185157
+reglas,e15,-1,Fuera de las regiones administrativas,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3821.499182
+reglas,e15,-1,Fuera de las regiones administrativas,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,44271.107014
+reglas,e15,-1,Fuera de las regiones administrativas,2022,3,1.1 Bosque,2,1. Bosque,177922.761309
+reglas,e15,-1,Fuera de las regiones administrativas,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6404.204657
+reglas,e15,-1,Fuera de las regiones administrativas,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,705.737501
+reglas,e15,-1,Fuera de las regiones administrativas,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,975.245989
+reglas,e15,-1,Fuera de las regiones administrativas,2022,24,4.4. Infraestructura,2,4. No Vegetado,48.183160
+reglas,e15,-1,Fuera de las regiones administrativas,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2713.821776
+reglas,e15,-1,Fuera de las regiones administrativas,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22533.961528
+reglas,e15,-1,Fuera de las regiones administrativas,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,906.246238
+reglas,e15,-1,Fuera de las regiones administrativas,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7862.100381
+reglas,e15,-1,Fuera de las regiones administrativas,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,42639.078984
+reglas,e15,-1,Fuera de las regiones administrativas,2022,67,1.2 Bosque achaparrado,2,1. Bosque,420.831194
+reglas,e15,-1,Fuera de las regiones administrativas,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3715.858588
+reglas,e15,-1,Fuera de las regiones administrativas,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,44274.113833
+reglas,e15,-1,Fuera de las regiones administrativas,2023,3,1.1 Bosque,2,1. Bosque,177836.095114
+reglas,e15,-1,Fuera de las regiones administrativas,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6389.736178
+reglas,e15,-1,Fuera de las regiones administrativas,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,717.090632
+reglas,e15,-1,Fuera de las regiones administrativas,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,973.458566
+reglas,e15,-1,Fuera de las regiones administrativas,2023,24,4.4. Infraestructura,2,4. No Vegetado,48.234990
+reglas,e15,-1,Fuera de las regiones administrativas,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2725.927606
+reglas,e15,-1,Fuera de las regiones administrativas,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22579.434979
+reglas,e15,-1,Fuera de las regiones administrativas,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,894.583456
+reglas,e15,-1,Fuera de las regiones administrativas,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7822.648070
+reglas,e15,-1,Fuera de las regiones administrativas,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,42793.278512
+reglas,e15,-1,Fuera de las regiones administrativas,2023,67,1.2 Bosque achaparrado,2,1. Bosque,420.831194
+reglas,e15,-1,Fuera de las regiones administrativas,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3230.754067
+reglas,e15,-1,Fuera de las regiones administrativas,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,44248.219764
+reglas,e15,-1,Fuera de las regiones administrativas,2024,3,1.1 Bosque,2,1. Bosque,176745.470412
+reglas,e15,-1,Fuera de las regiones administrativas,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6366.225830
+reglas,e15,-1,Fuera de las regiones administrativas,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,713.756619
+reglas,e15,-1,Fuera de las regiones administrativas,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,956.963029
+reglas,e15,-1,Fuera de las regiones administrativas,2024,24,4.4. Infraestructura,2,4. No Vegetado,49.102533
+reglas,e15,-1,Fuera de las regiones administrativas,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2597.096638
+reglas,e15,-1,Fuera de las regiones administrativas,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22620.037674
+reglas,e15,-1,Fuera de las regiones administrativas,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,870.384867
+reglas,e15,-1,Fuera de las regiones administrativas,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7771.102246
+reglas,e15,-1,Fuera de las regiones administrativas,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,42420.508675
+reglas,e15,-1,Fuera de las regiones administrativas,2024,67,1.2 Bosque achaparrado,2,1. Bosque,418.231313
+reglas,e15,-1,Fuera de las regiones administrativas,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3195.997982
+reglas,e15,-1,Fuera de las regiones administrativas,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,44190.882762
+reglas,e15,-1,Fuera de las regiones administrativas,2025,3,1.1 Bosque,2,1. Bosque,173249.596897
+reglas,e15,-1,Fuera de las regiones administrativas,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6105.566883
+reglas,e15,-1,Fuera de las regiones administrativas,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,692.212334
+reglas,e15,-1,Fuera de las regiones administrativas,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,968.029142
+reglas,e15,-1,Fuera de las regiones administrativas,2025,24,4.4. Infraestructura,2,4. No Vegetado,49.102533
+reglas,e15,-1,Fuera de las regiones administrativas,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,2669.629806
+reglas,e15,-1,Fuera de las regiones administrativas,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22236.390762
+reglas,e15,-1,Fuera de las regiones administrativas,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,840.496016
+reglas,e15,-1,Fuera de las regiones administrativas,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,7386.042296
+reglas,e15,-1,Fuera de las regiones administrativas,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,41055.033442
+reglas,e15,-1,Fuera de las regiones administrativas,2025,67,1.2 Bosque achaparrado,2,1. Bosque,414.945448
+reglas,e15,-1,Fuera de las regiones administrativas,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,3123.525008
+reglas,e15,-1,Fuera de las regiones administrativas,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,43881.432874
+reglas,e15,-1,Fuera de las regiones administrativas,2026,3,1.1 Bosque,2,1. Bosque,105213.692013
+reglas,e15,-1,Fuera de las regiones administrativas,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,2147.789999
+reglas,e15,-1,Fuera de las regiones administrativas,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,500.475461
+reglas,e15,-1,Fuera de las regiones administrativas,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,860.105409
+reglas,e15,-1,Fuera de las regiones administrativas,2026,24,4.4. Infraestructura,2,4. No Vegetado,49.102533
+reglas,e15,-1,Fuera de las regiones administrativas,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,1717.970392
+reglas,e15,-1,Fuera de las regiones administrativas,2026,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,22236.390762
+reglas,e15,-1,Fuera de las regiones administrativas,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,840.496016
+reglas,e15,-1,Fuera de las regiones administrativas,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,3050.391173
+reglas,e15,-1,Fuera de las regiones administrativas,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,19582.541783
+reglas,e15,-1,Fuera de las regiones administrativas,2026,67,1.2 Bosque achaparrado,2,1. Bosque,214.448245
+reglas,e15,-1,Fuera de las regiones administrativas,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,2581.957997
+reglas,e15,-1,Fuera de las regiones administrativas,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,29481.538573

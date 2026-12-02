@@ -1096,685 +1096,685 @@ hmm,2026,80,3.4.2 Latifoliadas,3,3. Agropecuario,1638376.286097
 hmm,2026,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,43280.121236
 hmm,2026,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,252082.634761
 hmm,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,6392840.879213
-reglas,1996,3,1.1 Bosque,2,1. Bosque,11881068.256294
-reglas,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,7480165.500164
-reglas,1996,15,3.1 Pastura,2,3. Agropecuario,1839011.651330
-reglas,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,470612.478662
+reglas,1996,3,1.1 Bosque,2,1. Bosque,16174675.744015
+reglas,1996,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,8349906.004407
+reglas,1996,15,3.1 Pastura,2,3. Agropecuario,1839034.510121
+reglas,1996,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,485205.118884
 reglas,1996,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1189996.978055
 reglas,1996,21,3.3 Mosaico agropecuario,2,3. Agropecuario,336826.950934
-reglas,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37796.052194
-reglas,1996,24,4.4. Infraestructura,2,4. No Vegetado,190042.989253
-reglas,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,19764655.233642
-reglas,1996,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,650391.417252
-reglas,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,386702.986731
+reglas,1996,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39788.441513
+reglas,1996,24,4.4. Infraestructura,2,4. No Vegetado,197911.159683
+reglas,1996,25,4.7. Otra área sin vegetación,2,4. No Vegetado,20296365.855519
+reglas,1996,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1248433.842774
+reglas,1996,34,5.2. Glaciar,2,5. Cuerpo de agua,2341324.659966
 reglas,1996,36,3.2.2 Cultivos perennes,3,3. Agropecuario,348211.620241
 reglas,1996,61,4.2. Salar,2,4. No Vegetado,614733.613694
-reglas,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5261046.539631
-reglas,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,7049779.892442
-reglas,1996,67,1.2 Bosque achaparrado,2,1. Bosque,326611.976607
-reglas,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75928.679531
+reglas,1996,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,6217056.195947
+reglas,1996,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9153962.314843
+reglas,1996,67,1.2 Bosque achaparrado,2,1. Bosque,456062.459445
+reglas,1996,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,929441.339167
 reglas,1996,79,3.4.1 Coníferas,3,3. Agropecuario,469080.670702
 reglas,1996,80,3.4.2 Latifoliadas,3,3. Agropecuario,168136.294635
 reglas,1996,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,56727.241940
 reglas,1996,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,248298.650699
-reglas,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,973614.719804
-reglas,1997,3,1.1 Bosque,2,1. Bosque,11209563.227960
-reglas,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,7102737.784698
-reglas,1997,15,3.1 Pastura,2,3. Agropecuario,1852387.185425
-reglas,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,489369.311656
+reglas,1996,92,4.3. Superficie rocosa,2,4. No Vegetado,2522608.215405
+reglas,1997,3,1.1 Bosque,2,1. Bosque,15498060.292385
+reglas,1997,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,7971462.081476
+reglas,1997,15,3.1 Pastura,2,3. Agropecuario,1852410.044216
+reglas,1997,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,503961.587030
 reglas,1997,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1138643.881892
 reglas,1997,21,3.3 Mosaico agropecuario,2,3. Agropecuario,283607.017484
-reglas,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37755.763228
-reglas,1997,24,4.4. Infraestructura,2,4. No Vegetado,190042.989253
-reglas,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,20603376.405385
-reglas,1997,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,650871.768950
-reglas,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,386702.986731
+reglas,1997,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39747.672615
+reglas,1997,24,4.4. Infraestructura,2,4. No Vegetado,197911.159683
+reglas,1997,25,4.7. Otra área sin vegetación,2,4. No Vegetado,21134565.577659
+reglas,1997,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1248914.194472
+reglas,1997,34,5.2. Glaciar,2,5. Cuerpo de agua,2341324.659966
 reglas,1997,36,3.2.2 Cultivos perennes,3,3. Agropecuario,444571.018420
 reglas,1997,61,4.2. Salar,2,4. No Vegetado,648354.467413
-reglas,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4745190.218272
-reglas,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,7036703.739086
-reglas,1997,67,1.2 Bosque achaparrado,2,1. Bosque,326401.822785
-reglas,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75928.679531
+reglas,1997,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5700257.504336
+reglas,1997,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9136647.111274
+reglas,1997,67,1.2 Bosque achaparrado,2,1. Bosque,455836.060668
+reglas,1997,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,929340.670373
 reglas,1997,79,3.4.1 Coníferas,3,3. Agropecuario,840008.212196
 reglas,1997,80,3.4.2 Latifoliadas,3,3. Agropecuario,466222.534669
 reglas,1997,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,73797.626032
 reglas,1997,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,243632.769214
-reglas,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,973520.187281
-reglas,1998,3,1.1 Bosque,2,1. Bosque,11082654.029005
-reglas,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6440602.017959
-reglas,1998,15,3.1 Pastura,2,3. Agropecuario,1840066.440342
-reglas,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,494564.729931
+reglas,1997,92,4.3. Superficie rocosa,2,4. No Vegetado,2522124.935682
+reglas,1998,3,1.1 Bosque,2,1. Bosque,15350389.681031
+reglas,1998,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,7304445.846641
+reglas,1998,15,3.1 Pastura,2,3. Agropecuario,1840089.299133
+reglas,1998,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,509156.974475
 reglas,1998,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1093696.542572
 reglas,1998,21,3.3 Mosaico agropecuario,2,3. Agropecuario,369453.098555
-reglas,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,38190.887775
-reglas,1998,24,4.4. Infraestructura,2,4. No Vegetado,195872.536373
-reglas,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,21408031.353622
-reglas,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,653750.163286
-reglas,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,386702.986731
+reglas,1998,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40168.421470
+reglas,1998,24,4.4. Infraestructura,2,4. No Vegetado,203868.622329
+reglas,1998,25,4.7. Otra área sin vegetación,2,4. No Vegetado,21930234.412586
+reglas,1998,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1251792.588808
+reglas,1998,34,5.2. Glaciar,2,5. Cuerpo de agua,2341324.659966
 reglas,1998,36,3.2.2 Cultivos perennes,3,3. Agropecuario,420576.273405
 reglas,1998,61,4.2. Salar,2,4. No Vegetado,696280.056262
-reglas,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4568520.374420
-reglas,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,7020859.312542
-reglas,1998,67,1.2 Bosque achaparrado,2,1. Bosque,326271.829289
-reglas,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75925.124361
+reglas,1998,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5519615.079584
+reglas,1998,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9105362.709893
+reglas,1998,67,1.2 Bosque achaparrado,2,1. Bosque,455125.857958
+reglas,1998,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,929004.076836
 reglas,1998,79,3.4.1 Coníferas,3,3. Agropecuario,937813.821570
 reglas,1998,80,3.4.2 Latifoliadas,3,3. Agropecuario,511617.568930
 reglas,1998,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,71796.518332
 reglas,1998,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,215721.123130
-reglas,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,973458.015724
-reglas,1999,3,1.1 Bosque,2,1. Bosque,11003789.335289
-reglas,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5603289.256517
-reglas,1999,15,3.1 Pastura,2,3. Agropecuario,1867217.593276
-reglas,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,512772.325693
+reglas,1998,92,4.3. Superficie rocosa,2,4. No Vegetado,2520025.396325
+reglas,1999,3,1.1 Bosque,2,1. Bosque,15220853.690244
+reglas,1999,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6458815.258317
+reglas,1999,15,3.1 Pastura,2,3. Agropecuario,1867240.452067
+reglas,1999,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,527500.120825
 reglas,1999,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1180954.880846
 reglas,1999,21,3.3 Mosaico agropecuario,2,3. Agropecuario,281125.761499
-reglas,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39005.255489
-reglas,1999,24,4.4. Infraestructura,2,4. No Vegetado,200830.034081
-reglas,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,22365702.262046
-reglas,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,673470.690650
-reglas,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,386702.986731
+reglas,1999,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40944.183375
+reglas,1999,24,4.4. Infraestructura,2,4. No Vegetado,208934.840103
+reglas,1999,25,4.7. Otra área sin vegetación,2,4. No Vegetado,22866716.160235
+reglas,1999,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1278500.255796
+reglas,1999,34,5.2. Glaciar,2,5. Cuerpo de agua,2340959.423095
 reglas,1999,36,3.2.2 Cultivos perennes,3,3. Agropecuario,431422.707148
 reglas,1999,61,4.2. Salar,2,4. No Vegetado,694939.963674
-reglas,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4481471.373806
-reglas,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6969950.435891
-reglas,1999,67,1.2 Bosque achaparrado,2,1. Bosque,320741.940007
-reglas,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,75598.158327
+reglas,1999,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5447438.195833
+reglas,1999,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9053401.083179
+reglas,1999,67,1.2 Bosque achaparrado,2,1. Bosque,448405.085684
+reglas,1999,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,857909.329225
 reglas,1999,79,3.4.1 Coníferas,3,3. Agropecuario,959582.869011
 reglas,1999,80,3.4.2 Latifoliadas,3,3. Agropecuario,514612.543783
 reglas,1999,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,64413.355406
 reglas,1999,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,224083.843680
-reglas,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,973438.719303
-reglas,2000,3,1.1 Bosque,2,1. Bosque,10920607.989175
-reglas,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5421804.328323
-reglas,2000,15,3.1 Pastura,2,3. Agropecuario,1931128.499788
-reglas,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,548428.112970
+reglas,1999,92,4.3. Superficie rocosa,2,4. No Vegetado,2506520.437385
+reglas,2000,3,1.1 Bosque,2,1. Bosque,15379388.241647
+reglas,2000,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6347084.591034
+reglas,2000,15,3.1 Pastura,2,3. Agropecuario,1931151.982924
+reglas,2000,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,563234.082368
 reglas,2000,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1132232.555571
 reglas,2000,21,3.3 Mosaico agropecuario,2,3. Agropecuario,307849.594146
-reglas,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40684.468684
-reglas,2000,24,4.4. Infraestructura,2,4. No Vegetado,205648.547299
-reglas,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,22675576.289339
-reglas,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,661319.913487
-reglas,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,388086.622391
+reglas,2000,23,"4.1. Arena, playa y duna",2,4. No Vegetado,42621.243904
+reglas,2000,24,4.4. Infraestructura,2,4. No Vegetado,213830.757137
+reglas,2000,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23247739.805189
+reglas,2000,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1267247.309308
+reglas,2000,34,5.2. Glaciar,2,5. Cuerpo de agua,2378248.960450
 reglas,2000,36,3.2.2 Cultivos perennes,3,3. Agropecuario,430203.604956
 reglas,2000,61,4.2. Salar,2,4. No Vegetado,714102.591716
-reglas,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4496610.951698
-reglas,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6878609.771922
-reglas,2000,67,1.2 Bosque achaparrado,2,1. Bosque,285840.068022
-reglas,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,73157.394243
+reglas,2000,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5519193.297246
+reglas,2000,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9140979.832447
+reglas,2000,67,1.2 Bosque achaparrado,2,1. Bosque,417979.932310
+reglas,2000,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,840528.549908
 reglas,2000,79,3.4.1 Coníferas,3,3. Agropecuario,987629.223199
 reglas,2000,80,3.4.2 Latifoliadas,3,3. Agropecuario,530876.906328
 reglas,2000,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,33777.583614
 reglas,2000,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,273787.418207
-reglas,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,983892.488383
-reglas,2001,3,1.1 Bosque,2,1. Bosque,10828230.753179
-reglas,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5030045.209441
-reglas,2001,15,3.1 Pastura,2,3. Agropecuario,1905422.391343
-reglas,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,602133.471007
+reglas,2000,92,4.3. Superficie rocosa,2,4. No Vegetado,2661319.104564
+reglas,2001,3,1.1 Bosque,2,1. Bosque,15432126.811445
+reglas,2001,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5993777.194857
+reglas,2001,15,3.1 Pastura,2,3. Agropecuario,1905445.874479
+reglas,2001,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,617114.773868
 reglas,2001,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1150210.314390
 reglas,2001,21,3.3 Mosaico agropecuario,2,3. Agropecuario,319560.080842
-reglas,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40183.440741
-reglas,2001,24,4.4. Infraestructura,2,4. No Vegetado,209071.175319
-reglas,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23049570.695864
-reglas,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,682899.445130
-reglas,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,379660.167743
+reglas,2001,23,"4.1. Arena, playa y duna",2,4. No Vegetado,42086.348795
+reglas,2001,24,4.4. Infraestructura,2,4. No Vegetado,217324.001431
+reglas,2001,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23653442.281301
+reglas,2001,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1290146.058910
+reglas,2001,34,5.2. Glaciar,2,5. Cuerpo de agua,2388324.643708
 reglas,2001,36,3.2.2 Cultivos perennes,3,3. Agropecuario,444502.172255
 reglas,2001,61,4.2. Salar,2,4. No Vegetado,694444.776434
-reglas,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4512073.917429
-reglas,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6855486.287772
-reglas,2001,67,1.2 Bosque achaparrado,2,1. Bosque,284458.962631
-reglas,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,68073.603858
+reglas,2001,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5542038.485314
+reglas,2001,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9239052.779649
+reglas,2001,67,1.2 Bosque achaparrado,2,1. Bosque,420605.072005
+reglas,2001,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,768033.989572
 reglas,2001,79,3.4.1 Coníferas,3,3. Agropecuario,1037665.443898
 reglas,2001,80,3.4.2 Latifoliadas,3,3. Agropecuario,557667.671026
 reglas,2001,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,31693.204295
 reglas,2001,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,319183.975574
-reglas,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,988161.295642
-reglas,2002,3,1.1 Bosque,2,1. Bosque,10737195.671045
-reglas,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5000246.541166
-reglas,2002,15,3.1 Pastura,2,3. Agropecuario,1891389.329054
-reglas,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,653703.803256
+reglas,2001,92,4.3. Superficie rocosa,2,4. No Vegetado,2672085.604718
+reglas,2002,3,1.1 Bosque,2,1. Bosque,15357473.838911
+reglas,2002,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5969703.052741
+reglas,2002,15,3.1 Pastura,2,3. Agropecuario,1891412.812190
+reglas,2002,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,669539.245326
 reglas,2002,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1158921.151861
 reglas,2002,21,3.3 Mosaico agropecuario,2,3. Agropecuario,287859.880489
-reglas,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40403.013073
-reglas,2002,24,4.4. Infraestructura,2,4. No Vegetado,212378.062899
-reglas,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23234506.333043
-reglas,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,674773.314776
-reglas,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,389080.011158
+reglas,2002,23,"4.1. Arena, playa y duna",2,4. No Vegetado,42293.473754
+reglas,2002,24,4.4. Infraestructura,2,4. No Vegetado,220697.036783
+reglas,2002,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23847669.423575
+reglas,2002,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1285877.309742
+reglas,2002,34,5.2. Glaciar,2,5. Cuerpo de agua,2401900.888929
 reglas,2002,36,3.2.2 Cultivos perennes,3,3. Agropecuario,475464.953451
 reglas,2002,61,4.2. Salar,2,4. No Vegetado,706211.397875
-reglas,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4413295.214842
-reglas,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6808970.360290
-reglas,2002,67,1.2 Bosque achaparrado,2,1. Bosque,254982.340349
-reglas,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,55809.785961
+reglas,2002,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5411674.856277
+reglas,2002,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9187161.843775
+reglas,2002,67,1.2 Bosque achaparrado,2,1. Bosque,391746.543804
+reglas,2002,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,857757.900910
 reglas,2002,79,3.4.1 Coníferas,3,3. Agropecuario,1049804.662132
 reglas,2002,80,3.4.2 Latifoliadas,3,3. Agropecuario,570279.133048
 reglas,2002,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,33335.683463
 reglas,2002,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,357370.463713
-reglas,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,986438.166606
-reglas,2003,3,1.1 Bosque,2,1. Bosque,10591661.395177
-reglas,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5126313.281960
-reglas,2003,15,3.1 Pastura,2,3. Agropecuario,1897641.138850
-reglas,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,708306.801238
+reglas,2002,92,4.3. Superficie rocosa,2,4. No Vegetado,2652445.454995
+reglas,2003,3,1.1 Bosque,2,1. Bosque,15242555.572569
+reglas,2003,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,6105043.284300
+reglas,2003,15,3.1 Pastura,2,3. Agropecuario,1897664.621986
+reglas,2003,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,724426.008966
 reglas,2003,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1200756.391486
 reglas,2003,21,3.3 Mosaico agropecuario,2,3. Agropecuario,286628.818197
-reglas,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40538.840145
-reglas,2003,24,4.4. Infraestructura,2,4. No Vegetado,215588.954377
-reglas,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23326171.208161
-reglas,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,673677.677197
-reglas,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,391529.570932
+reglas,2003,23,"4.1. Arena, playa y duna",2,4. No Vegetado,42385.786572
+reglas,2003,24,4.4. Infraestructura,2,4. No Vegetado,223938.364542
+reglas,2003,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23934857.904561
+reglas,2003,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1304106.719849
+reglas,2003,34,5.2. Glaciar,2,5. Cuerpo de agua,2358461.309712
 reglas,2003,36,3.2.2 Cultivos perennes,3,3. Agropecuario,448770.059935
 reglas,2003,61,4.2. Salar,2,4. No Vegetado,706261.362662
-reglas,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4169366.068911
-reglas,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6768690.052516
-reglas,2003,67,1.2 Bosque achaparrado,2,1. Bosque,254765.838287
-reglas,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,53812.360382
+reglas,2003,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5171858.659472
+reglas,2003,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9138730.307994
+reglas,2003,67,1.2 Bosque achaparrado,2,1. Bosque,393095.151281
+reglas,2003,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,913338.252389
 reglas,2003,79,3.4.1 Coníferas,3,3. Agropecuario,1106965.415697
 reglas,2003,80,3.4.2 Latifoliadas,3,3. Agropecuario,600450.809602
 reglas,2003,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,47459.334948
 reglas,2003,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,398735.711586
-reglas,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,978258.378587
-reglas,2004,3,1.1 Bosque,2,1. Bosque,10510437.351619
-reglas,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4944887.520745
-reglas,2004,15,3.1 Pastura,2,3. Agropecuario,1664307.551875
-reglas,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,746905.061114
+reglas,2003,92,4.3. Superficie rocosa,2,4. No Vegetado,2657940.849950
+reglas,2004,3,1.1 Bosque,2,1. Bosque,15199472.407108
+reglas,2004,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5936129.289344
+reglas,2004,15,3.1 Pastura,2,3. Agropecuario,1664331.035011
+reglas,2004,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,763150.941400
 reglas,2004,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1398503.941623
 reglas,2004,21,3.3 Mosaico agropecuario,2,3. Agropecuario,332033.864179
-reglas,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40368.721918
-reglas,2004,24,4.4. Infraestructura,2,4. No Vegetado,219242.160477
-reglas,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23310139.270837
-reglas,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,673318.268503
-reglas,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,405773.426009
+reglas,2004,23,"4.1. Arena, playa y duna",2,4. No Vegetado,42210.623061
+reglas,2004,24,4.4. Infraestructura,2,4. No Vegetado,227625.637466
+reglas,2004,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23928764.871991
+reglas,2004,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1299436.248109
+reglas,2004,34,5.2. Glaciar,2,5. Cuerpo de agua,2365454.227084
 reglas,2004,36,3.2.2 Cultivos perennes,3,3. Agropecuario,464254.379352
 reglas,2004,61,4.2. Salar,2,4. No Vegetado,726297.343176
-reglas,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4311677.880836
-reglas,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6764550.709115
-reglas,2004,67,1.2 Bosque achaparrado,2,1. Bosque,254236.699343
-reglas,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,54777.502390
+reglas,2004,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5331676.605845
+reglas,2004,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9177355.754115
+reglas,2004,67,1.2 Bosque achaparrado,2,1. Bosque,392956.362890
+reglas,2004,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,904545.448380
 reglas,2004,79,3.4.1 Coníferas,3,3. Agropecuario,1139139.199827
 reglas,2004,80,3.4.2 Latifoliadas,3,3. Agropecuario,616585.933338
 reglas,2004,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,37258.957392
 reglas,2004,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,400017.787268
-reglas,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,976620.560571
-reglas,2005,3,1.1 Bosque,2,1. Bosque,10432424.775508
-reglas,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4866858.819179
-reglas,2005,15,3.1 Pastura,2,3. Agropecuario,1751736.657182
-reglas,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,847180.434173
+reglas,2004,92,4.3. Superficie rocosa,2,4. No Vegetado,2663941.586650
+reglas,2005,3,1.1 Bosque,2,1. Bosque,15114025.688232
+reglas,2005,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5861822.590066
+reglas,2005,15,3.1 Pastura,2,3. Agropecuario,1751760.140318
+reglas,2005,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,863693.593796
 reglas,2005,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1304115.477122
 reglas,2005,21,3.3 Mosaico agropecuario,2,3. Agropecuario,314659.589426
-reglas,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40326.926285
-reglas,2005,24,4.4. Infraestructura,2,4. No Vegetado,223085.643134
-reglas,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23395981.811301
-reglas,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,675523.895589
-reglas,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,399386.337761
+reglas,2005,23,"4.1. Arena, playa y duna",2,4. No Vegetado,42167.334200
+reglas,2005,24,4.4. Infraestructura,2,4. No Vegetado,231520.849175
+reglas,2005,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24018386.927500
+reglas,2005,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1305712.624287
+reglas,2005,34,5.2. Glaciar,2,5. Cuerpo de agua,2347539.953319
 reglas,2005,36,3.2.2 Cultivos perennes,3,3. Agropecuario,477900.082489
 reglas,2005,61,4.2. Salar,2,4. No Vegetado,747112.467095
-reglas,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4292046.774382
-reglas,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6674481.681905
-reglas,2005,67,1.2 Bosque achaparrado,2,1. Bosque,253965.949117
-reglas,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,47301.838814
+reglas,2005,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5342259.651614
+reglas,2005,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9043883.074002
+reglas,2005,67,1.2 Bosque achaparrado,2,1. Bosque,392867.363659
+reglas,2005,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,957236.357869
 reglas,2005,79,3.4.1 Coníferas,3,3. Agropecuario,1165168.483222
 reglas,2005,80,3.4.2 Latifoliadas,3,3. Agropecuario,636917.255825
 reglas,2005,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,34956.639909
 reglas,2005,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,430827.351540
-reglas,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,977467.484032
-reglas,2006,3,1.1 Bosque,2,1. Bosque,10342068.083050
-reglas,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4636805.001774
-reglas,2006,15,3.1 Pastura,2,3. Agropecuario,1615411.762459
-reglas,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,942423.132705
+reglas,2005,92,4.3. Superficie rocosa,2,4. No Vegetado,2682734.298682
+reglas,2006,3,1.1 Bosque,2,1. Bosque,15047120.572871
+reglas,2006,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5622720.937136
+reglas,2006,15,3.1 Pastura,2,3. Agropecuario,1615435.245595
+reglas,2006,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,959656.210891
 reglas,2006,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1484400.288990
 reglas,2006,21,3.3 Mosaico agropecuario,2,3. Agropecuario,295379.990167
-reglas,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39904.761406
-reglas,2006,24,4.4. Infraestructura,2,4. No Vegetado,227327.201821
-reglas,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23578324.625578
-reglas,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,683396.493935
-reglas,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,402844.224662
+reglas,2006,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41729.116046
+reglas,2006,24,4.4. Infraestructura,2,4. No Vegetado,235802.607302
+reglas,2006,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24191040.217009
+reglas,2006,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1306671.131895
+reglas,2006,34,5.2. Glaciar,2,5. Cuerpo de agua,2330533.919152
 reglas,2006,36,3.2.2 Cultivos perennes,3,3. Agropecuario,477459.094320
 reglas,2006,61,4.2. Salar,2,4. No Vegetado,741374.081067
-reglas,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4268704.171645
-reglas,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6647994.714854
-reglas,2006,67,1.2 Bosque achaparrado,2,1. Bosque,253201.175059
-reglas,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,47492.148420
+reglas,2006,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5332121.549961
+reglas,2006,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9101269.127975
+reglas,2006,67,1.2 Bosque achaparrado,2,1. Bosque,391460.074110
+reglas,2006,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,806957.023985
 reglas,2006,79,3.4.1 Coníferas,3,3. Agropecuario,1211339.879746
 reglas,2006,80,3.4.2 Latifoliadas,3,3. Agropecuario,659734.110962
 reglas,2006,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,35878.883780
 reglas,2006,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,418119.048735
-reglas,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,978261.273958
-reglas,2007,3,1.1 Bosque,2,1. Bosque,10256621.771982
-reglas,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4560155.838871
-reglas,2007,15,3.1 Pastura,2,3. Agropecuario,1567684.182961
-reglas,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,966897.607728
+reglas,2006,92,4.3. Superficie rocosa,2,4. No Vegetado,2686283.065407
+reglas,2007,3,1.1 Bosque,2,1. Bosque,14966130.021036
+reglas,2007,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5546939.808900
+reglas,2007,15,3.1 Pastura,2,3. Agropecuario,1567707.666097
+reglas,2007,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,984663.346310
 reglas,2007,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1426649.266997
 reglas,2007,21,3.3 Mosaico agropecuario,2,3. Agropecuario,384766.212921
-reglas,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40371.110174
-reglas,2007,24,4.4. Infraestructura,2,4. No Vegetado,231102.595555
-reglas,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23751263.600445
-reglas,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,669102.031455
-reglas,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,401223.759275
+reglas,2007,23,"4.1. Arena, playa y duna",2,4. No Vegetado,42188.357276
+reglas,2007,24,4.4. Infraestructura,2,4. No Vegetado,239645.096708
+reglas,2007,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24381094.689966
+reglas,2007,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1293141.228318
+reglas,2007,34,5.2. Glaciar,2,5. Cuerpo de agua,2329722.394534
 reglas,2007,36,3.2.2 Cultivos perennes,3,3. Agropecuario,496827.272606
 reglas,2007,61,4.2. Salar,2,4. No Vegetado,746278.668401
-reglas,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4177404.563128
-reglas,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6617811.958719
-reglas,2007,67,1.2 Bosque achaparrado,2,1. Bosque,251835.261726
-reglas,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,46236.777161
+reglas,2007,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5263562.959364
+reglas,2007,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9092199.245190
+reglas,2007,67,1.2 Bosque achaparrado,2,1. Bosque,389774.915027
+reglas,2007,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,772097.616724
 reglas,2007,79,3.4.1 Coníferas,3,3. Agropecuario,1235316.182858
 reglas,2007,80,3.4.2 Latifoliadas,3,3. Agropecuario,668726.910451
 reglas,2007,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,48170.107290
 reglas,2007,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,463825.025650
-reglas,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,978252.086194
-reglas,2008,3,1.1 Bosque,2,1. Bosque,10216700.480053
-reglas,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4628699.377247
-reglas,2008,15,3.1 Pastura,2,3. Agropecuario,1766445.050299
-reglas,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1021744.570813
+reglas,2007,92,4.3. Superficie rocosa,2,4. No Vegetado,2700689.764829
+reglas,2008,3,1.1 Bosque,2,1. Bosque,14904660.839679
+reglas,2008,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5604351.086257
+reglas,2008,15,3.1 Pastura,2,3. Agropecuario,1766468.533435
+reglas,2008,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1040218.784354
 reglas,2008,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1273335.038766
 reglas,2008,21,3.3 Mosaico agropecuario,2,3. Agropecuario,348265.751808
-reglas,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40174.835302
-reglas,2008,24,4.4. Infraestructura,2,4. No Vegetado,235513.344631
-reglas,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23689570.325912
-reglas,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,665059.119342
-reglas,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,393691.540046
+reglas,2008,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41996.237642
+reglas,2008,24,4.4. Infraestructura,2,4. No Vegetado,244107.387432
+reglas,2008,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24311460.031492
+reglas,2008,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1289278.000347
+reglas,2008,34,5.2. Glaciar,2,5. Cuerpo de agua,2316966.611644
 reglas,2008,36,3.2.2 Cultivos perennes,3,3. Agropecuario,501658.834071
 reglas,2008,61,4.2. Salar,2,4. No Vegetado,731108.845022
-reglas,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4137778.139628
-reglas,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6585956.114401
-reglas,2008,67,1.2 Bosque achaparrado,2,1. Bosque,251720.893264
-reglas,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,46843.560295
+reglas,2008,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5216304.662087
+reglas,2008,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9043516.654870
+reglas,2008,67,1.2 Bosque achaparrado,2,1. Bosque,389111.557377
+reglas,2008,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,786154.604543
 reglas,2008,79,3.4.1 Coníferas,3,3. Agropecuario,1221137.692933
 reglas,2008,80,3.4.2 Latifoliadas,3,3. Agropecuario,676660.418458
 reglas,2008,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,59596.675521
 reglas,2008,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,514969.329989
-reglas,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,980943.131345
-reglas,2009,3,1.1 Bosque,2,1. Bosque,10167532.994221
-reglas,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4633253.458498
-reglas,2009,15,3.1 Pastura,2,3. Agropecuario,1712549.707073
-reglas,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1025184.224155
+reglas,2008,92,4.3. Superficie rocosa,2,4. No Vegetado,2707530.654726
+reglas,2009,3,1.1 Bosque,2,1. Bosque,14833058.538381
+reglas,2009,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5603971.667317
+reglas,2009,15,3.1 Pastura,2,3. Agropecuario,1712573.133447
+reglas,2009,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1043842.328731
 reglas,2009,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1354433.627545
 reglas,2009,21,3.3 Mosaico agropecuario,2,3. Agropecuario,335709.562867
-reglas,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39415.579430
-reglas,2009,24,4.4. Infraestructura,2,4. No Vegetado,239337.908858
-reglas,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23666729.604630
-reglas,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,667588.198201
-reglas,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,392806.693790
+reglas,2009,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41208.894379
+reglas,2009,24,4.4. Infraestructura,2,4. No Vegetado,247972.377979
+reglas,2009,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24272829.076377
+reglas,2009,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1290689.202771
+reglas,2009,34,5.2. Glaciar,2,5. Cuerpo de agua,2309258.782473
 reglas,2009,36,3.2.2 Cultivos perennes,3,3. Agropecuario,493906.467791
 reglas,2009,61,4.2. Salar,2,4. No Vegetado,803944.827117
-reglas,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4093774.859329
-reglas,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6577389.740718
-reglas,2009,67,1.2 Bosque achaparrado,2,1. Bosque,251260.487124
-reglas,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,41916.965375
+reglas,2009,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5176493.025948
+reglas,2009,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9033449.615397
+reglas,2009,67,1.2 Bosque achaparrado,2,1. Bosque,388147.995483
+reglas,2009,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,752872.530665
 reglas,2009,79,3.4.1 Coníferas,3,3. Agropecuario,1251455.775529
 reglas,2009,80,3.4.2 Latifoliadas,3,3. Agropecuario,697305.929171
 reglas,2009,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,59015.093044
 reglas,2009,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,503839.241491
-reglas,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,978481.434383
-reglas,2010,3,1.1 Bosque,2,1. Bosque,10103989.031655
-reglas,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4782218.399181
-reglas,2010,15,3.1 Pastura,2,3. Agropecuario,1750601.150879
-reglas,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1061163.049922
+reglas,2009,92,4.3. Superficie rocosa,2,4. No Vegetado,2699560.206786
+reglas,2010,3,1.1 Bosque,2,1. Bosque,14772120.742054
+reglas,2010,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5753732.384846
+reglas,2010,15,3.1 Pastura,2,3. Agropecuario,1750626.039265
+reglas,2010,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1080086.338011
 reglas,2010,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1306918.135613
 reglas,2010,21,3.3 Mosaico agropecuario,2,3. Agropecuario,315208.682941
-reglas,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39370.019864
-reglas,2010,24,4.4. Infraestructura,2,4. No Vegetado,243737.342528
-reglas,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23587658.032963
-reglas,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,661276.552857
-reglas,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,389280.887388
+reglas,2010,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41169.664027
+reglas,2010,24,4.4. Infraestructura,2,4. No Vegetado,252411.661329
+reglas,2010,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24214175.669689
+reglas,2010,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1282190.784259
+reglas,2010,34,5.2. Glaciar,2,5. Cuerpo de agua,2300945.770707
 reglas,2010,36,3.2.2 Cultivos perennes,3,3. Agropecuario,513449.674583
 reglas,2010,61,4.2. Salar,2,4. No Vegetado,824195.235516
-reglas,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,3994407.782976
-reglas,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6553068.694975
-reglas,2010,67,1.2 Bosque achaparrado,2,1. Bosque,251087.867603
-reglas,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,39958.949664
+reglas,2010,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5081342.165343
+reglas,2010,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9015269.756149
+reglas,2010,67,1.2 Bosque achaparrado,2,1. Bosque,388176.941117
+reglas,2010,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,769718.955499
 reglas,2010,79,3.4.1 Coníferas,3,3. Agropecuario,1321051.711286
 reglas,2010,80,3.4.2 Latifoliadas,3,3. Agropecuario,734597.377241
 reglas,2010,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,52159.541254
 reglas,2010,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,484095.890225
-reglas,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,978521.612751
-reglas,2011,3,1.1 Bosque,2,1. Bosque,10052199.422184
-reglas,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4963903.460953
-reglas,2011,15,3.1 Pastura,2,3. Agropecuario,1759147.752834
-reglas,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1131633.950186
+reglas,2010,92,4.3. Superficie rocosa,2,4. No Vegetado,2703561.982419
+reglas,2011,3,1.1 Bosque,2,1. Bosque,14751179.224878
+reglas,2011,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5942380.891952
+reglas,2011,15,3.1 Pastura,2,3. Agropecuario,1759172.697307
+reglas,2011,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1151028.407139
 reglas,2011,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1247493.363344
 reglas,2011,21,3.3 Mosaico agropecuario,2,3. Agropecuario,338008.085104
-reglas,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39614.041092
-reglas,2011,24,4.4. Infraestructura,2,4. No Vegetado,247847.576843
-reglas,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23289122.365048
-reglas,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,658040.291326
-reglas,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,386863.042081
+reglas,2011,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41437.804160
+reglas,2011,24,4.4. Infraestructura,2,4. No Vegetado,256545.828014
+reglas,2011,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23915703.539598
+reglas,2011,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1277837.454660
+reglas,2011,34,5.2. Glaciar,2,5. Cuerpo de agua,2295093.948385
 reglas,2011,36,3.2.2 Cultivos perennes,3,3. Agropecuario,533621.011707
 reglas,2011,61,4.2. Salar,2,4. No Vegetado,833244.172706
-reglas,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4069570.313040
-reglas,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6521855.564059
-reglas,2011,67,1.2 Bosque achaparrado,2,1. Bosque,247565.572380
-reglas,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,39121.055525
+reglas,2011,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5164009.648462
+reglas,2011,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9024283.197975
+reglas,2011,67,1.2 Bosque achaparrado,2,1. Bosque,384671.457660
+reglas,2011,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,724269.630411
 reglas,2011,79,3.4.1 Coníferas,3,3. Agropecuario,1370954.245728
 reglas,2011,80,3.4.2 Latifoliadas,3,3. Agropecuario,749616.778283
 reglas,2011,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,38810.568930
 reglas,2011,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,489957.662269
-reglas,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,978071.006381
-reglas,2012,3,1.1 Bosque,2,1. Bosque,10014925.775128
-reglas,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4786621.924122
-reglas,2012,15,3.1 Pastura,2,3. Agropecuario,1735634.655315
-reglas,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1132563.434957
+reglas,2011,92,4.3. Superficie rocosa,2,4. No Vegetado,2709049.817556
+reglas,2012,3,1.1 Bosque,2,1. Bosque,14735758.787614
+reglas,2012,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5777038.220444
+reglas,2012,15,3.1 Pastura,2,3. Agropecuario,1735659.655625
+reglas,2012,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1157790.665700
 reglas,2012,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1305841.022343
 reglas,2012,21,3.3 Mosaico agropecuario,2,3. Agropecuario,344357.380591
-reglas,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39921.378647
-reglas,2012,24,4.4. Infraestructura,2,4. No Vegetado,253264.296445
-reglas,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23411357.217807
-reglas,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,656672.402062
-reglas,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,378281.515618
+reglas,2012,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41808.341296
+reglas,2012,24,4.4. Infraestructura,2,4. No Vegetado,262003.435856
+reglas,2012,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24038085.029154
+reglas,2012,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1269832.967889
+reglas,2012,34,5.2. Glaciar,2,5. Cuerpo de agua,2278188.628713
 reglas,2012,36,3.2.2 Cultivos perennes,3,3. Agropecuario,509109.593527
 reglas,2012,61,4.2. Salar,2,4. No Vegetado,811010.516728
-reglas,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4172453.376436
-reglas,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6493268.068532
-reglas,2012,67,1.2 Bosque achaparrado,2,1. Bosque,247463.189464
-reglas,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31035.133413
+reglas,2012,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5294667.640680
+reglas,2012,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9060295.146628
+reglas,2012,67,1.2 Bosque achaparrado,2,1. Bosque,384423.732434
+reglas,2012,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,593175.221093
 reglas,2012,79,3.4.1 Coníferas,3,3. Agropecuario,1379860.435739
 reglas,2012,80,3.4.2 Latifoliadas,3,3. Agropecuario,763381.339507
 reglas,2012,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,31917.969976
 reglas,2012,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,508127.118256
-reglas,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,979341.227730
-reglas,2013,3,1.1 Bosque,2,1. Bosque,9969952.194356
-reglas,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4159954.139494
-reglas,2013,15,3.1 Pastura,2,3. Agropecuario,1733626.246288
-reglas,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1201267.913610
+reglas,2012,92,4.3. Superficie rocosa,2,4. No Vegetado,2713766.990113
+reglas,2013,3,1.1 Bosque,2,1. Bosque,14708373.667140
+reglas,2013,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5157021.535704
+reglas,2013,15,3.1 Pastura,2,3. Agropecuario,1733651.246598
+reglas,2013,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1227263.169542
 reglas,2013,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1295992.505967
 reglas,2013,21,3.3 Mosaico agropecuario,2,3. Agropecuario,305575.652790
-reglas,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39089.010419
-reglas,2013,24,4.4. Infraestructura,2,4. No Vegetado,258823.118803
-reglas,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24220618.352077
-reglas,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,656383.815333
-reglas,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,372437.877263
-reglas,2013,36,3.2.2 Cultivos perennes,3,3. Agropecuario,548632.409232
+reglas,2013,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40953.597720
+reglas,2013,24,4.4. Infraestructura,2,4. No Vegetado,267609.477672
+reglas,2013,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24862417.238049
+reglas,2013,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1268047.048311
+reglas,2013,34,5.2. Glaciar,2,5. Cuerpo de agua,2262063.642448
+reglas,2013,36,3.2.2 Cultivos perennes,3,3. Agropecuario,548634.730732
 reglas,2013,61,4.2. Salar,2,4. No Vegetado,784273.692370
-reglas,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,3955411.061672
-reglas,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6471803.308942
-reglas,2013,67,1.2 Bosque achaparrado,2,1. Bosque,246912.074043
-reglas,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,32154.082902
+reglas,2013,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5082683.829961
+reglas,2013,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9059053.029155
+reglas,2013,67,1.2 Bosque achaparrado,2,1. Bosque,384158.385854
+reglas,2013,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,595324.838845
 reglas,2013,79,3.4.1 Coníferas,3,3. Agropecuario,1430006.511456
 reglas,2013,80,3.4.2 Latifoliadas,3,3. Agropecuario,757746.855284
 reglas,2013,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,37673.663159
 reglas,2013,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,527234.460818
-reglas,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,980450.596824
-reglas,2014,3,1.1 Bosque,2,1. Bosque,9941237.220118
-reglas,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4219392.784633
-reglas,2014,15,3.1 Pastura,2,3. Agropecuario,1713102.775502
-reglas,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1127636.286689
+reglas,2013,92,4.3. Superficie rocosa,2,4. No Vegetado,2723621.312287
+reglas,2014,3,1.1 Bosque,2,1. Bosque,14755009.067273
+reglas,2014,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5220203.544176
+reglas,2014,15,3.1 Pastura,2,3. Agropecuario,1713183.352537
+reglas,2014,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1169428.367491
 reglas,2014,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1401433.494218
 reglas,2014,21,3.3 Mosaico agropecuario,2,3. Agropecuario,246125.178159
-reglas,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39373.110155
-reglas,2014,24,4.4. Infraestructura,2,4. No Vegetado,264273.950649
-reglas,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24225802.233187
-reglas,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,653954.777031
-reglas,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,370150.325157
-reglas,2014,36,3.2.2 Cultivos perennes,3,3. Agropecuario,553231.123335
+reglas,2014,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41265.043088
+reglas,2014,24,4.4. Infraestructura,2,4. No Vegetado,273116.670612
+reglas,2014,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24874767.047857
+reglas,2014,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1265018.529289
+reglas,2014,34,5.2. Glaciar,2,5. Cuerpo de agua,2246387.005117
+reglas,2014,36,3.2.2 Cultivos perennes,3,3. Agropecuario,553236.149128
 reglas,2014,61,4.2. Salar,2,4. No Vegetado,774412.881717
-reglas,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,3973756.282759
-reglas,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6442248.650749
-reglas,2014,67,1.2 Bosque achaparrado,2,1. Bosque,246707.476236
-reglas,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,27618.182272
+reglas,2014,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5106490.331005
+reglas,2014,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9141402.644710
+reglas,2014,67,1.2 Bosque achaparrado,2,1. Bosque,384126.108178
+reglas,2014,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,439800.623464
 reglas,2014,79,3.4.1 Coníferas,3,3. Agropecuario,1435931.007808
 reglas,2014,80,3.4.2 Latifoliadas,3,3. Agropecuario,765934.553745
 reglas,2014,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,47238.178884
 reglas,2014,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,535735.224373
-reglas,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,980497.609467
-reglas,2015,3,1.1 Bosque,2,1. Bosque,9914178.554238
-reglas,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4448850.330364
-reglas,2015,15,3.1 Pastura,2,3. Agropecuario,1813904.214954
-reglas,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1265797.942322
+reglas,2014,92,4.3. Superficie rocosa,2,4. No Vegetado,2727992.440683
+reglas,2015,3,1.1 Bosque,2,1. Bosque,14746397.616092
+reglas,2015,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5455272.220438
+reglas,2015,15,3.1 Pastura,2,3. Agropecuario,1814017.164052
+reglas,2015,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1303959.052597
 reglas,2015,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1336606.440494
 reglas,2015,21,3.3 Mosaico agropecuario,2,3. Agropecuario,237883.643865
-reglas,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39292.421256
-reglas,2015,24,4.4. Infraestructura,2,4. No Vegetado,268519.770670
-reglas,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23837721.514397
-reglas,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,653560.963111
-reglas,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,356873.045057
-reglas,2015,36,3.2.2 Cultivos perennes,3,3. Agropecuario,559888.668993
+reglas,2015,23,"4.1. Arena, playa y duna",2,4. No Vegetado,41148.061220
+reglas,2015,24,4.4. Infraestructura,2,4. No Vegetado,277445.332057
+reglas,2015,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24510244.456155
+reglas,2015,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1261356.185121
+reglas,2015,34,5.2. Glaciar,2,5. Cuerpo de agua,2223669.580514
+reglas,2015,36,3.2.2 Cultivos perennes,3,3. Agropecuario,559895.038795
 reglas,2015,61,4.2. Salar,2,4. No Vegetado,765145.783874
-reglas,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4002634.534038
-reglas,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6398337.714283
-reglas,2015,67,1.2 Bosque achaparrado,2,1. Bosque,246318.900158
-reglas,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31692.382218
+reglas,2015,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5143472.011759
+reglas,2015,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9091706.922706
+reglas,2015,67,1.2 Bosque achaparrado,2,1. Bosque,384014.946595
+reglas,2015,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,442708.884029
 reglas,2015,79,3.4.1 Coníferas,3,3. Agropecuario,1451721.876833
 reglas,2015,80,3.4.2 Latifoliadas,3,3. Agropecuario,775246.790809
 reglas,2015,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,57888.062315
 reglas,2015,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,544722.791085
-reglas,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,982439.878734
-reglas,2016,3,1.1 Bosque,2,1. Bosque,9884197.153426
-reglas,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4456997.149410
-reglas,2016,15,3.1 Pastura,2,3. Agropecuario,1802302.854984
-reglas,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1227431.193317
+reglas,2015,92,4.3. Superficie rocosa,2,4. No Vegetado,2733809.792493
+reglas,2016,3,1.1 Bosque,2,1. Bosque,14722176.001786
+reglas,2016,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5441648.726183
+reglas,2016,15,3.1 Pastura,2,3. Agropecuario,1802574.302028
+reglas,2016,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1316539.325164
 reglas,2016,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1349736.905663
-reglas,2016,21,3.3 Mosaico agropecuario,2,3. Agropecuario,220798.164131
-reglas,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39085.523452
-reglas,2016,24,4.4. Infraestructura,2,4. No Vegetado,272560.341559
-reglas,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23865076.528877
-reglas,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,651281.401686
-reglas,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,334867.109138
-reglas,2016,36,3.2.2 Cultivos perennes,3,3. Agropecuario,600005.047817
+reglas,2016,21,3.3 Mosaico agropecuario,2,3. Agropecuario,220800.065741
+reglas,2016,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40988.367154
+reglas,2016,24,4.4. Infraestructura,2,4. No Vegetado,281579.330720
+reglas,2016,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24547919.236185
+reglas,2016,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1263371.494957
+reglas,2016,34,5.2. Glaciar,2,5. Cuerpo de agua,2183509.192393
+reglas,2016,36,3.2.2 Cultivos perennes,3,3. Agropecuario,600015.880650
 reglas,2016,61,4.2. Salar,2,4. No Vegetado,808894.953382
-reglas,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,3985582.267053
-reglas,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6369187.165141
-reglas,2016,67,1.2 Bosque achaparrado,2,1. Bosque,246287.610194
-reglas,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,27158.075066
+reglas,2016,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5110595.060635
+reglas,2016,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9077023.864406
+reglas,2016,67,1.2 Bosque achaparrado,2,1. Bosque,384070.919567
+reglas,2016,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,417389.749409
 reglas,2016,79,3.4.1 Coníferas,3,3. Agropecuario,1472574.239437
 reglas,2016,80,3.4.2 Latifoliadas,3,3. Agropecuario,785594.483253
 reglas,2016,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,54271.298866
 reglas,2016,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,548984.131788
-reglas,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,985081.846430
-reglas,2017,3,1.1 Bosque,2,1. Bosque,9858512.979573
-reglas,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4512672.482779
-reglas,2017,15,3.1 Pastura,2,3. Agropecuario,1640157.497495
-reglas,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1212414.732674
+reglas,2016,92,4.3. Superficie rocosa,2,4. No Vegetado,2738449.502699
+reglas,2017,3,1.1 Bosque,2,1. Bosque,14703094.755496
+reglas,2017,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5521679.945877
+reglas,2017,15,3.1 Pastura,2,3. Agropecuario,1640523.140312
+reglas,2017,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1262764.219166
 reglas,2017,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1510107.793152
-reglas,2017,21,3.3 Mosaico agropecuario,2,3. Agropecuario,222512.279553
-reglas,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,38567.331874
-reglas,2017,24,4.4. Infraestructura,2,4. No Vegetado,277308.401290
-reglas,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23766782.149028
-reglas,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,653779.027510
-reglas,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,318882.206824
-reglas,2017,36,3.2.2 Cultivos perennes,3,3. Agropecuario,611620.098508
+reglas,2017,21,3.3 Mosaico agropecuario,2,3. Agropecuario,222514.855371
+reglas,2017,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40465.512790
+reglas,2017,24,4.4. Infraestructura,2,4. No Vegetado,286376.916968
+reglas,2017,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24481342.809049
+reglas,2017,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1261176.686381
+reglas,2017,34,5.2. Glaciar,2,5. Cuerpo de agua,2133050.942974
+reglas,2017,36,3.2.2 Cultivos perennes,3,3. Agropecuario,611633.558315
 reglas,2017,61,4.2. Salar,2,4. No Vegetado,821941.067881
-reglas,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4041296.865178
-reglas,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6337202.586328
-reglas,2017,67,1.2 Bosque achaparrado,2,1. Bosque,246147.711930
-reglas,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,33483.087081
+reglas,2017,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5184629.378684
+reglas,2017,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9031040.670158
+reglas,2017,67,1.2 Bosque achaparrado,2,1. Bosque,383988.079866
+reglas,2017,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,449191.400348
 reglas,2017,79,3.4.1 Coníferas,3,3. Agropecuario,1462005.737848
 reglas,2017,80,3.4.2 Latifoliadas,3,3. Agropecuario,785256.431513
 reglas,2017,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,50072.982342
 reglas,2017,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,599426.177005
-reglas,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,986719.594626
-reglas,2018,3,1.1 Bosque,2,1. Bosque,9830892.231162
-reglas,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4502746.725770
-reglas,2018,15,3.1 Pastura,2,3. Agropecuario,1710374.502370
-reglas,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1198416.383390
+reglas,2017,92,4.3. Superficie rocosa,2,4. No Vegetado,2741855.288933
+reglas,2018,3,1.1 Bosque,2,1. Bosque,14680160.509028
+reglas,2018,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5513333.314921
+reglas,2018,15,3.1 Pastura,2,3. Agropecuario,1710753.398521
+reglas,2018,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1254684.503855
 reglas,2018,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1423479.821557
-reglas,2018,21,3.3 Mosaico agropecuario,2,3. Agropecuario,234086.910420
-reglas,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,38379.665017
-reglas,2018,24,4.4. Infraestructura,2,4. No Vegetado,284260.367368
-reglas,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23806451.838675
-reglas,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,655788.582327
-reglas,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,310502.748414
-reglas,2018,36,3.2.2 Cultivos perennes,3,3. Agropecuario,622057.236711
+reglas,2018,21,3.3 Mosaico agropecuario,2,3. Agropecuario,234091.813156
+reglas,2018,23,"4.1. Arena, playa y duna",2,4. No Vegetado,40272.420613
+reglas,2018,24,4.4. Infraestructura,2,4. No Vegetado,293402.504933
+reglas,2018,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24537120.117141
+reglas,2018,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1255875.842015
+reglas,2018,34,5.2. Glaciar,2,5. Cuerpo de agua,2110552.082843
+reglas,2018,36,3.2.2 Cultivos perennes,3,3. Agropecuario,622073.159349
 reglas,2018,61,4.2. Salar,2,4. No Vegetado,818759.456876
-reglas,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4038683.136707
-reglas,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6327626.961830
-reglas,2018,67,1.2 Bosque achaparrado,2,1. Bosque,246092.269089
-reglas,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31804.543523
+reglas,2018,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5182897.506863
+reglas,2018,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,9005819.996743
+reglas,2018,67,1.2 Bosque achaparrado,2,1. Bosque,384314.210983
+reglas,2018,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,477996.663435
 reglas,2018,79,3.4.1 Coníferas,3,3. Agropecuario,1465299.052997
 reglas,2018,80,3.4.2 Latifoliadas,3,3. Agropecuario,790433.869746
 reglas,2018,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,49562.296801
 reglas,2018,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,613154.807964
-reglas,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,987048.419633
-reglas,2019,3,1.1 Bosque,2,1. Bosque,9808627.426358
-reglas,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4384688.649010
-reglas,2019,15,3.1 Pastura,2,3. Agropecuario,1768099.291922
-reglas,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1228113.181185
+reglas,2018,92,4.3. Superficie rocosa,2,4. No Vegetado,2743672.359127
+reglas,2019,3,1.1 Bosque,2,1. Bosque,14661265.405700
+reglas,2019,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5379091.973881
+reglas,2019,15,3.1 Pastura,2,3. Agropecuario,1768509.383358
+reglas,2019,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1337881.013342
 reglas,2019,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1336669.740932
-reglas,2019,21,3.3 Mosaico agropecuario,2,3. Agropecuario,256302.773878
-reglas,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37870.267380
-reglas,2019,24,4.4. Infraestructura,2,4. No Vegetado,291456.979172
-reglas,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23814042.419704
-reglas,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,652467.771875
-reglas,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,307137.361453
-reglas,2019,36,3.2.2 Cultivos perennes,3,3. Agropecuario,632024.335164
+reglas,2019,21,3.3 Mosaico agropecuario,2,3. Agropecuario,256306.084811
+reglas,2019,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39773.439079
+reglas,2019,24,4.4. Infraestructura,2,4. No Vegetado,300682.271292
+reglas,2019,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24553852.570012
+reglas,2019,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1248128.839844
+reglas,2019,34,5.2. Glaciar,2,5. Cuerpo de agua,2119804.934868
+reglas,2019,36,3.2.2 Cultivos perennes,3,3. Agropecuario,632042.274730
 reglas,2019,61,4.2. Salar,2,4. No Vegetado,818426.745951
-reglas,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4144260.301617
-reglas,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6313530.890784
-reglas,2019,67,1.2 Bosque achaparrado,2,1. Bosque,246051.511435
-reglas,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,31348.036291
+reglas,2019,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5264908.860635
+reglas,2019,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8982477.489688
+reglas,2019,67,1.2 Bosque achaparrado,2,1. Bosque,384348.690096
+reglas,2019,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,481248.143516
 reglas,2019,79,3.4.1 Coníferas,3,3. Agropecuario,1438543.819880
 reglas,2019,80,3.4.2 Latifoliadas,3,3. Agropecuario,792966.268307
 reglas,2019,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,41819.473432
 reglas,2019,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,655725.195449
-reglas,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,985960.986052
-reglas,2020,3,1.1 Bosque,2,1. Bosque,9772689.836053
-reglas,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4271280.275005
-reglas,2020,15,3.1 Pastura,2,3. Agropecuario,1712176.754485
-reglas,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1260240.043228
+reglas,2019,92,4.3. Superficie rocosa,2,4. No Vegetado,2737473.902335
+reglas,2020,3,1.1 Bosque,2,1. Bosque,14630860.858377
+reglas,2020,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5272503.788890
+reglas,2020,15,3.1 Pastura,2,3. Agropecuario,1712650.768608
+reglas,2020,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1372678.238706
 reglas,2020,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1388836.742621
-reglas,2020,21,3.3 Mosaico agropecuario,2,3. Agropecuario,239859.588581
-reglas,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37866.335182
-reglas,2020,24,4.4. Infraestructura,2,4. No Vegetado,299538.723190
-reglas,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23909271.767932
-reglas,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,651510.345429
-reglas,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,295693.598127
-reglas,2020,36,3.2.2 Cultivos perennes,3,3. Agropecuario,657888.000142
+reglas,2020,21,3.3 Mosaico agropecuario,2,3. Agropecuario,239861.305906
+reglas,2020,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39757.463599
+reglas,2020,24,4.4. Infraestructura,2,4. No Vegetado,308878.989736
+reglas,2020,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24665072.322916
+reglas,2020,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1244947.093134
+reglas,2020,34,5.2. Glaciar,2,5. Cuerpo de agua,2095502.957913
+reglas,2020,36,3.2.2 Cultivos perennes,3,3. Agropecuario,657918.170485
 reglas,2020,61,4.2. Salar,2,4. No Vegetado,815691.955994
-reglas,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4056889.600061
-reglas,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6302125.193908
-reglas,2020,67,1.2 Bosque achaparrado,2,1. Bosque,246014.896065
-reglas,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,27062.348347
+reglas,2020,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5172734.457882
+reglas,2020,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8994614.074117
+reglas,2020,67,1.2 Bosque achaparrado,2,1. Bosque,384372.412122
+reglas,2020,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,441148.624283
 reglas,2020,79,3.4.1 Coníferas,3,3. Agropecuario,1466282.514953
 reglas,2020,80,3.4.2 Latifoliadas,3,3. Agropecuario,805391.304867
 reglas,2020,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,142308.775550
 reglas,2020,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,641585.194052
-reglas,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,985399.998971
-reglas,2021,3,1.1 Bosque,2,1. Bosque,9749639.233625
-reglas,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4228317.310660
-reglas,2021,15,3.1 Pastura,2,3. Agropecuario,1723282.417765
-reglas,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1179170.865941
+reglas,2020,92,4.3. Superficie rocosa,2,4. No Vegetado,2732309.718223
+reglas,2021,3,1.1 Bosque,2,1. Bosque,14616120.662029
+reglas,2021,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5223573.432621
+reglas,2021,15,3.1 Pastura,2,3. Agropecuario,1723919.133998
+reglas,2021,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1291861.750293
 reglas,2021,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1374838.481731
-reglas,2021,21,3.3 Mosaico agropecuario,2,3. Agropecuario,245414.834293
-reglas,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37759.419005
-reglas,2021,24,4.4. Infraestructura,2,4. No Vegetado,306258.733684
-reglas,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24095476.637818
-reglas,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,649177.203894
-reglas,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,289984.467266
-reglas,2021,36,3.2.2 Cultivos perennes,3,3. Agropecuario,666084.958631
+reglas,2021,21,3.3 Mosaico agropecuario,2,3. Agropecuario,245418.567381
+reglas,2021,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39664.275949
+reglas,2021,24,4.4. Infraestructura,2,4. No Vegetado,315692.388526
+reglas,2021,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24881233.520292
+reglas,2021,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1245280.354783
+reglas,2021,34,5.2. Glaciar,2,5. Cuerpo de agua,2064124.135708
+reglas,2021,36,3.2.2 Cultivos perennes,3,3. Agropecuario,666122.654748
 reglas,2021,61,4.2. Salar,2,4. No Vegetado,828002.825151
-reglas,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4079052.048732
-reglas,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6301432.637486
-reglas,2021,67,1.2 Bosque achaparrado,2,1. Bosque,245995.762823
-reglas,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,20909.630253
+reglas,2021,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5205705.406132
+reglas,2021,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8990157.327961
+reglas,2021,67,1.2 Bosque achaparrado,2,1. Bosque,384573.948850
+reglas,2021,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,436710.267503
 reglas,2021,79,3.4.1 Coníferas,3,3. Agropecuario,1461660.404836
 reglas,2021,80,3.4.2 Latifoliadas,3,3. Agropecuario,811907.498870
 reglas,2021,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,53106.492988
 reglas,2021,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,651525.254943
-reglas,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,985835.921580
-reglas,2022,3,1.1 Bosque,2,1. Bosque,9709028.304901
-reglas,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4227242.505569
-reglas,2022,15,3.1 Pastura,2,3. Agropecuario,1600967.086872
-reglas,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1172298.890439
+reglas,2021,92,4.3. Superficie rocosa,2,4. No Vegetado,2734859.889794
+reglas,2022,3,1.1 Bosque,2,1. Bosque,14565668.296710
+reglas,2022,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5221751.863028
+reglas,2022,15,3.1 Pastura,2,3. Agropecuario,1601747.568882
+reglas,2022,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1287623.064390
 reglas,2022,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1511641.465305
-reglas,2022,21,3.3 Mosaico agropecuario,2,3. Agropecuario,210967.018048
-reglas,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37516.079509
-reglas,2022,24,4.4. Infraestructura,2,4. No Vegetado,313325.237917
-reglas,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24128228.129306
-reglas,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,648723.109628
-reglas,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,282647.363140
-reglas,2022,36,3.2.2 Cultivos perennes,3,3. Agropecuario,703287.666879
+reglas,2022,21,3.3 Mosaico agropecuario,2,3. Agropecuario,210970.826195
+reglas,2022,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39414.503993
+reglas,2022,24,4.4. Infraestructura,2,4. No Vegetado,322842.986280
+reglas,2022,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24927677.489081
+reglas,2022,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1239153.749895
+reglas,2022,34,5.2. Glaciar,2,5. Cuerpo de agua,2040383.158790
+reglas,2022,36,3.2.2 Cultivos perennes,3,3. Agropecuario,703327.024590
 reglas,2022,61,4.2. Salar,2,4. No Vegetado,876259.528048
-reglas,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4007007.835052
-reglas,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6272084.772683
-reglas,2022,67,1.2 Bosque achaparrado,2,1. Bosque,245956.818505
-reglas,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,21740.135427
+reglas,2022,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5129066.414950
+reglas,2022,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8967669.750612
+reglas,2022,67,1.2 Bosque achaparrado,2,1. Bosque,384401.106438
+reglas,2022,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,425781.911603
 reglas,2022,79,3.4.1 Coníferas,3,3. Agropecuario,1521356.100162
 reglas,2022,80,3.4.2 Latifoliadas,3,3. Agropecuario,840116.264205
 reglas,2022,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,56431.345182
 reglas,2022,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,611075.889333
-reglas,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,986866.728550
-reglas,2023,3,1.1 Bosque,2,1. Bosque,9664623.268857
-reglas,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4231974.684720
-reglas,2023,15,3.1 Pastura,2,3. Agropecuario,1572063.146378
-reglas,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1200155.582799
+reglas,2022,92,4.3. Superficie rocosa,2,4. No Vegetado,2739548.017259
+reglas,2023,3,1.1 Bosque,2,1. Bosque,14529574.596842
+reglas,2023,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5227690.069504
+reglas,2023,15,3.1 Pastura,2,3. Agropecuario,1573024.722604
+reglas,2023,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1315487.816516
 reglas,2023,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1585915.486501
-reglas,2023,21,3.3 Mosaico agropecuario,2,3. Agropecuario,190406.522817
-reglas,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37193.605638
-reglas,2023,24,4.4. Infraestructura,2,4. No Vegetado,320083.065804
-reglas,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24095166.702778
-reglas,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,647903.802938
-reglas,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,270250.401045
-reglas,2023,36,3.2.2 Cultivos perennes,3,3. Agropecuario,697268.351649
+reglas,2023,21,3.3 Mosaico agropecuario,2,3. Agropecuario,190409.415057
+reglas,2023,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39087.670721
+reglas,2023,24,4.4. Infraestructura,2,4. No Vegetado,329660.395743
+reglas,2023,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24903228.259491
+reglas,2023,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1239434.179464
+reglas,2023,34,5.2. Glaciar,2,5. Cuerpo de agua,2023386.883245
+reglas,2023,36,3.2.2 Cultivos perennes,3,3. Agropecuario,697308.203288
 reglas,2023,61,4.2. Salar,2,4. No Vegetado,906121.873295
-reglas,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4004332.013689
-reglas,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6225684.960991
-reglas,2023,67,1.2 Bosque achaparrado,2,1. Bosque,245939.741978
-reglas,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,27541.561728
+reglas,2023,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5124713.227832
+reglas,2023,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8947729.009414
+reglas,2023,67,1.2 Bosque achaparrado,2,1. Bosque,384333.485048
+reglas,2023,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,394031.835059
 reglas,2023,79,3.4.1 Coníferas,3,3. Agropecuario,1580434.291819
 reglas,2023,80,3.4.2 Latifoliadas,3,3. Agropecuario,857265.484745
 reglas,2023,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,42115.921789
 reglas,2023,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,594595.112065
-reglas,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,987203.208851
-reglas,2024,3,1.1 Bosque,2,1. Bosque,9565452.685407
-reglas,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4151024.175172
-reglas,2024,15,3.1 Pastura,2,3. Agropecuario,1675174.955308
-reglas,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1245455.776859
+reglas,2023,92,4.3. Superficie rocosa,2,4. No Vegetado,2739602.045746
+reglas,2024,3,1.1 Bosque,2,1. Bosque,14412894.862279
+reglas,2024,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5146867.920968
+reglas,2024,15,3.1 Pastura,2,3. Agropecuario,1676352.767482
+reglas,2024,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1357285.571475
 reglas,2024,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1495154.074020
-reglas,2024,21,3.3 Mosaico agropecuario,2,3. Agropecuario,195254.758533
-reglas,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37165.946899
-reglas,2024,24,4.4. Infraestructura,2,4. No Vegetado,326833.043170
-reglas,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24080790.076343
-reglas,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,648326.895689
-reglas,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,266449.609896
-reglas,2024,36,3.2.2 Cultivos perennes,3,3. Agropecuario,701825.660759
+reglas,2024,21,3.3 Mosaico agropecuario,2,3. Agropecuario,195256.475858
+reglas,2024,23,"4.1. Arena, playa y duna",2,4. No Vegetado,39041.074513
+reglas,2024,24,4.4. Infraestructura,2,4. No Vegetado,336497.437937
+reglas,2024,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24877469.516543
+reglas,2024,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1240670.944536
+reglas,2024,34,5.2. Glaciar,2,5. Cuerpo de agua,2017122.316494
+reglas,2024,36,3.2.2 Cultivos perennes,3,3. Agropecuario,701865.819572
 reglas,2024,61,4.2. Salar,2,4. No Vegetado,914274.675005
-reglas,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4037812.105273
-reglas,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6175636.342596
-reglas,2024,67,1.2 Bosque achaparrado,2,1. Bosque,245829.086445
-reglas,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,28786.334267
+reglas,2024,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5154772.574120
+reglas,2024,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8920164.655624
+reglas,2024,67,1.2 Bosque achaparrado,2,1. Bosque,383437.109917
+reglas,2024,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,354805.896842
 reglas,2024,79,3.4.1 Coníferas,3,3. Agropecuario,1714542.560972
 reglas,2024,80,3.4.2 Latifoliadas,3,3. Agropecuario,911061.046658
 reglas,2024,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,43950.359407
 reglas,2024,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,535807.685701
-reglas,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,987183.952449
-reglas,2025,3,1.1 Bosque,2,1. Bosque,9519851.341047
-reglas,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4209756.524956
-reglas,2025,15,3.1 Pastura,2,3. Agropecuario,1698922.423425
-reglas,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1202339.793287
+reglas,2024,92,4.3. Superficie rocosa,2,4. No Vegetado,2736928.618780
+reglas,2025,3,1.1 Bosque,2,1. Bosque,14301842.453475
+reglas,2025,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5202946.483483
+reglas,2025,15,3.1 Pastura,2,3. Agropecuario,1700179.806335
+reglas,2025,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1282736.927003
 reglas,2025,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1491250.181527
-reglas,2025,21,3.3 Mosaico agropecuario,2,3. Agropecuario,197122.240826
-reglas,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,37091.387640
-reglas,2025,24,4.4. Infraestructura,2,4. No Vegetado,326833.043170
-reglas,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23910326.488478
-reglas,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,647476.836126
-reglas,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,264677.822491
-reglas,2025,36,3.2.2 Cultivos perennes,3,3. Agropecuario,695949.814003
+reglas,2025,21,3.3 Mosaico agropecuario,2,3. Agropecuario,197123.958151
+reglas,2025,23,"4.1. Arena, playa y duna",2,4. No Vegetado,38964.327426
+reglas,2025,24,4.4. Infraestructura,2,4. No Vegetado,336497.437937
+reglas,2025,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24686962.863304
+reglas,2025,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1235737.749030
+reglas,2025,34,5.2. Glaciar,2,5. Cuerpo de agua,1997329.167624
+reglas,2025,36,3.2.2 Cultivos perennes,3,3. Agropecuario,695989.972816
 reglas,2025,61,4.2. Salar,2,4. No Vegetado,922478.894936
-reglas,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4113216.221522
-reglas,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6140753.535995
-reglas,2025,67,1.2 Bosque achaparrado,2,1. Bosque,245619.964288
-reglas,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,29076.968510
+reglas,2025,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5237811.824461
+reglas,2025,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8825228.438078
+reglas,2025,67,1.2 Bosque achaparrado,2,1. Bosque,381936.747567
+reglas,2025,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,369568.021796
 reglas,2025,79,3.4.1 Coníferas,3,3. Agropecuario,1735505.885726
 reglas,2025,80,3.4.2 Latifoliadas,3,3. Agropecuario,902969.390142
 reglas,2025,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,106171.238478
 reglas,2025,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,596280.265592
-reglas,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,986254.825675
-reglas,2026,3,1.1 Bosque,2,1. Bosque,9408866.713124
-reglas,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,4263017.393445
-reglas,2026,15,3.1 Pastura,2,3. Agropecuario,1698583.435736
-reglas,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1192369.456016
+reglas,2025,92,4.3. Superficie rocosa,2,4. No Vegetado,2721748.253685
+reglas,2026,3,1.1 Bosque,2,1. Bosque,13309263.263098
+reglas,2026,12,2.2 Pastizal,2,2. Vegetación herbácea y arbustiva,5046470.357014
+reglas,2026,15,3.1 Pastura,2,3. Agropecuario,1699837.561904
+reglas,2026,16,2.1.3 Otros humedales,3,2. Vegetación herbácea y arbustiva,1269798.838254
 reglas,2026,19,3.2.1 Cultivos temporales,3,3. Agropecuario,1490962.714589
-reglas,2026,21,3.3 Mosaico agropecuario,2,3. Agropecuario,196846.072627
-reglas,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,34702.150009
-reglas,2026,24,4.4. Infraestructura,2,4. No Vegetado,326833.043170
-reglas,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,23755612.638482
-reglas,2026,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,652125.124819
-reglas,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,264677.822491
-reglas,2026,36,3.2.2 Cultivos perennes,3,3. Agropecuario,695752.453856
+reglas,2026,21,3.3 Mosaico agropecuario,2,3. Agropecuario,196847.789952
+reglas,2026,23,"4.1. Arena, playa y duna",2,4. No Vegetado,36360.179383
+reglas,2026,24,4.4. Infraestructura,2,4. No Vegetado,336497.437937
+reglas,2026,25,4.7. Otra área sin vegetación,2,4. No Vegetado,24353612.915343
+reglas,2026,33,"5.1. Río, lago u océano",2,5. Cuerpo de agua,1240386.037723
+reglas,2026,34,5.2. Glaciar,2,5. Cuerpo de agua,1997329.167624
+reglas,2026,36,3.2.2 Cultivos perennes,3,3. Agropecuario,695792.612669
 reglas,2026,61,4.2. Salar,2,4. No Vegetado,938724.392937
-reglas,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,4160916.663200
-reglas,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,6133191.692450
-reglas,2026,67,1.2 Bosque achaparrado,2,1. Bosque,245125.794286
-reglas,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,28768.000282
+reglas,2026,63,2.3 Estepa,2,2. Vegetación herbácea y arbustiva,5083871.319216
+reglas,2026,66,2.4 Matorral,2,2. Vegetación herbácea y arbustiva,8221998.007012
+reglas,2026,67,1.2 Bosque achaparrado,2,1. Bosque,362473.546874
+reglas,2026,73,2.1.1 Turberas,3,2. Vegetación herbácea y arbustiva,363475.495904
 reglas,2026,79,3.4.1 Coníferas,3,3. Agropecuario,1876170.616927
 reglas,2026,80,3.4.2 Latifoliadas,3,3. Agropecuario,1000306.757170
 reglas,2026,82,2.1.2 Bofedales,3,2. Vegetación herbácea y arbustiva,106158.599358
 reglas,2026,83,3.4.3 Área forestal cosechada,3,3. Agropecuario,364283.006143
-reglas,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,977686.670249
+reglas,2026,92,4.3. Superficie rocosa,2,4. No Vegetado,2439897.030455

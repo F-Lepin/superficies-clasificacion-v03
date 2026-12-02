@@ -13,7 +13,7 @@ Los resultados de la última corrida (reglas V5, diciembre de 2026) ya están en
 
 | Dato | Origen |
 |---|---|
-| Rásteres de clasificación, 29 GeoTIFF | Carpetas de Drive: [reglas V5](https://drive.google.com/drive/folders/1QLwEc_lqUQBBbBbT1SVmgOr8BTHZiyol) (e01–e14) y [HMM version 03](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf) (e01–e15). No se guardan en el repositorio; la etapa `descargar` los baja. |
+| Rásteres de clasificación, 30 GeoTIFF | Carpetas de Drive: [reglas V5](https://drive.google.com/drive/folders/1QLwEc_lqUQBBbBbT1SVmgOr8BTHZiyol) y [HMM version 03](https://drive.google.com/drive/folders/1KcMRAtvRmd8fRylpeyxJ5VlNg1s5hNIf), ambas con las ecorregiones e01–e15. No se guardan en el repositorio; la etapa `descargar` los baja. |
 | Reglas version 03 (anterior) | [Carpeta de Drive](https://drive.google.com/drive/folders/1zJ19lklksNh2GoU43NlLNJwnAKgwy2v6). Sus resultados quedaron en la etiqueta git `v03-reglas-v03`; para volver a calcularla, cambia `carpeta` y `drive` en `[metodos.reglas]` de `config.toml`. |
 | Colección 2, 26 GeoTIFF (3,5 GB) | [Carpeta de Drive](https://drive.google.com/drive/folders/1QJHVL_7k9dA_HO00RRij-ZP-8WFtrCvL): un ráster nacional por año, `classification_1999.tif` a `classification_2024.tif`. Solo para comparar en tablas y visor. |
 | Lista de archivos de Drive | [`datos/drive_manifest.json`](datos/drive_manifest.json) |
